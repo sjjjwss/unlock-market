@@ -1,0 +1,2224 @@
+<!doctype html>
+<html lang="ko"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="팀별 투자금을 입력하고 매년 결과를 공개하는 UNLOCK MARKET 운영자 화면입니다.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iOSIgZmlsbD0iIzEzMTcyMCIvPjxwYXRoIGZpbGw9IiNmZjg3NTkiIGQ9Ik02IDI0bDctN3YxNkg2em0xMC01IDctN3YyMWgtN3ptMTAtNyA3LTd2MjhoLTd6Ii8+PC9zdmc+">
+  <title>UNLOCK MARKET · 운영자 직접 입력</title>
+  <style>:root{color-scheme:dark;--bg:#11151c;--panel:#1b2029;--panel2:#212732;--line:#303643;--muted:#a2a9b6;--text:#f2f4f8;--orange:#ff8058;--blue:#68aeff;--green:#aadf9a;--sidebar:220px}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}button,input,textarea,select{font:inherit}button,a,input,textarea{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.4}button,a{ -webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{color:inherit}button:focus-visible,a:focus-visible{outline:2px solid var(--orange);outline-offset:4px}h1,h2,h3,p{margin:0}h1{font-size:30px;letter-spacing:-1px;line-height:1.4}h2{font-size:20px;letter-spacing:-.5px;line-height:1.5}h3{font-size:17px;letter-spacing:-.3px}p{white-space:pre-wrap;overflow-wrap:anywhere}em{font-style:normal}small{font-size:13px;color:var(--muted)}.icon{width:20px;height:20px;flex-shrink:0;vertical-align:middle}.muted{color:var(--muted);font-size:14px}.positive{color:var(--orange)!important}.negative{color:var(--blue)!important}.full{width:100%}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--orange);font-weight:700;display:block;margin-bottom:10px}.button{border:1px solid transparent;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 18px;font-weight:600;white-space:nowrap;font-size:14px;line-height:1.5;transition:background .18s,transform .18s}.button:not(:disabled):active{transform:translateY(1px)}.button.primary{color:#1b1c20;background:var(--orange)}.button.primary:hover:not(:disabled){background:#ff9676}.button.ghost{background:#202630;border-color:#363d49}.button.ghost:hover{background:#2b333e}.button.light{background:#f1f2f5;color:#151921;padding-inline:24px}.button.small{padding:7px 11px;font-size:13px}.icon-button{border:1px solid var(--line);background:transparent;border-radius:8px;padding:10px;display:inline-flex;align-items:center;justify-content:center;color:var(--muted)}.icon-button:hover{color:var(--text);background:#262d38}.icon-button.tiny{padding:6px;border:0}.icon-button.tiny .icon{width:14px;height:14px}.text-button{border:0;background:transparent;color:var(--muted);display:inline-flex;align-items:center;gap:7px;padding:4px 0;font-size:14px}.text-button:hover{color:var(--orange)}.text-button .icon{width:15px;height:15px}.button-row{display:flex;align-items:center;gap:10px}.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #3c3f3b;border-radius:24px;padding:5px 11px;font-size:13px;background:#242b27;color:#c5dfb7;white-space:nowrap}.pill .icon{width:15px;height:15px}.pill.subdued{background:#222832;color:#b7bfce;border-color:#343c48}.live-dot{width:6px;height:6px;background:#b6db91;border-radius:50%}
+.editor>.panel{margin-top:23px}.notice{padding:15px 19px;border:1px solid #3f4a59;background:#222a35;border-radius:8px;font-size:13px;line-height:1.8;color:#b8c3d2;margin:15px 0}.notice>span{color:#ffd1bd;margin-right:10px;white-space:nowrap}.notice>b{color:var(--text)}.settings-grid{display:grid;grid-template-columns:1.2fr 1fr .65fr;gap:22px;padding:24px}.checkbox{display:flex;align-items:center;gap:10px;padding:0 24px 23px;flex-wrap:wrap;font-size:13px}.checkbox input{margin:0}.checkbox span{color:#8592a5;font-size:12px}.company-editor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:24px}.company-edit{padding:17px;border:1px solid #343d49;border-radius:9px;background:#1e2530}.company-edit .company-symbol{margin-bottom:12px}.company-edit label{font-size:12px;margin-bottom:10px}.company-edit input{font-size:14px!important;padding:9px 11px!important}.year-tabs{display:flex;overflow-x:auto;gap:6px;padding:18px 24px;border-bottom:1px solid var(--line)}.year-tabs .button{background:#232a35;color:#abb7c7;font-weight:500;padding:8px 17px;border:1px solid transparent}.year-tabs .button.active{background:#ff805813;color:var(--orange);border-color:#ff80584a}.year-editor{padding:25px}.year-editor>label{margin-bottom:20px}.label-tag{display:inline-block;font-size:10px;color:#aac8a7;padding:1px 6px;background:#a8d18f0e;border:1px solid #a8d18f20;border-radius:4px;margin-left:7px;vertical-align:middle}.label-tag.secret{color:#efb197;border-color:#ff805826;background:#ff805809}.outcome-editor{padding-top:24px;border-top:1px solid var(--line);margin-top:24px}.outcome-editor h3{display:flex;align-items:center;gap:9px;margin-bottom:16px;font-size:15px}.outcome-grid{display:grid;grid-template-columns:1fr 1fr 150px;gap:18px}.outcome-grid label{font-size:13px}.outcome-grid small{display:block;font-size:12px;margin-top:12px}.outcome-grid textarea{font-size:14px}.editor-save{position:sticky;bottom:16px;background:#29313e;border:1px solid #4c596b;border-radius:10px;padding:16px 22px;margin-top:25px;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 10px 25px #0004;z-index:10}.editor-save>span{font-size:13px;color:#afbbcd}
+/* Fit the board to the available viewport, including projector and 4K layouts. */
+.market-app {
+  --u:min(1vw,1.87vh);
+  --u:min(1vw,1.87dvh);
+  --gap:clamp(9px,calc(.84 * var(--u)),28px);
+  --pad:clamp(14px,calc(1.55 * var(--u)),58px);
+  --card-pad:clamp(11px,calc(1.02 * var(--u)),36px);
+  --sub:clamp(12px,calc(.83 * var(--u)),27px);
+  --title:clamp(17px,calc(1.3 * var(--u)),48px);
+  --line-weight:clamp(2.2px,calc(.17 * var(--u)),5px);
+  --card-radius:clamp(11px,calc(.8 * var(--u)),26px);
+  display:flex;flex-direction:column;min-width:0;
+}
+.market-app{height:100vh;height:100dvh;min-height:320px}
+.market-app .topbar{height:clamp(48px,calc(3.8 * var(--u)),132px);padding-inline:var(--pad);flex-shrink:0}
+.market-app .brand small{display:none}
+.market-app .brand-symbol{width:2em;height:2em;border-radius:.5em}
+.market-app .brand-symbol .icon{width:1.25em;height:1.25em}
+.market-app .brand{font-size:clamp(15px,calc(1.05 * var(--u)),33px)}
+.market-app .topbar-right{min-width:0;gap:var(--gap);margin-left:var(--gap)}
+.market-app .session-title{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:var(--sub)}
+.market-app .topbar .pill{flex-shrink:0;font-size:var(--sub)}
+.market-app .main-content{
+  display:flex;flex:1 1 auto;flex-direction:column;min-height:0;width:100%;
+  max-width:218vh;max-width:218dvh;margin:0 auto;
+  padding:var(--gap) var(--pad) calc(1.15 * var(--gap));
+}
+.market-main{flex:1 1 auto;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:var(--gap);min-height:0;min-width:0}
+.market-toolbar,.market-title h1,.market-actions{display:flex;align-items:center}
+.market-toolbar{justify-content:space-between;gap:var(--gap);min-width:0}
+.market-title{min-width:0}
+.market-title h1,.board-app .market-title h1{gap:.48em;align-items:baseline;line-height:1.25;font-size:clamp(20px,calc(1.52 * var(--u)),52px);white-space:nowrap}
+.market-title h1 small{font-size:.63em;letter-spacing:0;font-weight:400}
+.market-title p{font-size:var(--sub);line-height:1.5;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.market-actions{gap:clamp(5px,calc(.52 * var(--u)),18px);flex-shrink:0}
+.market-actions .button{font-size:var(--sub);padding:.5em .85em;border-radius:.55em}
+.market-actions .icon-button{padding:.56em}
+.market-actions .icon{width:1.35em;height:1.35em}
+.reveal-stage{min-width:0;min-height:0;display:flex;flex-direction:column}
+.result-matrix{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));
+  min-width:0;min-height:0;gap:var(--gap,16px);flex:1 1 auto;
+}
+.reveal-company{
+  --signal:var(--company-color);position:relative;min-width:0;min-height:0;overflow:hidden;
+  display:flex;flex-direction:column;border:1px solid #303b4a;border-radius:var(--card-radius,13px);
+  background:linear-gradient(145deg,#1c2532,#171e28);
+}
+.reveal-company.up{--signal:#ff8058}.reveal-company.down{--signal:#68aeff}.reveal-company.flat{--signal:#c5cddd}
+.reveal-company-heading{display:flex;align-items:center;gap:.58em;padding:var(--card-pad,15px) var(--card-pad,16px) 0;flex-shrink:0;font-size:var(--title,20px)}
+.reveal-company-heading>div{min-width:0}
+.reveal-company-heading h2{font-size:1em;line-height:1.32;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reveal-company-heading>div>span{font-size:max(11px,.58em);color:#94a4b9;display:block;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reveal-company-heading .company-symbol{width:1.9em;height:1.9em;border-radius:.5em;flex-shrink:0}
+.reveal-company-heading .company-symbol .icon{width:1.05em;height:1.05em}
+.market-status{margin-left:auto;color:#90a1b7;font-weight:600;font-size:max(10px,.52em);letter-spacing:.11em}
+.rate-badge{margin-left:auto;font-size:1.53em;line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.04em;color:var(--signal);white-space:nowrap}
+.reveal-plot{position:relative;flex:1 1 0;min-height:0;margin:calc(var(--gap,14px) * .5) var(--card-pad,14px) 0;color:var(--signal)}
+.reveal-plot svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:hidden}
+.plot-grid,.year-grid,.plot-midline,.plot-guide{stroke:#485871;stroke-width:1;fill:none;opacity:.35}
+.year-grid{opacity:.22}
+.plot-midline{stroke:#728198;stroke-dasharray:4 6;opacity:.45}
+.plot-guide{stroke:currentColor;stroke-dasharray:2 6;opacity:.23;stroke-width:1.1}
+.year-label{font-family:Arial,"Malgun Gothic",sans-serif;fill:#99a7bc}
+.plot-line,.annual-line{stroke-width:var(--line-weight,2.4px);fill:none;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.annual-line{stroke:currentColor}
+.plot-fill{opacity:.055}
+.plot-tip{fill:currentColor;stroke:currentColor;stroke-width:1.4;stroke-linejoin:round;filter:drop-shadow(0 0 4px currentColor)}
+.annual-point{fill:currentColor}
+.annual-point.latest{stroke:#19212c;stroke-width:2;vector-effect:non-scaling-stroke}
+.reveal-company-footer{font-size:var(--sub,13px);height:4.15em;flex-shrink:0;display:flex;align-items:center;gap:.7em;justify-content:space-between;padding:.38em var(--card-pad,16px) .8em}
+.reveal-story{font-size:1em;line-height:1.46;max-height:2.92em;overflow:auto;scrollbar-width:thin;color:#b8c4d4;white-space:pre-wrap}
+.reveal-story:focus-visible{outline:1px solid var(--signal)}
+.suspense-label{font-size:1em;color:#9eafc5}
+.mystery-value{font-weight:500;font-size:1.65em;color:#8b9bb0}
+.direction-word{display:flex;align-items:center;gap:.55em;color:var(--signal);font-size:1.73em;line-height:1.2}
+.direction-word>span{color:#97a5b9;font-size:.55em;font-weight:400}
+.reversal-tag{font-size:.9em;border:1px solid #a7b5ca55;border-radius:4px;padding:.15em .47em;white-space:nowrap;flex-shrink:0}
+.number-enter{animation:badge-enter .48s cubic-bezier(.18,.8,.26,1) both}
+.reveal-plot:last-child{margin-bottom:var(--card-pad,14px)}
+.reveal-company-heading>div{flex:1;min-width:0}
+.reveal-company-heading .reversal-tag{color:var(--signal);margin-inline-start:.4em;font-size:.9em;line-height:1.35;padding:0 .25em;display:inline-block}
+.market-main .host-controls .button-row{flex:0 1 auto;gap:.6em;align-items:center}
+.market-main .host-controls .button-row .button{white-space:nowrap}
+@keyframes badge-enter{0%{opacity:0;transform:translateY(.25em) scale(.92)}60%{transform:translateY(0) scale(1.055)}100%{opacity:1;transform:none}}
+.market-main .host-controls{
+  position:static;inset:auto;margin:0;padding:.7em 1.03em;box-shadow:none;min-width:0;
+  border:1px solid #303b4a;border-radius:var(--card-radius);background:#1b2330;font-size:var(--sub);
+  flex-direction:row;align-items:center;gap:var(--gap);
+}
+.market-main .host-controls .control-step{display:none}
+.market-main .host-controls small{font-size:.95em;line-height:1.4}
+.market-main .host-controls b{font-size:1.12em;line-height:1.35}
+.market-main .host-controls .button{font-size:1.1em;width:auto;gap:.62em;padding:.65em 1.35em;border-radius:.55em}
+.market-main .host-controls .button .icon{width:1.22em;height:1.22em}
+.market-main .host-controls .primary{min-width:13.7em}
+.board-caption{display:flex;align-items:center;justify-content:space-between;padding:.48em 0;font-size:var(--sub);color:#9aabc2}
+.player-app .reveal-stage .result-matrix,.history-matrix{grid-template-rows:repeat(2,clamp(225px,29vh,360px))}
+.history-matrix{margin-top:12px}.history-matrix .reveal-plot{margin-bottom:12px}
+.market-dialog-backdrop{position:fixed;inset:0;background:#060a12bd;z-index:70;display:flex;align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(5px)}.market-dialog{position:relative;background:#141b26;border:1px solid #3a475a;border-radius:16px;padding:24px;max-width:1100px;width:100%;max-height:90dvh;overflow:auto;overscroll-behavior:contain;box-shadow:0 20px 70px #0006}.market-dialog-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.market-dialog .editor-save{position:sticky;bottom:-24px;left:auto;width:auto;margin:20px -24px -24px;padding:16px 24px}.market-dialog .section-heading{margin-bottom:18px}.market-dialog .section-heading h1{font-size:23px}.market-dialog .notice{font-size:13px}.market-dialog .team-list{max-height:55dvh;overflow:auto}.market-dialog .share-link{margin-bottom:16px}.market-dialog .ranking-panel{margin-bottom:0}.market-dialog .ranking-table td{white-space:nowrap}.market-dialog .lobby-facts{padding:12px 0}.market-dialog .dialog-note{font-size:13px;color:var(--muted);margin:12px 0}
+.tease-setting{margin-top:16px}.tease-setting select{margin-top:7px;font-size:13px}.tease-setting small{display:block;font-size:12px;line-height:1.6;margin-top:6px;font-weight:400}
+html:fullscreen .market-app>.topbar,html.is-fullscreen .market-app>.topbar{display:none}
+html:fullscreen .market-app .main-content,html.is-fullscreen .market-app .main-content{padding-top:var(--gap);padding-bottom:var(--gap)}
+@media (min-width:761px) and (max-width:1080px){
+  .market-app .session-title,.reveal-company-heading .company-symbol{display:none}
+  .market-actions .button{padding:.48em .66em}
+  .reveal-company-heading{gap:6px}
+  .rate-badge{font-size:1.25em}
+}
+@media (orientation:portrait) and (min-width:761px){
+  .market-main .result-matrix{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr))}
+}
+@media (max-height:720px) and (orientation:landscape){
+  .market-app{--gap:8px;--pad:14px;--card-pad:10px;--sub:12px;--title:17px}
+  .market-app .topbar{height:44px}
+  .market-title h1,.board-app .market-title h1{font-size:20px}
+  .reveal-company-heading>div>span{display:none}
+  .reveal-company-heading .company-symbol{width:1.55em;height:1.55em}
+  .reveal-company-footer{height:3.6em;padding-block:.27em .41em}
+  .market-main .host-controls{padding:.5em .85em}
+}
+@media (orientation:landscape) and (max-height:550px){
+  .market-app{--gap:6px;--pad:10px;--card-pad:8px;--sub:11px;--title:15px}
+  .market-app>.topbar,.market-title p,.market-main .host-controls small,.reveal-company-heading .company-symbol,.direction-word>span{display:none}
+  .market-title h1,.board-app .market-title h1{font-size:17px}
+  .market-actions .button,.market-main .host-controls .button{padding:.36em .7em}
+  .market-app .reveal-company-footer{height:2.65em;padding-block:.3em}
+  .reveal-story{max-height:1.45em}
+  .market-main .host-controls{padding:.35em .7em}
+  .rate-badge{font-size:1.2em}
+}
+@media (max-width:760px) and (orientation:landscape){
+  .market-actions .button{font-size:11px;padding:.4em .52em}
+  .market-actions{gap:4px}
+  .reveal-company-heading .company-symbol,.reveal-company-heading>div>span,.direction-word>span{display:none}
+  .market-main .host-controls>div:not(.button-row){min-width:0}
+  .market-main .host-controls .primary{min-width:0}
+  .market-main .host-controls .button{font-size:12px}
+}
+@media (max-width:760px) and (orientation:portrait), (max-width:540px){
+  .market-app{--gap:9px;--pad:12px;--card-pad:10px;--sub:11px;--title:15px}
+  .market-app{height:auto;min-height:100vh;min-height:100dvh}
+  .market-app .topbar{height:50px;padding-inline:var(--pad)}
+  .market-app .brand{font-size:13px}
+  .market-app .role-tag,.market-app .session-title,.market-status{display:none}
+  .market-toolbar{align-items:flex-start;flex-wrap:wrap;gap:7px}
+  .market-title p{max-width:90vw}
+  .market-actions{gap:5px;flex-wrap:wrap;max-width:100%}
+  .market-actions .button{padding:.48em .65em}
+  .market-main{grid-template-rows:auto auto auto}
+  .result-matrix,.history-matrix{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,clamp(178px,23dvh,250px))}
+  .reveal-company-heading{padding:10px 10px 0;gap:4px;flex-wrap:wrap}
+  .reveal-company-heading .company-symbol,.reveal-company-heading>div>span{display:none}
+  .rate-badge{font-size:1.3em}
+  .reveal-company-footer{height:3.85em;padding:5px 10px 8px}
+  .reveal-company-footer .mystery-value{font-size:1.25em}
+  .direction-word{font-size:18px;flex-direction:column;gap:2px;align-items:flex-start}
+  .direction-word>span{font-size:9px}
+  .market-main .host-controls{position:sticky;bottom:8px;z-index:30;padding:9px;gap:8px;flex-wrap:wrap}
+  .market-main .host-controls small{display:none}
+  .market-main .host-controls .primary{min-width:0;flex:1;font-size:13px}
+  .market-dialog-backdrop{padding:8px}.market-dialog{padding:16px;max-height:95dvh;border-radius:12px}
+  .market-dialog .editor-save{bottom:-16px;margin:16px -16px -16px;padding:12px 16px}
+  .market-dialog .settings-grid{grid-template-columns:1fr}
+  .player-app .reveal-stage .result-matrix,.player-app .history-matrix{grid-template-columns:1fr;grid-template-rows:repeat(6,255px)}
+}
+
+/* One company occupies the same stage as the six annual charts. */
+.company-spotlight{
+  --signal:var(--company-color);--unit:min(1vw,1.82vh);--unit:min(1vw,1.82dvh);
+  --inset:clamp(14px,calc(2.4 * var(--unit)),94px);
+  position:relative;isolation:isolate;overflow:hidden;display:grid;
+  grid-template-rows:auto minmax(0,1fr) auto;
+  padding:clamp(12px,calc(1.85 * var(--unit)),70px) var(--inset);
+  border-radius:var(--card-radius,16px);border:1px solid #384454;
+  background:linear-gradient(165deg,#1b2533,#121a25);text-align:center
+}
+.company-spotlight::before,.company-spotlight::after{content:"";pointer-events:none;position:absolute;inset:0;z-index:-1}
+.company-spotlight::before{background:radial-gradient(ellipse 65% 80% at 50% 105%,var(--signal),transparent 88%);opacity:.115}
+.company-spotlight::after{background:linear-gradient(90deg,#99b4d511 1px,transparent 1px),linear-gradient(#99b4d511 1px,transparent 1px);background-size:clamp(28px,4vw,130px) clamp(28px,4vw,130px);mask-image:linear-gradient(110deg,#0009,transparent 42%,transparent 58%,#0009)}
+.company-spotlight.up{--signal:var(--orange)}
+.company-spotlight.down{--signal:var(--blue)}
+.company-spotlight.flat{--signal:#d0d8e5}
+.spot-progress{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1em;font-size:clamp(12px,calc(1.05 * var(--unit)),36px);color:#9eafc7;line-height:1.4;font-variant-numeric:tabular-nums}
+.spot-progress>span:first-child{text-align:left}
+.spot-progress>span:last-child{text-align:right;letter-spacing:.06em}
+.spot-progress b{color:#f5f8ff}
+.spot-steps{display:flex;gap:.42em;align-items:center}
+.spot-steps i{width:1.5em;height:.25em;border-radius:1em;background:#39485a}
+.spot-steps .done{background:#9baec4}
+.spot-steps .current{width:2.4em;background:var(--company-color)}
+.spot-center{display:grid;grid-template-rows:auto minmax(0,1fr);align-content:center;max-height:100%;width:100%;min-height:0;align-self:center;padding-block:clamp(10px,calc(2 * var(--unit)),70px);gap:clamp(12px,calc(2 * var(--unit)),75px)}
+.spot-name{display:flex;justify-content:center;align-items:center;gap:.5em;font-size:clamp(24px,calc(3 * var(--unit)),106px);min-width:0}
+.spot-name h2{font-size:1em;letter-spacing:-.045em;line-height:1.28;overflow-wrap:anywhere;word-break:keep-all;text-wrap:balance}
+.spot-name .company-symbol{flex-shrink:0;width:1.48em;height:1.48em;display:grid;place-items:center;border-radius:.38em;font-size:1em}
+.spot-name .company-symbol .icon{width:.88em;height:.88em}
+.spot-content{display:grid;justify-items:center;align-items:center;min-width:0;min-height:0;overflow:auto;scrollbar-width:thin}
+.spot-story{width:100%;max-width:28em;margin-inline:auto;letter-spacing:-.029em;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;font-size:clamp(18px,calc(2.4 * var(--unit)),88px);font-weight:600;color:#f4f7fb;padding:.15em .12em}
+.spot-story.extended{font-size:clamp(16px,calc(1.65 * var(--unit)),58px);max-width:43em}
+.spot-story:focus-visible{outline:1px solid var(--signal);outline-offset:-1px}
+.reading .spot-story{animation:story-in .38s cubic-bezier(.2,.7,.3,1) var(--elapsed) both,story-out .34s ease-in calc(var(--reading) + var(--elapsed) - 340ms) forwards}
+.spot-track{width:min(32em,60%);height:clamp(3px,calc(.25 * var(--unit)),8px);border-radius:1em;margin:auto;overflow:hidden}
+.reading .spot-track{background:#4e627866}
+.spot-track i{display:block;height:100%;background:var(--company-color);transform-origin:left;animation:count-story var(--reading) linear var(--elapsed) both}
+.spot-result{color:var(--signal);display:flex;align-items:center;flex-direction:column;gap:clamp(6px,calc(.7 * var(--unit)),28px);padding:.4em 0}
+.spot-number{display:flex;align-items:center;justify-content:center;gap:.16em;letter-spacing:-.065em;font-size:clamp(56px,min(14vw,22dvh),510px);line-height:1.06;font-weight:800;font-variant-numeric:tabular-nums;padding-inline:.2em}
+.spot-number .icon{width:.62em;height:.62em;stroke-width:2.25}
+.spot-direction{font-size:clamp(18px,calc(1.85 * var(--unit)),64px);font-weight:700;display:flex;align-items:center;gap:.55em;line-height:1.4}
+.spot-direction .reversal-tag{font-size:.7em;color:#f4d177;border-color:#f4d17788}
+.published.entering .spot-number{animation:company-pop .52s cubic-bezier(.22,.9,.3,1) var(--elapsed) both}
+.published.entering .spot-direction{animation:story-in .38s ease-out calc(160ms + var(--elapsed)) both}
+.player-app .company-spotlight{min-height:350px;height:min(69dvh,780px)}
+.player-app .company-spotlight .spot-number{font-size:clamp(50px,min(13vw,16dvh),165px)}
+.player-app .company-spotlight .spot-story{font-size:clamp(17px,2.2vw,34px)}
+@keyframes story-in{from{opacity:0;transform:translateY(.35em)}to{opacity:1;transform:none}}
+@keyframes story-out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(-.25em)}}
+@keyframes count-story{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes company-pop{0%{opacity:0;transform:scale(.78)}44%{opacity:1;transform:scale(1.055)}75%{opacity:1;transform:scale(.99)}100%{opacity:1;transform:none}}
+@media (max-aspect-ratio:4/3) and (min-width:761px){
+  .spot-story{font-size:clamp(23px,3.2vw,56px)}
+  .spot-name{font-size:clamp(30px,3.9vw,68px)}
+}
+@media(max-height:550px) and (orientation:landscape){
+  .company-spotlight{padding:6px 12px}
+  .spot-center{padding-block:5px;gap:6px}
+  .spot-name{font-size:clamp(17px,4.8dvh,25px)}
+  .spot-story{font-size:clamp(14px,4.2dvh,21px);line-height:1.42;max-width:31em}
+  .spot-result{padding:0;gap:2px}
+  .spot-number{font-size:clamp(34px,17dvh,92px)}
+  .spot-direction{font-size:15px}
+  .spot-progress{font-size:11px}
+}
+@media (max-width:760px) and (orientation:portrait),(max-width:540px){
+  .company-spotlight{height:58vh;height:58dvh;min-height:340px;max-height:730px}
+  .spot-story{font-size:clamp(17px,4.85vw,28px);line-height:1.53}
+  .spot-name{font-size:clamp(21px,5.95vw,34px)}
+  .spot-steps{gap:4px}
+  .spot-steps i{width:.9em}
+  .spot-steps .current{width:1.45em}
+  .spot-number{font-size:min(16vw,104px)}
+  .market-main .host-controls .button-row{flex-wrap:wrap;gap:5px}
+  .market-main .host-controls .button-row .button{font-size:12px;padding:.6em .72em}
+  .reveal-company-heading>div{flex:1 0 100%}
+  .reveal-company-heading>.company-symbol+div{min-width:0;max-width:100%}
+  .is-final .rate-badge{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .number-enter,.published.entering .spot-number,.published.entering .spot-direction,.reading .spot-story,.spot-track i{animation:none}
+}
+
+
+@media(min-width:761px) and (min-aspect-ratio:4/3){.spot-center{height:min(100%,calc(32 * var(--unit)))}}
+/* Operator controls */
+:root{--bg:#0e1117;--surface:#171c25;--field:#10151e;--muted:#a4afc1;--edge:#2a3240;--line:#2a3240;--text:#f5f7fb;--orange:#ff8759;--ok:#79dcb4;--max:1260px;--space:clamp(16px,1.8vw,30px);--nav:72px}
+html{scrollbar-color:#465269 transparent;scrollbar-width:thin}
+body{font-family:"Segoe UI",Arial,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.015em;word-break:keep-all}
+*:focus-visible{outline-offset:3px}
+[hidden]{display:none!important}
+button,input,select,textarea{letter-spacing:inherit}
+.button{gap:7px;border-radius:9px;min-height:40px;line-height:1.4;font-size:14px;padding:10px 16px;transition:background-color .16s,transform .16s,color .16s,border-color .16s}
+.button .icon{width:18px;height:18px}
+.button.primary{background:#ff8759;color:#20130f;font-weight:700}
+.button.primary:hover:not(:disabled){background:#ffa07c}
+.button.primary:disabled{background:#343c4b;opacity:1;color:#9aa5b9}
+.button.ghost{background:#202733;border-color:#344052;color:#e2e8f2}
+.button.ghost:hover:not(:disabled){background:#2b3546;border-color:#566786}
+.button.subtle,.button.only-icon,.button.icon-button{background:transparent;color:#bac4d5;padding:7px 9px;min-height:36px;font-size:13px}
+.button.subtle:hover:not(:disabled),.button.only-icon:hover:not(:disabled),.button.icon-button:hover{background:#ffffff0c;color:#fff}
+.button.only-icon,.button.icon-button{padding:8px}
+.button.danger,.button.quiet-danger{color:#ffad99;border:1px solid #734337;background:#412822}
+.button.quiet-danger{background:none;border-color:var(--line)}
+.button.danger:hover,.button.quiet-danger:hover{background:#563229}
+.button.large{min-height:50px;font-size:16px;font-weight:700}
+.button.small{min-height:32px;font-size:13px;padding:6px 12px}
+.row,.split,.ticket-name,.mark,.nav-in,.topbar,.topbar-right,.phase,.ticket-top,.market-main .host-controls{display:flex;align-items:center;gap:10px;min-width:0}
+.split,.nav-in,.topbar,.market-main .host-controls{justify-content:space-between}
+.end{justify-content:flex-end}
+label{display:block;font-size:14px;font-weight:600;line-height:1.5;color:#d7deeb}
+input:not([type=checkbox]),select,textarea{border:1px solid #364154;background:var(--field);border-radius:9px;color:#eff4fc;outline:none;width:100%;min-width:0;padding:11px 14px;font-size:15px;line-height:1.4;transition:border-color .18s,box-shadow .18s}
+input::placeholder,textarea::placeholder{color:#7c899e;font-weight:400}
+input:not([type=checkbox]):focus,select:focus,textarea:focus{border-color:var(--orange);box-shadow:0 0 0 3px #ff875918}
+input[type=checkbox]{accent-color:var(--orange);height:16px;width:16px}
+input[readonly]{pointer-events:none}
+label.button{cursor:pointer}
+textarea{resize:vertical}
+small,.note{font-size:13px;color:var(--muted);font-weight:400;line-height:1.65}
+h1,h2,h3,b,strong{font-weight:700}
+h2{font-size:20px;letter-spacing:-.04em}
+h3{font-size:16px;letter-spacing:-.03em}
+hr{width:100%;border:0;border-top:1px solid var(--line);margin:7px 0}
+#app{min-height:100vh;min-height:100dvh}
+.nav,.topbar{background:#131720;border-bottom:1px solid #272e3a}
+.nav-in{height:var(--nav);width:min(var(--max),92%);margin:auto}
+.mark{font-family:Arial,sans-serif;gap:11px;white-space:nowrap;font-weight:900;font-size:18px;letter-spacing:-.035em;color:#fafbff;line-height:1}
+.mark b{font-weight:500;color:#c5cada;letter-spacing:.005em}
+.mark svg{width:1.74em;height:1.62em;color:var(--orange)}
+.mode{font-size:12px;color:var(--muted);border-left:1px solid #394251;line-height:1.4;padding-left:18px;margin-left:8px}
+#save-state{display:flex;align-items:center;gap:6px;font-size:12px;color:#99a7bb;margin-right:12px}
+#save-state .icon{width:16px;height:16px;color:var(--ok)}
+#save-state.unsaved,#save-state.unsaved .icon{color:#ffb67c}
+.nav-in .button{font-size:13px;min-height:38px}
+.nav-in .icon-button .icon{width:20px;height:20px}
+#storage-alert,.warning{color:#ffba90;background:#38251d;font-size:14px;padding:10px 16px;text-align:center}
+#storage-alert{z-index:20;position:sticky;top:0}
+.market-app #storage-alert{position:fixed;top:0;left:0;right:0;pointer-events:none}
+#toast{display:flex;align-items:center;gap:10px;position:fixed;bottom:30px;left:50%;transform:translateX(-50%);z-index:90;max-width:92vw;width:max-content;background:#ebf2fd;color:#131822;box-shadow:0 10px 38px #0006;border-radius:12px;font-weight:600;line-height:1.5;font-size:14px;padding:14px 20px}
+#toast.bad{color:#7d2c12;background:#ffded2}
+.card,.cover-card,.stock-grid article,.panel{background:var(--surface);border-radius:17px;border:1px solid var(--edge);min-width:0}
+.lobby-wrap{width:min(var(--max),92%);margin:auto;padding:clamp(26px,5.6dvh,78px) 0 30px}
+.lobby{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(22px,2.6vw,42px);min-height:0;align-items:stretch}
+.game-details{display:flex;flex-direction:column;min-width:0}
+.cover-card{display:flex;isolation:isolate;position:relative;flex-direction:column;justify-content:space-between;overflow:hidden;padding:clamp(24px,2.2vw,38px);min-height:clamp(235px,30dvh,310px);background:radial-gradient(ellipse at 102% 20%,#39251f,transparent 57%),linear-gradient(122deg,#212735,#181d27 70%);border-color:#343b48}
+.cover{position:absolute;z-index:-1;right:-1px;top:6%;width:66%;height:71%;mask-image:linear-gradient(90deg,transparent,#000 39%);opacity:.92}
+.phase{color:#ff9d72;font-size:14px;font-weight:700;gap:9px}
+.phase i{width:8px;height:8px;background:var(--orange);box-shadow:0 0 0 4px #ff87591a;border-radius:50%}
+.hero-text h1{font-size:clamp(32px,2.75vw,46px);line-height:1.27;letter-spacing:-.06em;margin:12px 0 26px;max-width:85%;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;text-shadow:1px 2px 12px #14192285}
+.metrics{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr) minmax(0,1.18fr);padding-top:20px;border-top:1px solid #ffffff20;gap:8px}
+.metrics>div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.metrics b{font-size:clamp(18px,1.5vw,25px);line-height:1.4;letter-spacing:-.04em;overflow-wrap:anywhere}
+.metrics div:last-child b{font-size:clamp(17px,1.32vw,22px);line-height:1.6}
+.companies-title{margin:clamp(18px,3.4dvh,32px) 0 12px}
+.companies-title button,.setup>.split button,.q-head>.split button,.manager>.split button{margin-right:-7px}
+.count{color:var(--orange);font-size:.95em;line-height:1;font-family:Arial,sans-serif;margin-left:3px}
+.stock-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:12px;flex:1}
+.stock-grid article{display:flex;align-items:center;gap:clamp(12px,1.1vw,18px);padding:15px clamp(14px,1.45vw,26px);min-height:clamp(82px,10.9dvh,116px);border-radius:13px}
+.stock-grid article h3{line-height:1.42;overflow-wrap:anywhere;font-size:clamp(15px,1.15vw,19px)}
+.stock-grid article small{display:block;margin-top:3px;font-size:13px;overflow-wrap:anywhere}
+.company-symbol{display:inline-grid;place-items:center;width:44px;height:44px;flex-shrink:0;border-radius:12px}
+.company-symbol .icon{width:24px;height:24px}
+.setup,.manager{display:flex;flex-direction:column;gap:18px;min-width:0}
+.setup{padding:var(--space)}
+.setup h2,.manager h2{font-size:22px}
+#add-team{gap:9px}
+#add-team input{flex:1;height:46px}
+#add-team .button{height:46px;padding-inline:18px}
+.roster{position:relative;flex:1 0 0;overflow:auto;min-height:185px;border-top:1px solid var(--line);overscroll-behavior:contain}
+.no-teams{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:5px}
+.no-teams strong{font-size:17px;color:#dee5f0;letter-spacing:-.04em;margin-top:10px}
+.no-teams p{color:var(--muted);font-size:13px}
+.roster-line{display:flex;align-items:center;gap:8px;min-height:56px;padding:9px 0;border-bottom:1px solid var(--line)}
+.roster-line b{flex:1;overflow-wrap:anywhere;font-size:15px}
+.num,.q-index{font-family:Arial,sans-serif;color:#8996ad;font-size:13px;font-variant-numeric:tabular-nums;min-width:2.1em}
+.roster-line .button{padding:6px;min-height:30px;color:#8996ad}
+.roster-line [data-action=remove]:hover{color:#ff946f;background:#ff865612}
+.launch{display:grid;gap:13px;border-top:1px solid var(--line);padding-top:19px}
+.launch p{font-size:13px;color:#abb6c9;text-align:center}
+.launch p .icon{height:15px;width:15px;margin-right:7px}
+.launch .button{min-height:54px}
+/* Investment desk */
+.desk-wrap{margin:auto;width:min(var(--max),92%);padding:clamp(16px,3.1dvh,36px) 0 28px}
+.play-title{margin-bottom:clamp(14px,2.6dvh,32px)}
+.year-title{gap:17px}
+.year-title h1{font-size:clamp(24px,2vw,32px);letter-spacing:-.06em}
+.round{font-size:16px;font-weight:700;color:var(--orange)}
+.round span,.progress-text strong span{font-weight:400;color:var(--muted)}
+.desk{display:grid;grid-template-columns:minmax(225px,25%) minmax(0,1fr);gap:clamp(18px,1.7vw,30px);align-items:stretch}
+.queue{display:flex;flex-direction:column;min-height:0;padding:0 0 10px}
+.q-head{padding:20px 20px 17px;border-bottom:1px solid var(--line)}
+.progress-text{font-size:13px;color:var(--muted);margin:13px 0 8px}
+.progress-text strong{color:var(--text);font-size:14px}
+.meter,.allocation{display:flex;height:5px;border-radius:8px;overflow:hidden;background:#303949}
+.meter div{background:var(--ok);border-radius:inherit}
+.team-find{position:relative;margin-top:16px}
+.team-find .icon{position:absolute;width:15px;left:12px;top:8px;color:#8e9bb1;pointer-events:none}
+#team-search{padding:7px 11px 7px 34px;font-size:13px}
+.queue-list{flex:1 1 0;min-height:120px;padding:9px;overflow-y:auto;overscroll-behavior:contain}
+#no-match{display:block;text-align:center;margin:14px}
+.queue-team{width:100%;background:transparent;border:1px solid transparent;padding:12px 11px;display:flex;align-items:center;gap:2px;border-radius:10px;text-align:left}
+.queue-team:hover{background:#fff1}
+.queue-team.chosen{border-color:#ff895980;background:#ff875911}
+.q-name{font-size:15px;font-weight:700;line-height:1.42;overflow-wrap:anywhere;flex:1}
+.q-name small{display:block;margin-top:3px;font-size:12px}
+.chosen .q-index,.chosen .q-name{color:#ff986e}
+.q-state{display:inline-flex;align-items:center;gap:3px;white-space:nowrap;color:#94a2b8;font-size:12px;margin-left:4px}
+.q-state .icon{width:14px;height:14px;stroke-width:2.6}
+.done{color:var(--ok)!important}
+.queue-go{margin:8px 12px}
+.ticket{padding:0 var(--space)}
+.ticket-top{border-bottom:1px solid var(--line);padding:clamp(15px,2.2dvh,25px) 0}
+.ticket-name h2{font-size:clamp(21px,1.65vw,28px);overflow-wrap:anywhere;line-height:1.35}
+.status{border-radius:6px;background:#ff885914;color:#ff9f77;padding:4px 8px;font-size:12px;white-space:nowrap}
+.status.done{background:#79dcb414}
+.capital{flex-shrink:0}
+.capital b{font-size:21px;letter-spacing:-.04em}
+.trade-list{padding:5px 0}
+.trade-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(137px,23%) minmax(263px,35%);gap:clamp(12px,1.6vw,30px);align-items:center;padding:clamp(8px,1.55dvh,19px) 0;border-bottom:1px solid var(--line)}
+.trade-row:last-child{border-bottom:none}
+.order-company{display:flex;align-items:center;gap:12px;font-size:clamp(14px,1.1vw,17px);font-weight:700;color:var(--text);overflow-wrap:anywhere;cursor:text}
+.order-company .company-symbol{width:38px;height:38px;border-radius:10px}
+.order-company .icon{width:21px;height:21px}
+.amount-box{position:relative}
+.amount-box input:not([type=checkbox]){text-align:right;height:43px;width:100%;font-size:20px;font-weight:600;letter-spacing:-.025em;padding:6px 52px 7px 8px}
+.allocated .amount-box input:not(:focus){border-color:color-mix(in srgb,var(--stock) 54%,var(--field))}
+.amount-box input[aria-invalid=true]{border-color:var(--orange)!important}
+.amount-box span{position:absolute;right:13px;top:50%;transform:translateY(-50%);color:#afbbcd;font-size:13px;pointer-events:none}
+.quicks{display:grid;grid-template-columns:1fr 1fr 1.63fr auto;gap:6px}
+.button.quick{padding:7px 8px;min-height:37px;border:1px solid #343e50;background:#222a38;font-size:13px;color:#d5deee;font-weight:600}
+.button.quick:hover:not(:disabled){border-color:#ff865e80;background:#ff88591c;color:#ffaa83}
+.quicks .only-icon{padding:6px}
+.won-exact{text-align:right;font-size:16px;font-weight:500;color:#bbc9dd}
+.ticket-foot{border-top:1px solid #343e4d;padding:clamp(12px,1.9dvh,22px) 0}
+.amount-totals{display:flex;align-items:center;justify-content:space-between;gap:15px;font-size:14px;color:#b2bdd0}
+.amount-totals b{font-size:clamp(19px,1.5vw,25px);letter-spacing:-.04em;color:#f8f9fc;margin-left:9px}
+#left{color:var(--ok)}
+.limit{color:#ff9775!important}
+.allocation{height:7px;margin:10px 0 clamp(16px,2.4dvh,26px)}
+.entry-notes p{font-size:13px;color:#b9c6da;line-height:1.45}
+.entry-notes small{display:block;color:#8d9db5;font-size:12px;margin-top:3px}
+.entry-end .primary{min-height:46px;min-width:168px;font-size:15px}
+/* Shared dialogs */
+dialog{color:var(--text);background:var(--surface);border:1px solid #394559;box-shadow:0 24px 120px #0008;border-radius:18px;padding:0;width:min(490px,94vw);max-width:none;max-height:92dvh;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#050912b8;backdrop-filter:blur(5px)}
+#confirm{width:min(440px,94vw)}
+.confirm-body{padding:27px;overflow-y:auto}
+.confirm-body p{margin:12px 0 24px;font-size:14px;color:#b5bfd0;line-height:1.7}
+.confirm-body h2{overflow-wrap:anywhere}
+.checklist{display:grid;gap:8px;margin-bottom:24px}
+.checklist label{display:flex;align-items:center;gap:8px}
+.layer-title{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 24px;border-bottom:1px solid var(--line)}
+.layer-title .button{margin-right:-6px}
+.panel-inner{min-height:0;overflow:auto;padding:22px 24px;overscroll-behavior:contain}
+.panel-inner .warning{margin:0 0 16px;border-radius:9px}
+.form-stack,.file-stack{display:grid;gap:12px}
+.form-stack label:not(:first-child){margin-top:8px}
+.form-stack small{margin-left:6px}
+.stepper{display:grid;grid-template-columns:44px 1fr 44px;gap:8px}
+.stepper .button{border:1px solid #3c495f;background:#242c3b}
+.stepper input{text-align:center}
+.manager .roster{min-height:0;max-height:45dvh;flex:auto}
+.manager .split h2{font-size:17px}
+.editor-window{width:min(1060px,95vw)}
+.editor .notice{margin:0}
+.editor .panel{overflow:hidden;border-radius:12px;background:#1b222e}
+.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:15px 24px;border-bottom:1px solid var(--line)}
+.panel-heading h2{font-size:17px}
+.editor label input,.editor label textarea,.editor label select{margin-top:7px}
+.editor .settings-grid{grid-template-columns:1.2fr 1fr .8fr}
+.editor .year-tabs{position:relative}
+.editor .editor-save{bottom:-23px;background:#232d3e;margin-inline:-24px;margin-bottom:-23px;border-radius:0;border:0;border-top:1px solid #37445b}
+.editor label small{display:block;margin-top:5px}
+.wide{width:min(1300px,96vw)}
+.rank-window{width:min(920px,96vw)}
+.rank-head,.table-head{margin-bottom:16px;flex-wrap:wrap}
+.rank-head select{width:auto;font-size:14px;padding:8px 10px}
+.table-head strong{color:var(--orange)}
+.table-scroll{overflow:auto;max-height:54dvh;min-height:0;overscroll-behavior:contain;border:1px solid #344053;border-radius:12px}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:15px;line-height:1.4;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:15px 16px;border-bottom:1px solid #2e3848}
+thead th{color:#aebad0;font-size:.88em;font-weight:500;background:#202938;position:sticky;top:0;z-index:2}
+tr:last-child :is(td,th){border-bottom:0}
+tbody tr:hover{background:#ffffff06}
+.ledger{font-size:14px}
+.ledger td,.ledger th{padding:11px 10px}
+.ledger th{max-width:145px;white-space:normal;min-width:84px;overflow-wrap:anywhere}
+.ledger th i{display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 6px 1px 0}
+.ledger th:first-child{text-align:left;position:sticky;left:0;padding-left:14px}
+.ledger thead th:first-child{z-index:3}
+.ledger tbody th:first-child{background:var(--surface)}
+.ledger th small{display:block;font-size:12px}
+.review-foot{margin-top:20px;flex-wrap:wrap}
+.standings tr>:first-child{text-align:center;width:80px}
+.standings tr>:nth-child(2){text-align:left;white-space:normal;overflow-wrap:anywhere;min-width:90px}
+.place{font-size:1.1em;color:#b9c6db}
+.p-1{color:var(--orange)}
+/* Stage */
+.waiting{display:grid;place-items:center;min-height:100dvh;color:#aebbd2}
+.topbar .mark{font-size:clamp(15px,calc(1.08 * var(--u)),36px)}
+.topbar-right .session-title{color:var(--muted)}
+.topbar-right .pill{font-size:var(--sub)}
+.market-main .host-controls small{display:block;margin-top:4px}
+.market-main .host-controls b{color:var(--text)}
+.market-main .host-controls .button-row{display:flex;align-items:center}
+.market-main .host-controls .button,.market-actions .button{min-height:0}
+.market-actions .icon-button{padding:.5em;border:1px solid #353e4d}
+.market-app .standings{max-height:none;background:var(--surface)}
+.market-app .standings table{font-size:clamp(16px,calc(1.5 * var(--u)),50px)}
+.market-app .standings th,.market-app .standings td{padding:1em}
+.market-app .standings tr:first-child .p-1{color:var(--orange)}
+.market-title{overflow:hidden}
+.market-title h1{flex-shrink:0}
+.market-main .market-title{display:block}
+
+@media(min-width:1700px) and (min-height:970px){
+  :root{--max:clamp(1380px,72vw,1750px);--space:32px;--nav:84px}
+  .lobby-wrap{padding-top:clamp(60px,8dvh,150px)}
+  .cover-card{min-height:clamp(310px,29dvh,420px)}
+  .stock-grid article{min-height:clamp(116px,11dvh,144px)}
+  .stock-grid .company-symbol{width:52px;height:52px}
+  .stock-grid h3{font-size:20px}
+  .stock-grid article small,.q-state,.entry-notes p,.progress-text,.q-name small,.launch p,.nav-in .button{font-size:15px}
+  .mark,.order-company{font-size:20px}
+  .trade-row{padding-block:clamp(19px,2dvh,30px)}
+  .button.quick,.entry-end .primary,.q-name{font-size:17px;min-height:44px}
+  .amount-box input:not([type=checkbox]){height:50px;font-size:23px}
+  .desk-wrap{padding-top:4.8dvh}
+}
+@media(max-width:1150px){
+  .nav-in,.lobby-wrap,.desk-wrap{width:95%}
+  .stock-grid article{gap:10px;padding:12px}
+  .stock-grid .company-symbol{width:37px;height:37px}
+  .stock-grid .company-symbol .icon{width:21px}
+  .lobby{gap:18px}
+  .trade-row{gap:11px;grid-template-columns:minmax(0,1fr) minmax(127px,22%) 251px}
+  .trade-row .button.quick{font-size:12px;padding:6px 4px}
+  .quicks{gap:4px}
+  .q-head{padding:14px 15px}
+  .q-head h2{font-size:17px}
+  .entry-end .primary{min-width:132px;padding:10px;font-size:14px}
+  .order-company{gap:8px}
+  .order-company .company-symbol{width:31px;height:31px;border-radius:8px}
+  .amount-box input:not([type=checkbox]){font-size:18px}
+  .roster-line b{font-size:14px}
+  .q-index{min-width:1.7em}
+}
+@media(max-width:980px){
+  #save-state{font-size:0;margin:0;gap:0}
+  .desktop-only,.mode{display:none}
+  .queue-team{padding-inline:7px}
+  .q-index{display:none}
+  .desk{grid-template-columns:190px minmax(0,1fr);gap:12px}
+  .q-head{padding:13px 11px}
+  .q-head button{font-size:12px!important;gap:4px;padding-left:6px}
+  .q-head h2{font-size:16px}
+  .q-name{font-size:14px}
+  .ticket{padding-inline:13px}
+  .trade-row{grid-template-columns:minmax(0,1fr) minmax(109px,23%) 221px;gap:8px}
+  .trade-row .button.quick{font-size:11px}
+  .order-company .company-symbol{display:none}
+  .allocated .order-company{color:var(--stock)}
+  .order-company{font-size:13px}
+  .entry-notes p{font-size:12px}
+  .entry-notes small{font-size:11px}
+  .trade-row .amount-box input:not([type=checkbox]){font-size:16px;padding-right:42px}
+  .amount-box span{right:9px;font-size:12px}
+  .stock-grid article{padding:12px 10px}
+  .stock-grid article h3{font-size:14px}
+  .stock-grid article small{font-size:12px}
+  .stock-grid .company-symbol{width:30px;height:32px;border-radius:8px}
+  .stock-grid .company-symbol .icon{width:18px}
+  #add-team input{font-size:14px}
+  .cover-card{padding:20px}
+  .lobby{grid-template-columns:1.2fr 1fr}
+  .company-editor-grid{grid-template-columns:repeat(2,1fr)}
+  .settings-grid,.outcome-grid{gap:12px;padding-inline:10px}
+  .panel-heading{padding:14px}
+}
+@media(max-height:810px) and (min-width:761px){
+  :root{--nav:60px}
+  .lobby-wrap{padding-top:clamp(16px,3dvh,28px);padding-bottom:16px}
+  .cover-card{min-height:216px;padding:23px}
+  .metrics{padding-top:13px}
+  .hero-text h1{margin:9px 0 18px}
+  .companies-title{margin:17px 0 10px}
+  .stock-grid article{min-height:clamp(72px,11.7dvh,98px);padding-block:10px}
+  .setup{gap:14px;padding:19px}
+  .launch{gap:10px;padding-top:13px}
+  .launch .button{min-height:45px}
+  .desk-wrap{padding:16px 0}
+  .play-title{margin-bottom:14px}
+  .ticket-top{padding-block:13px}
+  .trade-list{padding:2px 0}
+  .trade-row{padding-block:clamp(6px,calc((100dvh - 638px)/12),12px)}
+  .trade-row .amount-box input:not([type=checkbox]){height:39px}
+  .ticket-foot{padding:12px 0}
+  .allocation{margin:8px 0 14px}
+  .entry-end .primary{min-height:41px}
+  .q-head{padding-top:12px;padding-bottom:12px}
+  .queue-team{padding-block:9px}
+  .team-find{margin-top:11px}
+  .progress-text{margin:7px 0 6px}
+}
+@media(max-height:705px) and (min-width:761px){
+  :root{--nav:53px}
+  .desk-wrap{padding:9px 0}
+  .nav-in .button,.play-title .button{min-height:34px;padding:7px 10px;font-size:13px}
+  .play-title{margin-bottom:8px}
+  .year-title h1{font-size:23px}
+  .ticket-top{padding:9px 0}
+  .ticket-name h2,.capital b{font-size:19px}
+  .trade-row{padding-block:5px}
+  .trade-row .amount-box input:not([type=checkbox]){height:35px;font-size:17px}
+  .trade-row .button{min-height:32px}
+  .order-company .company-symbol{height:33px;width:33px}
+  .ticket-foot{padding:8px 0 10px}
+  .amount-totals b{font-size:18px}
+  .allocation{margin:6px 0 11px}
+  .cover-card{min-height:184px;padding:18px 22px}
+  .hero-text h1{font-size:31px;margin:6px 0 15px}
+  .metrics b,.metrics div:last-child b{font-size:18px;line-height:1.4}
+  .companies-title{margin:10px 0 7px}
+  .stock-grid{gap:9px}
+}
+@media(max-width:760px){
+  :root{--nav:58px}
+  .mark{font-size:14px;gap:6px}
+  .nav-in,.desk-wrap,.lobby-wrap{width:calc(100% - 28px)}
+  .nav-in nav.row{gap:4px}
+  .nav-in .button{padding:8px;min-height:35px}
+  .desk-wrap,.lobby-wrap{padding:16px 0}
+  .lobby,.desk{display:flex;flex-direction:column;gap:15px}
+  .game-details{display:contents}
+  .cover-card{order:0;min-height:0;padding:20px}
+  .hero-text h1{font-size:28px;margin:6px 0 18px}
+  .phase{font-size:12px}
+  .metrics{padding-top:12px;grid-template-columns:1fr .8fr 1.12fr}
+  .metrics b,.metrics div:last-child b{font-size:16px;line-height:1.5}
+  .metrics small{font-size:12px}
+  .companies-title{order:2;margin:1px 0 -7px}
+  .stock-grid{order:3;gap:8px}
+  .stock-grid article{min-height:75px}
+  .setup{order:1;gap:13px}
+  .setup .roster{flex:auto;min-height:0;max-height:285px}
+  .roster:has(.no-teams){min-height:151px}
+  .no-teams svg{height:52px}
+  .no-teams strong{font-size:15px;margin-top:3px}
+  .no-teams p,.launch p{font-size:12px}
+  .launch{padding-top:14px;gap:11px}
+  .launch .button{min-height:45px}
+  .play-title{gap:10px;flex-wrap:wrap;margin:0 0 12px}
+  .stage-tools .button{min-height:32px;font-size:12px;padding:6px 10px}
+  .year-title h1{font-size:21px}
+  .stage-tools{gap:5px}
+  .round{font-size:14px}
+  .queue{padding:0}
+  .q-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:7px 13px}
+  .q-head>.split{justify-content:start;gap:12px}
+  .q-head>.progress-text{gap:5px;margin:0;font-size:12px}
+  .q-head .meter,.team-find{grid-column:1/-1;margin-top:0}
+  .queue-list{display:flex;gap:5px;flex:auto;min-height:0;overflow:auto;padding:7px}
+  .queue-team{width:auto;min-width:99px;max-width:195px;flex:0 0 auto;gap:8px;padding:6px 9px;text-align:left;background:#ffffff05}
+  .q-state,.q-name small{font-size:11px}
+  .queue-go{display:none}
+  .ticket{padding:0 15px}
+  .ticket-top{padding:12px 0}
+  .ticket-name h2{font-size:19px}
+  .capital b{font-size:17px}
+  .capital{gap:6px}
+  .trade-row{grid-template-columns:minmax(0,1fr) 126px;gap:7px 12px;padding-block:10px}
+  .order-company{font-size:15px}
+  .order-company .company-symbol{display:inline-grid}
+  .quicks{grid-column:1/-1;gap:7px}
+  .trade-row .button.quick{font-size:13px}
+  .trade-row .amount-box input:not([type=checkbox]){height:36px}
+  .won-exact{grid-column:1/-1;font-size:13px}
+  .ticket-foot{position:sticky;bottom:0;background:var(--surface);box-shadow:0 -6px 10px #0002;padding:12px 0;z-index:2}
+  .amount-totals{font-size:12px}
+  .amount-totals b{font-size:15px;margin-left:4px}
+  .allocation{margin:8px 0 12px}
+  .entry-notes small{display:none}
+  .entry-end .primary{font-size:14px;min-width:0;min-height:40px}
+  .entry-end .row{gap:4px;flex-shrink:0}
+  .layer-title,.panel-inner{padding:14px}
+  .form-stack,.file-stack{gap:10px}
+  .editor .settings-grid,.company-editor-grid,.outcome-grid{grid-template-columns:1fr;padding:12px;gap:14px}
+  .year-editor,.year-tabs{padding:14px}
+  .editor .editor-save{bottom:-14px;margin:14px -14px -14px;padding:12px 14px;gap:10px}
+  .editor .editor-save>span{font-size:12px}
+  table,.ledger{font-size:13px}
+  th,td{padding:11px}
+  .review-foot .button.primary{width:100%;min-height:40px}
+  .market-app .mark{font-size:14px}
+  .market-main .host-controls{flex-wrap:wrap}
+  .market-main .host-controls .button-row{flex-wrap:wrap}
+}
+@media(max-width:530px){
+  .nav-in nav .button span{display:none}
+  .nav-in nav .button{padding:8px}
+  .nav-in nav .ghost{border:none;background:transparent}
+  .nav-in nav .icon{height:18px;width:18px}
+  .stock-grid article{align-items:start;flex-direction:column;gap:7px;padding:13px}
+  .stock-grid article h3{font-size:14px}
+  .status{display:none}
+  .ticket-top{gap:5px}
+  .capital small{font-size:12px}
+  .ticket-name h2{font-size:17px}
+  .q-head h2,.q-head button{white-space:nowrap}
+  .entry-end{gap:8px;flex-wrap:wrap}
+  .entry-end .row{width:100%;justify-content:end}
+  .entry-end .primary{flex:1}
+  .amount-totals b{display:block;margin:0}
+  .amount-totals>span:last-child{text-align:right}
+  .order-company{font-size:14px}
+  .market-main .host-controls .button{font-size:12px;padding:8px 10px}
+  .market-main .host-controls small{display:none}
+  .rank-head .row{flex-wrap:wrap}
+}
+@media(max-width:374px){
+  #save-state,.q-head>.progress-text>span,.order-company .company-symbol{display:none}
+  .metrics b,.metrics div:last-child b{font-size:14px}
+  #add-team .button{padding-inline:10px}
+  .mark{font-size:13px}
+  .nav-in nav .button{padding:6px}
+  .trade-row{grid-template-columns:minmax(0,1fr) 106px;gap:6px}
+  .stock-grid{grid-template-columns:1fr}
+  .market-main .reveal-company-heading h2{font-size:13px;white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
+  .market-main .reveal-company-heading{padding-inline:7px}
+  .market-main .rate-badge{font-size:1.12em}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+.deck-tools{display:flex;align-items:center;gap:12px}
+.companies-title{flex-wrap:wrap;gap:4px}
+.button.deck-open{color:#ffa27b}
+.button.deck-open:hover{background:#ff845417;color:#ffb493}
+.nav-in .button,.button.subtle,.button.quick,.ticket-foot .entry-notes p,.stock-grid article small,.q-state,.q-name small,.review-foot .note{font-size:14px}
+select{appearance:none;padding-right:36px!important;background-image:linear-gradient(45deg,transparent 50%,#a4afc1 50%),linear-gradient(135deg,#a4afc1 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+@media(max-width:1150px){.trade-row .button.quick,.q-state,.q-name small{font-size:12px}}
+@media(max-width:980px){.trade-row .button.quick,.q-state,.q-name small{font-size:11px}}
+@media(max-width:760px){.trade-row .button.quick{font-size:13px}.stage-tools .button,.nav-in .button,.button.subtle{font-size:12px}.entry-notes p{font-size:12px!important}.deck-tools{gap:5px}.companies-title .button{padding:5px}.companies-title .count{display:none}.companies-title h2{font-size:16px}}
+@media(max-width:355px){.deck-tools svg{display:none}}
+@media(min-width:1700px) and (min-height:970px){.button.quick{font-size:17px}}</style>
+</head>
+<body>
+  <div id="app"></div>
+  <dialog id="panel" aria-labelledby="dialog-title"></dialog>
+  <dialog id="confirm" aria-labelledby="confirm-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>게임을 실행하려면 브라우저에서 자바스크립트를 허용해 주세요.</noscript>
+  <script>'use strict';
+
+const Market=(()=>{const eventScenario={"title":"주식 투자 게임","sample":true,"initialCash":1000000,"companies":[{"id":"c1","name":"가상 기업 A","sector":"연습 종목","color":"#fc8155"},{"id":"c2","name":"가상 기업 B","sector":"연습 종목","color":"#7bafff"},{"id":"c3","name":"가상 기업 C","sector":"연습 종목","color":"#62d8b0"},{"id":"c4","name":"가상 기업 D","sector":"연습 종목","color":"#c9a0ff"},{"id":"c5","name":"가상 기업 E","sector":"연습 종목","color":"#e9b960"},{"id":"c6","name":"가상 기업 F","sector":"연습 종목","color":"#74d3df"}],"years":[{"title":"연습 1년차","briefing":"연습용 게임입니다. 팀별로 여섯 회사에 투자할 금액을 정하세요.","outcomes":[{"companyId":"c1","information":"","story":"연습용 시장에서 가상 기업 A의 연간 실적이 발표되었습니다.","rate":-2,"tease":"actual"},{"companyId":"c2","information":"","story":"연습용 시장에서 가상 기업 B의 연간 실적이 발표되었습니다.","rate":3,"tease":"actual"},{"companyId":"c3","information":"","story":"연습용 시장에서 가상 기업 C의 연간 실적이 발표되었습니다.","rate":-4,"tease":"actual"},{"companyId":"c4","information":"","story":"연습용 시장에서 가상 기업 D의 연간 실적이 발표되었습니다.","rate":5,"tease":"actual"},{"companyId":"c5","information":"","story":"연습용 시장에서 가상 기업 E의 연간 실적이 발표되었습니다.","rate":-6,"tease":"actual"},{"companyId":"c6","information":"","story":"연습용 시장에서 가상 기업 F의 연간 실적이 발표되었습니다.","rate":7,"tease":"actual"}]},{"title":"연습 2년차","briefing":"연습용 게임입니다. 팀별로 여섯 회사에 투자할 금액을 정하세요.","outcomes":[{"companyId":"c1","information":"","story":"연습용 시장에서 가상 기업 A의 연간 실적이 발표되었습니다.","rate":4,"tease":"actual"},{"companyId":"c2","information":"","story":"연습용 시장에서 가상 기업 B의 연간 실적이 발표되었습니다.","rate":-5,"tease":"actual"},{"companyId":"c3","information":"","story":"연습용 시장에서 가상 기업 C의 연간 실적이 발표되었습니다.","rate":6,"tease":"actual"},{"companyId":"c4","information":"","story":"연습용 시장에서 가상 기업 D의 연간 실적이 발표되었습니다.","rate":-7,"tease":"actual"},{"companyId":"c5","information":"","story":"연습용 시장에서 가상 기업 E의 연간 실적이 발표되었습니다.","rate":2,"tease":"actual"},{"companyId":"c6","information":"","story":"연습용 시장에서 가상 기업 F의 연간 실적이 발표되었습니다.","rate":-3,"tease":"actual"}]},{"title":"연습 3년차","briefing":"연습용 게임입니다. 팀별로 여섯 회사에 투자할 금액을 정하세요.","outcomes":[{"companyId":"c1","information":"","story":"연습용 시장에서 가상 기업 A의 연간 실적이 발표되었습니다.","rate":-6,"tease":"actual"},{"companyId":"c2","information":"","story":"연습용 시장에서 가상 기업 B의 연간 실적이 발표되었습니다.","rate":7,"tease":"actual"},{"companyId":"c3","information":"","story":"연습용 시장에서 가상 기업 C의 연간 실적이 발표되었습니다.","rate":-2,"tease":"actual"},{"companyId":"c4","information":"","story":"연습용 시장에서 가상 기업 D의 연간 실적이 발표되었습니다.","rate":3,"tease":"actual"},{"companyId":"c5","information":"","story":"연습용 시장에서 가상 기업 E의 연간 실적이 발표되었습니다.","rate":-4,"tease":"actual"},{"companyId":"c6","information":"","story":"연습용 시장에서 가상 기업 F의 연간 실적이 발표되었습니다.","rate":5,"tease":"actual"}]},{"title":"연습 4년차","briefing":"연습용 게임입니다. 팀별로 여섯 회사에 투자할 금액을 정하세요.","outcomes":[{"companyId":"c1","information":"","story":"연습용 시장에서 가상 기업 A의 연간 실적이 발표되었습니다.","rate":2,"tease":"actual"},{"companyId":"c2","information":"","story":"연습용 시장에서 가상 기업 B의 연간 실적이 발표되었습니다.","rate":-3,"tease":"actual"},{"companyId":"c3","information":"","story":"연습용 시장에서 가상 기업 C의 연간 실적이 발표되었습니다.","rate":4,"tease":"actual"},{"companyId":"c4","information":"","story":"연습용 시장에서 가상 기업 D의 연간 실적이 발표되었습니다.","rate":-5,"tease":"actual"},{"companyId":"c5","information":"","story":"연습용 시장에서 가상 기업 E의 연간 실적이 발표되었습니다.","rate":6,"tease":"actual"},{"companyId":"c6","information":"","story":"연습용 시장에서 가상 기업 F의 연간 실적이 발표되었습니다.","rate":-7,"tease":"actual"}]},{"title":"연습 5년차","briefing":"연습용 게임입니다. 팀별로 여섯 회사에 투자할 금액을 정하세요.","outcomes":[{"companyId":"c1","information":"","story":"연습용 시장에서 가상 기업 A의 연간 실적이 발표되었습니다.","rate":-4,"tease":"actual"},{"companyId":"c2","information":"","story":"연습용 시장에서 가상 기업 B의 연간 실적이 발표되었습니다.","rate":5,"tease":"actual"},{"companyId":"c3","information":"","story":"연습용 시장에서 가상 기업 C의 연간 실적이 발표되었습니다.","rate":-6,"tease":"actual"},{"companyId":"c4","information":"","story":"연습용 시장에서 가상 기업 D의 연간 실적이 발표되었습니다.","rate":7,"tease":"actual"},{"companyId":"c5","information":"","story":"연습용 시장에서 가상 기업 E의 연간 실적이 발표되었습니다.","rate":-2,"tease":"actual"},{"companyId":"c6","information":"","story":"연습용 시장에서 가상 기업 F의 연간 실적이 발표되었습니다.","rate":3,"tease":"actual"}]},{"title":"연습 6년차","briefing":"연습용 게임입니다. 팀별로 여섯 회사에 투자할 금액을 정하세요.","outcomes":[{"companyId":"c1","information":"","story":"연습용 시장에서 가상 기업 A의 연간 실적이 발표되었습니다.","rate":6,"tease":"actual"},{"companyId":"c2","information":"","story":"연습용 시장에서 가상 기업 B의 연간 실적이 발표되었습니다.","rate":-7,"tease":"actual"},{"companyId":"c3","information":"","story":"연습용 시장에서 가상 기업 C의 연간 실적이 발표되었습니다.","rate":2,"tease":"actual"},{"companyId":"c4","information":"","story":"연습용 시장에서 가상 기업 D의 연간 실적이 발표되었습니다.","rate":-3,"tease":"actual"},{"companyId":"c5","information":"","story":"연습용 시장에서 가상 기업 E의 연간 실적이 발표되었습니다.","rate":4,"tease":"actual"},{"companyId":"c6","information":"","story":"연습용 시장에서 가상 기업 F의 연간 실적이 발표되었습니다.","rate":-5,"tease":"actual"}]},{"title":"연습 7년차","briefing":"연습용 게임입니다. 팀별로 여섯 회사에 투자할 금액을 정하세요.","outcomes":[{"companyId":"c1","information":"","story":"연습용 시장에서 가상 기업 A의 연간 실적이 발표되었습니다.","rate":-2,"tease":"actual"},{"companyId":"c2","information":"","story":"연습용 시장에서 가상 기업 B의 연간 실적이 발표되었습니다.","rate":3,"tease":"actual"},{"companyId":"c3","information":"","story":"연습용 시장에서 가상 기업 C의 연간 실적이 발표되었습니다.","rate":-4,"tease":"actual"},{"companyId":"c4","information":"","story":"연습용 시장에서 가상 기업 D의 연간 실적이 발표되었습니다.","rate":5,"tease":"actual"},{"companyId":"c5","information":"","story":"연습용 시장에서 가상 기업 E의 연간 실적이 발표되었습니다.","rate":-6,"tease":"actual"},{"companyId":"c6","information":"","story":"연습용 시장에서 가상 기업 F의 연간 실적이 발표되었습니다.","rate":7,"tease":"actual"}]},{"title":"연습 8년차","briefing":"연습용 게임입니다. 팀별로 여섯 회사에 투자할 금액을 정하세요.","outcomes":[{"companyId":"c1","information":"","story":"연습용 시장에서 가상 기업 A의 연간 실적이 발표되었습니다.","rate":4,"tease":"actual"},{"companyId":"c2","information":"","story":"연습용 시장에서 가상 기업 B의 연간 실적이 발표되었습니다.","rate":-5,"tease":"actual"},{"companyId":"c3","information":"","story":"연습용 시장에서 가상 기업 C의 연간 실적이 발표되었습니다.","rate":6,"tease":"actual"},{"companyId":"c4","information":"","story":"연습용 시장에서 가상 기업 D의 연간 실적이 발표되었습니다.","rate":-7,"tease":"actual"},{"companyId":"c5","information":"","story":"연습용 시장에서 가상 기업 E의 연간 실적이 발표되었습니다.","rate":2,"tease":"actual"},{"companyId":"c6","information":"","story":"연습용 시장에서 가상 기업 F의 연간 실적이 발표되었습니다.","rate":-3,"tease":"actual"}]}]};
+
+                                                                     
+
+class GameError extends Error { status        ; constructor(message        , status = 400) { super(message); this.status = status; } }
+function requireThat(test         , message        , status = 400)               { if (!test) throw new GameError(message, status); }
+const isMoney = (x         )              => typeof x === "number" && Number.isSafeInteger(x) && x >= 0;
+const clean = (s         , max        , label        , required = true) => {
+  requireThat(typeof s === "string" && s.length <= max, `${label}을(를) ${max}자 이내로 입력해주세요.`);
+  const v = s.trim(); requireThat(!required || v.length > 0, `${label}을(를) 입력해주세요.`); return v;
+};
+
+function validateConfig(raw     )         {
+  requireThat(raw && typeof raw === "object", "게임 설정을 확인해주세요.");
+  const title = clean(raw.title, 50, "게임 이름");
+  requireThat(isMoney(raw.initialCash) && raw.initialCash >= 1 && raw.initialCash <= 1_000_000_000_000, "시작 자금은 1원부터 1조 원까지 입력할 수 있습니다.");
+  requireThat(Array.isArray(raw.companies) && raw.companies.length === 6, "회사는 정확히 6개가 필요합니다.");
+  const companies = raw.companies.map((c     , i        ) => ({ id: `c${i+1}`, name: clean(c.name, 24, "회사 이름"), sector: clean(c.sector, 24, "업종", false), color: /^#[0-9a-f]{6}$/i.test(c.color) ? c.color : "#fe7852" }));
+  requireThat(new Set(companies.map((c     ) => c.name.normalize("NFKC").toLocaleLowerCase())).size === 6, "회사 이름은 서로 다르게 입력해주세요.");
+  requireThat(Array.isArray(raw.years) && raw.years.length >= 1 && raw.years.length <= 30, "진행 연수는 1~30년으로 설정해주세요.");
+  const years = raw.years.map((y     , yi        ) => {
+    requireThat(Array.isArray(y.outcomes) && y.outcomes.length === 6, `${yi+1}년차의 회사별 정보를 모두 입력해주세요.`);
+    return { title: clean(y.title, 60, "연차 제목"), briefing: clean(y.briefing, 3000, "시장 이야기", false), outcomes: y.outcomes.map((o     , i        ) => {
+      requireThat(typeof o.rate === "number" && Number.isFinite(o.rate) && o.rate >= -100 && o.rate <= 10000 && Math.abs(o.rate * 100 - Math.round(o.rate * 100)) < 0.000001, `${yi+1}년차 변동률은 -100%~10,000%, 소수 둘째 자리까지 입력해주세요.`);
+      requireThat(o.tease === undefined || o.tease === "actual" || o.tease === "reverse", `${yi+1}년차 방향 연출 설정을 확인해주세요.`);
+      return { companyId: companies[i].id, information: clean(o.information, 2000, "투자 전 정보", false), story: clean(o.story, 2000, "결과 스토리", false), rate: o.rate, tease: o.tease ?? "actual" };
+    }) };
+  });
+  return { title, initialCash: raw.initialCash, companies, years, sample: raw.sample !== false };
+}
+
+function defaultConfig(title = eventScenario.title)         {
+  // Validation rebuilds nested objects. Edits in one room never change another.
+  return validateConfig({ ...eventScenario, title });
+}
+
+function addTeam(room      , id        , tokenHash        , name         , now        ) {
+  requireThat(room.phase === "lobby", "이미 시작된 게임입니다. 새로운 팀은 입장할 수 없습니다.", 409);
+  const trimmed = clean(name, 20, "닉네임");
+  requireThat(!room.teams.some(t => t.name.normalize("NFKC").toLocaleLowerCase() === trimmed.normalize("NFKC").toLocaleLowerCase()), "이미 사용 중인 닉네임입니다. 다른 이름을 입력해주세요.", 409);
+  room.teams.push({ id, tokenHash, name:trimmed, balance:room.config.initialCash, allocations:null, joinedAt:now });
+}
+
+function submitInvestment(room      , team      , year         , amounts         ) {
+  requireThat(year === room.year, "연차가 변경되었습니다. 새로고침 후 다시 확인해주세요.", 409);
+  requireThat(room.phase === "investing", "지금은 투자를 제출할 수 없습니다.", 409);
+  requireThat(Array.isArray(amounts) && amounts.length === 6 && amounts.every(isMoney), "투자금은 0 이상의 정수로 입력해주세요.");
+  const total = (amounts            ).reduce((a,b)=>a+b,0);
+  requireThat(Number.isSafeInteger(total) && total <= team.balance, "투자금 합계가 보유 현금을 초과합니다.");
+  if (team.allocations) { requireThat(JSON.stringify(team.allocations) === JSON.stringify(amounts), "제출한 투자는 수정할 수 없습니다.", 409); return; }
+  team.allocations = [...amounts]            ;
+}
+
+function settleRound(room      ) {
+  const outcomes = room.config.years[room.year-1].outcomes;
+  const settlements = room.teams.map(team => {
+    requireThat(team.allocations, "모든 팀의 투자가 제출되어야 합니다.", 409);
+    const opening = team.balance;
+    // Per-company profit is rounded to the nearest won. Integer basis points avoid floating-point drift.
+    const exactProfit = team.allocations.reduce((sum, amount, i) => {
+      const numerator = BigInt(amount) * BigInt(Math.round(outcomes[i].rate * 100));
+      const rounded = numerator >= 0n ? (numerator + 5000n) / 10000n : -((-numerator + 4999n) / 10000n);
+      return sum + rounded;
+    }, 0n);
+    const profit = Number(exactProfit);
+    requireThat(Number.isSafeInteger(opening + profit) && opening + profit >= 0, "정산 금액이 처리 가능한 범위를 초과했습니다.");
+    team.balance = opening + profit;
+    const record = { teamId:team.id, name:team.name, opening, allocations:[...team.allocations], profit, balance:team.balance };
+    team.allocations = null;
+    return record;
+  });
+  room.history.push({ year:room.year, title:room.config.years[room.year-1].title, outcomes:structuredClone(outcomes), settlements });
+  room.phase = room.year === room.config.years.length ? "finished" : "settled";
+}
+
+function hostCommand(room      , action        , body     ) {
+  if (action === "configure") {
+    requireThat(room.phase === "lobby", "게임 시작 후에는 시나리오를 수정할 수 없습니다.", 409);
+    room.config = validateConfig(body.config);
+    room.teams.forEach(t => { t.balance = room.config.initialCash; });
+    return;
+  }
+  if (action === "remove") {
+    requireThat(room.phase === "lobby", "팀 내보내기는 입장 대기 중에만 가능합니다.", 409);
+    requireThat(room.teams.some(t => t.id === body.teamId), "팀을 찾을 수 없습니다.", 404);
+    room.teams = room.teams.filter(t => t.id !== body.teamId); return;
+  }
+  if (action === "start") {
+    requireThat(room.phase === "lobby" && room.teams.length > 0, "한 팀 이상 입장한 후 게임을 시작해주세요.", 409);
+    validateConfig(room.config); room.phase = "investing"; room.year = 1; return;
+  }
+  requireThat(body.year === room.year, "진행 단계가 변경되었습니다. 화면을 다시 확인해주세요.", 409);
+  if (action === "reopen") {
+    requireThat(room.phase === "investing", "투자 시간에만 제출을 되돌릴 수 있습니다.", 409);
+    const team = room.teams.find(t=>t.id===body.teamId); requireThat(team, "팀을 찾을 수 없습니다.", 404); team.allocations = null; return;
+  }
+  if (action === "cash") {
+    requireThat(room.phase === "investing", "투자 시간에만 현금 보유 처리가 가능합니다.", 409);
+    const team = room.teams.find(t=>t.id===body.teamId); requireThat(team, "팀을 찾을 수 없습니다.",404);
+    requireThat(!team.allocations, "이미 제출한 팀입니다.",409); team.allocations = Array(6).fill(0); return;
+  }
+  if (action === "animate") {
+    requireThat(room.phase === "investing" && room.teams.length > 0 && room.teams.every(t=>t.allocations), "모든 팀이 투자를 제출해야 결과를 공개할 수 있습니다.",409);
+    room.usedDirection = false; room.phase = "suspense"; room.phaseStartedAt = Date.now(); return;
+  }
+  if (action === "direction") {
+    requireThat(room.phase === "suspense", "결과 연출을 시작한 후 방향을 공개해주세요.",409);
+    room.usedDirection = true; room.phase = "direction"; room.phaseStartedAt = Date.now(); return;
+  }
+  if (action === "reveal") {
+    requireThat(room.phase === "direction" || room.phase === "suspense", "결과 연출을 시작해주세요.",409);
+    room.companyIndex = 0;
+    room.phase = "reason"; room.phaseStartedAt = Date.now(); return;
+  }
+  if (action === "showRate" || action === "nextCompany") {
+    const index = room.companyIndex;
+    requireThat(index !== undefined && body.companyId === room.config.companies[index].id, "공개 중인 회사가 바뀌었습니다.",409);
+    if (action === "showRate") {
+      if (room.phase === "companyRate") return;
+      requireThat(room.phase === "reason", "먼저 이 회사의 결과 이유를 확인해주세요.",409);
+      room.phase = "companyRate";
+    } else {
+      requireThat(room.phase === "companyRate", "등락률 공개 후 다음 회사로 이동할 수 있습니다.",409);
+      if (index + 1 === room.config.companies.length) {
+        delete room.companyIndex;
+        room.phase = "reveal";
+      } else {
+        room.companyIndex = index + 1;
+        room.phase = "reason";
+      }
+    }
+    room.phaseStartedAt = Date.now(); return;
+  }
+  if (action === "chart") { requireThat(room.phase === "reveal", "결과 공개 후 그래프를 확인해주세요.",409); room.phase="chart"; return; }
+  if (action === "settle") {
+    if ((room.phase === "settled" || room.phase === "finished") && room.history.some(h=>h.year===room.year)) return;
+    requireThat(room.phase === "reveal" || room.phase === "chart", "최종 결과 공개 후 정산할 수 있습니다.",409); settleRound(room); return;
+  }
+  if (action === "next") { requireThat(room.phase === "settled" && room.year < room.config.years.length, "다음 연차를 시작할 수 없습니다.",409); room.year++; room.phase="investing"; return; }
+  throw new GameError("알 수 없는 요청입니다.");
+}
+
+function projectRoom(room      , revision        , tokenHash               )           {
+  const isHost = tokenHash !== null && tokenHash === room.hostHash;
+  const me = tokenHash ? room.teams.find(t => t.tokenHash === tokenHash) : undefined;
+  const current = room.phase === "lobby" ? null : room.config.years[room.year-1];
+  const index = room.companyIndex;
+  const outcome = index === undefined ? undefined : current?.outcomes[index];
+  // Never send the other five results to the floor or the phones mid-reveal.
+  const spotlight = outcome && index !== undefined && (room.phase === "reason" || room.phase === "companyRate")
+    ? { index, companyId:outcome.companyId, ...(room.phase === "reason"
+        ? {story:outcome.story}
+        : {rate:outcome.rate, reversed:!!room.usedDirection && outcome.tease === "reverse" && outcome.rate !== 0}) }
+    : null;
+  const reveal = ["reveal","chart","settled","finished"].includes(room.phase);
+  return {
+    code:room.code,title:room.config.title,initialCash:room.config.initialCash,companies:room.config.companies,
+    totalYears:room.config.years.length,phase:room.phase,year:room.year,revision,
+    phaseStartedAt:room.phaseStartedAt ?? null,serverNow:Date.now(),spotlight,
+    directions:current && (room.phase === "direction" || (room.phase === "reveal" && room.usedDirection !== false)) ? current.outcomes.map(o => {
+      const sign = Math.sign(o.rate) * (o.tease === "reverse" ? -1 : 1);
+      return {companyId:o.companyId,direction:sign > 0 ? "up"          : sign < 0 ? "down"          : "flat"         };
+    }) : null,
+    teams:room.teams.map(t=>({id:t.id,name:t.name,balance:t.balance,submitted:!!t.allocations})),
+    submittedCount:room.teams.filter(t=>t.allocations).length,
+    current:current ? {title:current.title,briefing:current.briefing,information:current.outcomes.map(o=>({companyId:o.companyId,text:o.information}))} : null,
+    results:room.history, revealed:reveal ? room.config.years[room.year-1].outcomes : null,
+    sample:room.config.sample,role:isHost?"host":me?"player":"board",
+    me:me?{id:me.id,name:me.name,balance:me.balance,allocations:me.allocations}:null,
+    ...(isHost?{config:room.config}:{}),
+  };
+}
+
+return {defaultConfig,validateConfig,addTeam,submitInvestment,hostCommand,projectRoom,GameError};})();
+
+const $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const won=n=>new Intl.NumberFormat('ko-KR').format(n), short=n=>n>=1e8?`${Number((n/1e8).toFixed(2))}억`:n>=1e4?`${Number((n/1e4).toFixed(1))}만`:won(n), pct=n=>`${n>0?'+':''}${Number(n.toFixed(2))}%`;
+const iconPaths={chart:'M4 20V10m8 10V4m8 16V8',grid:'M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z',people:'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-3.87M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8m8-7.87a4 4 0 0 1 0 7.75',check:'M20 6 9 17l-5-5',copy:'M9 9h12v12H9zM5 15H3V3h12v2',monitor:'M3 3h18v14H3zm5 18h8m-4-4v4',phone:'M6 2h12v20H6zm4 17h4',lock:'M5 11h14v10H5zm3 0V7a4 4 0 0 1 8 0v4',settings:'M4 7h16M4 17h16M8 4v6m8 4v6',help:'M9 9a3 3 0 1 1 5 2.2c-1.3.8-2 1.2-2 2.8m0 3v.1M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20',play:'m8 4 12 8-12 8z',plus:'M12 4v16M4 12h16',x:'m6 6 12 12M6 18 18 6',wallet:'M3 5h17v15H3zm0 0V3h14v2m-1 6h5v5h-5z',activity:'M2 12h5l3-8 4 16 3-8h5',leaf:'M4 20 17 7M4 16C1 7 9 2 21 3c1 12-4 19-13 16',star:'m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z',bag:'M5 7h14l2 14H3zm3 0V5a4 4 0 0 1 8 0v2',car:'m5 6-3 8v6h3v-3h14v3h3v-6l-3-8zM3 12h18M6 14v1m12-1v1',expand:'M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6',radio:'M8 8a6 6 0 0 0 0 8m8-8a6 6 0 0 1 0 8M4 4a12 12 0 0 0 0 16M20 4a12 12 0 0 1 0 16m-8-8v.01'};
+const icon=(name,cls='')=>`<svg class="icon ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${iconPaths[name]||iconPaths.chart}"/></svg>`;
+const phases={lobby:'입장 대기',investing:'투자 접수 중',suspense:'결과 연출 중',direction:'방향 공개',reason:'결과 스토리',companyRate:'등락률 공개',reveal:'전체 결과',chart:'주가 그래프',settled:'정산 완료',finished:'게임 종료'};
+
+Object.assign(iconPaths,{
+  unlock:'M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0m-4 7v3',
+  kitchen:'M6 14a5 5 0 1 1 1-10 6 6 0 0 1 10 0 5 5 0 1 1 1 10v7H6zM6 17h12',
+  beauty:'M6 10h12l2 4v7H4v-7zM9 10V6h6v4M8 3h8m-4 0v3m-2 9h4',
+  tower:'M3 21h18M5 21V5l9-2v18m0-12h5v12M8 8h2m-2 4h2m-2 4h2',
+  park:'M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm0-10a8 8 0 1 1 0 16 8 8 0 0 1 0-16ZM7 22l5-10 5 10M4 10h6m4 0h6m-8-8v6M6.4 4.4l4.2 4.2m2.8 0 4.2-4.2M5 22h14',
+  rise:'M3 17l7-7 4 4 7-8m-7 0h7v7',
+  fall:'M3 7l7 7 4-4 7 8m-7 0h7v-7',
+  flat:'M3 12h18m-5-5 5 5-5 5'
+});
+const symbol=(c,i)=>`<span class="company-symbol" style="color:${c.color};background:${c.color}18">${icon(['unlock','kitchen','beauty','tower','star','park'][i])}</span>`;
+const button=(action,text,cls='ghost',extra='')=>`<button class="button ${cls}" data-action="${action}" ${extra}>${text}</button>`;
+
+const amountUnit=10000;
+function cashText(n){
+  const a=Math.abs(n),man=Math.trunc(a/amountUnit),tail=a%amountUnit;
+  return (n<0?'-':'')+(man?won(man)+'만 ':'')+(tail||!man?won(tail)+'원':'원');
+}
+const draftTotal=draft=>draft.reduce((sum,x)=>sum+Number(x||0),0);
+function incrementFor(balance,kind){
+  if(kind!=='25'&&kind!=='50')return 0;
+  // Always use the cash at the start of this year, irrespective of the draft.
+  return Math.floor(balance/(amountUnit*(kind==='25'?4:2)))*amountUnit;
+}
+function amountForButton(balance,draft,kind){
+  const remaining=balance-draftTotal(draft);
+  const step=kind==='remaining'?remaining:incrementFor(balance,kind);
+  return step>0&&step<=remaining?step:0;
+}
+function useAmountButton(balance,draft,index,kind){
+  if(kind==='clear'){draft[index]='';return;}
+  const add=amountForButton(balance,draft,kind);
+  if(add)draft[index]=String(Number(draft[index]||0)+add);
+}
+
+function progressAction(){
+  return {lobby:'start',investing:'animate',suspense:'reveal',direction:'reveal',reason:'showRate',companyRate:'nextCompany',reveal:'settle',chart:'settle',settled:'next'}[D.phase];
+}
+
+iconPaths.shrink='M9 3v6H3m12-6v6h6M9 21v-6H3m12 6v-6h6';
+function fullscreenActive(){
+  return !!(document.fullscreenElement||document.webkitFullscreenElement);
+}
+function fullscreenIcon(){
+  return fullscreenActive()?icon('shrink'):icon('expand');
+}
+function fullscreenButton(){
+  const active=fullscreenActive(),label=active?'전체 화면 종료':'전체 화면';
+  return button('fullscreen',fullscreenIcon(),'icon-button',`title="${label}" aria-label="${label}" aria-pressed="${active}"`);
+}
+function updateFullscreen(){
+  const active=fullscreenActive(),label=active?'전체 화면 종료':'전체 화면';
+  document.documentElement?.classList.toggle('is-fullscreen',active);
+  const control=document.querySelector('[data-action="fullscreen"]');
+  if(control){
+    control.innerHTML=fullscreenIcon();
+    control.setAttribute('aria-label',label);
+    control.setAttribute('aria-pressed',String(active));
+    control.title=label;
+  }
+  if(!window.ResizeObserver)syncRevealAnimation();
+}
+async function toggleFullscreen(){
+  try{
+    const root=document.documentElement;
+    if(fullscreenActive())await (document.exitFullscreen||document.webkitExitFullscreen).call(document);
+    else await (root.requestFullscreen||root.webkitRequestFullscreen).call(root);
+    updateFullscreen();
+  }catch{toast('이 브라우저에서는 전체 화면을 사용할 수 없습니다.');}
+}
+document.addEventListener('fullscreenchange',updateFullscreen);
+document.addEventListener('webkitfullscreenchange',updateFullscreen);
+
+
+
+// All changes are local to the host. The room uses the same won-based accounting as the phone edition.
+const SCREEN = location.hash === '#screen';
+const STORAGE_KEY = 'unlock.market.operator.v1.' + location.pathname.replace(/index\.html$/i,'');
+const FORMAT = 'unlock-market-operator/1';
+const emptyOrder = () => Array(6).fill('');
+const clock = () => new Date().toISOString();
+const unique = () => Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+function check(value, message='백업 파일의 게임 기록을 확인해 주세요.') {
+  if(!value) throw new Error(message);
+}
+function fresh(config=Market.defaultConfig()){
+  return {format:FORMAT,serial:0,selected:null,drafts:{},room:{
+    code:'LOCAL', hostHash:'operator', createdAt:clock(), config:Market.validateConfig(config),
+    teams:[], phase:'lobby', year:1, history:[]
+  }};
+}
+const normalized = s => s.trim().normalize('NFKC').toLocaleLowerCase();
+function suggestedName(s){
+  const used = new Set(s.room.teams.map(t=>normalized(t.name)));
+  let n=1;
+  while(used.has(n+'팀')) n++;
+  return n+'팀';
+}
+function registerTeam(s,name,id='t'+(++s.serial),joinedYear=s.room.year) {
+  const r=s.room;
+  check(['lobby','investing'].includes(r.phase),'투자 입력 중에만 팀을 추가할 수 있습니다.');
+  check(!r.teams.some(t=>t.id===id));
+  // A new team starts with the original cash and has no entries in settled years.
+  const group={...r,phase:'lobby'};
+  try { Market.addTeam(group,id,'local-'+id,name,clock()); }
+  catch(e) { throw Error(e.message.replaceAll('닉네임','팀 이름')); }
+  const t=r.teams.at(-1);
+  t.joinedYear=joinedYear;
+  if(!s.selected)s.selected=id;
+  return t;
+}
+function newTeams(s,names){
+  const firstEmpty = !s.room.teams.some(t=>!t.allocations);
+  const added=names.map(name=>registerTeam(s,name||suggestedName(s)));
+  if(firstEmpty)s.selected=added[0].id;
+}
+function renameTeam(s,id,name){
+  const r=s.room, t=r.teams.find(team=>team.id===id);
+  check(t && ['lobby','investing'].includes(r.phase));
+  check(name.trim() && name.trim().length<=20,'팀 이름은 1~20자로 입력해 주세요.');
+  check(!r.teams.some(item=>item!==t && normalized(item.name)===normalized(name)),'이미 사용 중인 팀 이름입니다.');
+  t.name=name.trim();
+  for(const h of r.history){
+    const line=h.settlements.find(x=>x.teamId===id);
+    if(line)line.name=t.name;
+  }
+}
+function dropTeam(s,id){
+  const r=s.room, t=r.teams.find(team=>team.id===id);
+  check(t && t.joinedYear===r.year && ['lobby','investing'].includes(r.phase),'정산 기록이 있는 팀은 삭제할 수 없습니다.');
+  check(r.phase==='lobby'||r.teams.length>1,'진행 중에는 한 팀 이상이 필요합니다.');
+  r.teams=r.teams.filter(team=>team!==t);
+  delete s.drafts[id];
+  if(s.selected===id)s.selected=r.teams[0]?.id||null;
+}
+function stepRoom(r,action,extra={}){
+  Market.hostCommand(r,action,{year:r.year,...extra});
+}
+// Parse decimal 만 원 as text, so 0.0001만 원 always means 1원, including a residual cash sweep.
+function toWon(value){
+  let str=String(value).trim();
+  if(!str)return 0;
+  if(str.includes(',')&&!/^\d{1,3}(,\d{3})+(\.\d{0,4})?$/.test(str))return NaN;
+  str=str.replaceAll(',','');
+  if(!/^(?:\d+(?:\.\d{0,4})?|\.\d{1,4})$/.test(str))return NaN;
+  const [whole,fraction='']=str.split('.');
+  const n=Number((whole||'0')+fraction.padEnd(4,'0'));
+  return Number.isSafeInteger(n)?n:NaN;
+}
+function inMan(n){
+  if(!n)return '';
+  const text=String(n).padStart(5,'0');
+  return (text.slice(0,-4)+'.'+text.slice(-4)).replace(/\.?0+$/,'');
+}
+function inspectOrder(s,t){
+  const values=t.allocations||((s.drafts[t.id]||emptyOrder()).map(toWon));
+  const total=draftTotal(values),left=t.balance-total;
+  const malformed=values.some(v=>!Number.isSafeInteger(v)||v<0)||!Number.isSafeInteger(total);
+  return {values,total,left,malformed,valid:!malformed && left>=0};
+}
+function lockTeam(s,id){
+  const r=s.room, t=r.teams.find(x=>x.id===id);
+  check(t&&!t.allocations,'이미 확정된 팀입니다.');
+  const {values,valid}=inspectOrder(s,t);
+  check(valid,'금액을 다시 확인해 주세요.');
+  Market.submitInvestment(r,t,r.year,values);
+  delete s.drafts[id];
+  const i=r.teams.indexOf(t);
+  const next=[...r.teams.slice(i+1),...r.teams.slice(0,i)].find(x=>!x.allocations);
+  if(next)s.selected=next.id;
+}
+function unlockTeam(s,id){
+  const t=s.room.teams.find(x=>x.id===id);
+  check(t?.allocations,'수정할 팀을 선택해 주세요.');
+  s.drafts[id]=t.allocations.map(inMan);
+  stepRoom(s.room,'reopen',{teamId:id});
+  s.selected=id;
+}
+function playTo(r,phase,index,usedDirection){
+  if(phase==='investing')return;
+  stepRoom(r,'animate');
+  if(phase==='suspense')return;
+  if(usedDirection||phase==='direction')stepRoom(r,'direction');
+  if(phase==='direction')return;
+  stepRoom(r,'reveal');
+  for(let i=0;i<6;i++){
+    const companyId=r.config.companies[i].id;
+    if(i===index&&phase==='reason')return;
+    stepRoom(r,'showRate',{companyId});
+    if(i===index&&phase==='companyRate')return;
+    stepRoom(r,'nextCompany',{companyId});
+  }
+  check(phase==='reveal');
+}
+// Replay the original orders. Never trust uploaded balances, prices outside the scenario or displayed profits.
+function restore(raw){
+  check(raw?.format===FORMAT && raw.room,'운영자 버전에서 저장한 진행 백업 파일을 선택해 주세요.');
+  const old=raw.room,s=fresh(old.config),r=s.room;
+  check(Number.isSafeInteger(raw.serial)&&raw.serial>=0&&raw.serial<=1e9);
+  s.serial=raw.serial;
+  check(Array.isArray(old.teams)&&Array.isArray(old.history)&&Number.isInteger(old.year)&&old.year>=1&&old.year<=r.config.years.length);
+  const settled=['finished','settled'].includes(old.phase);
+  check(old.history.length===old.year-(settled?0:1));
+  if(old.phase==='lobby')check(old.year===1);
+  for(const t of old.teams){
+    check(typeof t.id==='string'&&/^t[1-9]\d*$/.test(t.id)&&Number(t.id.slice(1))<=s.serial);
+    check(Number.isInteger(t.joinedYear)&&t.joinedYear>=1&&t.joinedYear<=old.year);
+    registerTeam(s,t.name,t.id,t.joinedYear);
+  }
+  if(old.phase!=='lobby'){
+    const all=r.teams;
+    for(let year=1;year<=old.year;year++){
+      r.teams=all.filter(t=>t.joinedYear<=year);
+      stepRoom(r,year===1?'start':'next');
+      const past=old.history[year-1];
+      if(past){
+        check(past.year===year && past.settlements.length===r.teams.length);
+        const records=new Map(past.settlements.map(line=>[line.teamId,line]));
+        for(const t of r.teams){
+          const line=records.get(t.id);check(line);
+          Market.submitInvestment(r,t,year,line.allocations);
+        }
+        playTo(r,'reveal',null,false);
+        stepRoom(r,'settle');
+        for(const t of r.teams)check(t.balance===records.get(t.id).balance);
+      }else{
+        check(year===old.year&&!settled);
+        for(let i=0;i<all.length;i++){
+          const a=old.teams[i].allocations;
+          if(a!==null)Market.submitInvestment(r,all[i],year,a);
+        }
+        playTo(r,old.phase,old.companyIndex,old.usedDirection===true);
+        if(Number.isSafeInteger(old.phaseStartedAt)&&old.phaseStartedAt<=Date.now())r.phaseStartedAt=old.phaseStartedAt;
+      }
+    }
+  }
+  check(r.phase===old.phase && r.year===old.year);
+  for(const [i,t] of r.teams.entries()){
+    check(t.balance===old.teams[i].balance);
+    const d=raw.drafts?.[t.id];
+    if(d!==undefined){
+      check(r.phase==='investing'&&!t.allocations&&Array.isArray(d)&&d.length===6&&d.every(v=>typeof v==='string'&&v.length<=24));
+      s.drafts[t.id]=d.slice();
+    }
+  }
+  s.selected=r.teams.find(t=>t.id===raw.selected)?.id||r.teams[0]?.id||null;
+  return s;
+}
+let state=fresh(), storageOK=true, storageSnapshot=null, corrupt=false, stale=false;
+let D=null,busy=false,error='',serverClockOffset=0,presentationEnteredAt=null,editor=null,editorYear=0,originalConfig='';
+let rev=0, deskView='entry', activeDialog='', pickedYear=0, popup=null, showRanks=false;
+const room=()=>state.room;
+const currentTeam=()=>room().teams.find(t=>t.id===state.selected);
+const allReady=()=>room().teams.length>0&&room().teams.every(t=>!!t.allocations);
+function openStore(){
+  try{
+    storageSnapshot=localStorage.getItem(STORAGE_KEY);
+    if(storageSnapshot){
+      try {state=restore(JSON.parse(storageSnapshot));}
+      catch {corrupt=true;storageOK=false;}
+    }else{
+      localStorage.setItem(STORAGE_KEY+'.probe','1');
+      localStorage.removeItem(STORAGE_KEY+'.probe');
+    }
+  }catch{storageOK=false;}
+}
+function assertCurrent(){
+  if(storageOK){
+    try{stale=localStorage.getItem(STORAGE_KEY)!==storageSnapshot;}
+    catch{storageOK=false;}
+  }
+  check(!stale,'다른 운영 창에서 게임이 변경되었습니다. 새로고침한 뒤 이어서 진행해 주세요.');
+}
+function persist(){
+  if(!corrupt&&!stale)try{
+    const next=JSON.stringify(state);
+    localStorage.setItem(STORAGE_KEY,next);
+    storageSnapshot=next;
+    storageOK=true;
+  }catch{storageOK=false;}
+  syncStorageLabel();
+}
+function commit(fn){
+  assertCurrent();
+  const draft=structuredClone(state);
+  fn(draft);
+  state=draft;
+  persist();
+}
+function onCommand(action,details={}){
+  commit(s=>{
+    stepRoom(s.room,action,details);
+    if(action==='start'||action==='next'){
+      s.drafts={};
+      s.selected=s.room.teams[0].id;
+    }
+  });
+  deskView='entry';
+  render();
+}
+
+
+// One persistent board. Only published outcomes are used for chart geometry.
+const directionLabel = value => ({up:'상승',down:'하락',flat:'보합'}[value]);
+const rateDirection = rate => rate > 0 ? 'up' : rate < 0 ? 'down' : 'flat';
+const directionSign = value => ({up:1,down:-1,flat:0}[value] || 0);
+const presentationAge = () => presentationEnteredAt !== null ? Math.max(0,Date.now()-presentationEnteredAt) : D?.phaseStartedAt ? Math.max(0,Date.now()+serverClockOffset-D.phaseStartedAt) : 60000;
+let revealFrame=0, chartObserver=null;
+// Give both live phases one timeline. Only the head changes course at disclosure.
+let leadInMs=0;
+function rememberRevealTransition(view){
+  if(!D||view.year!==D.year||view.phase==='suspense')leadInMs=0;
+  else if(view.phase==='direction'&&D.phase==='suspense')leadInMs=presentationAge();
+}
+const clampPlot=(n,min,max)=>Math.max(min,Math.min(n,max));
+const fixed=n=>n.toFixed(2);
+const chartView=(width,height)=>`0 0 ${width} ${height}`;
+function chartDimensions(svg){
+  const rect=svg.getBoundingClientRect?.();
+  return {width:Math.max(1,Math.round(rect?.width||480)),height:Math.max(1,Math.round(rect?.height||184))};
+}
+
+function annualSeries(company, revealed=D.revealed) {
+  const rounds=[...(D.results||[])];
+  if(revealed&&!rounds.some(r=>r.year===D.year))rounds.push({year:D.year,outcomes:revealed});
+  let value=100;
+  return [{year:0,value},...rounds.sort((a,b)=>a.year-b.year).map(r=>{
+    value*=1+(r.outcomes.find(o=>o.companyId===company.id)?.rate||0)/100;
+    return {year:r.year,value};
+  })];
+}
+function annualArtwork(company,width,height){
+  const points=annualSeries(company),values=points.map(p=>p.value);
+  const low=Math.min(...values),high=Math.max(...values);
+  const range=Math.max(high-low,Math.max(high,100)*.18),middle=(high+low)/2;
+  const font=clampPlot(Math.min(width/34,height/9),9,22);
+  const edge=clampPlot(width*.025,6,24),bottom=height-font-9;
+  const yCenter=(bottom+4)/2,gridHeight=Math.min(width*.46,Math.max(1,bottom-10))*.78;
+  // In year one, keep the short segment proportional to its horizontal span.
+  const visibleWidth=(width-2*edge)*Math.max(1,points.at(-1).year)/D.totalYears;
+  const travel=Math.min(gridHeight,Math.max(width*.1,visibleWidth*1.42));
+  const x=year=>edge+(width-2*edge)*year/D.totalYears;
+  const y=value=>yCenter-(value-middle)/range*travel;
+  const radius=clampPlot(width/130,2.6,6);
+  const available=Math.max(2,Math.floor((width-2*edge)/(font*2.35)));
+  const stride=Math.max(1,Math.ceil(D.totalYears/available));
+  const years=Array.from({length:D.totalYears+1},(_,i)=>i).filter(i=>i===0||i===D.totalYears||(i%stride===0&&D.totalYears-i>=stride*.7));
+  const grids=[-.5,0,.5].map(k=>`M${edge} ${fixed(yCenter+k*gridHeight)}H${width-edge}`).join(' ');
+  return `<path class="plot-grid" d="${grids}"/>
+    ${years.map(year=>`<line class="year-grid" x1="${x(year)}" x2="${x(year)}" y1="4" y2="${bottom}"/><text class="year-label" font-size="${font}" x="${x(year)}" y="${height-3}" text-anchor="${year===0?'start':year===D.totalYears?'end':'middle'}">${year===0?'시작':year+'년'}</text>`).join('')}
+    <polyline class="annual-line" points="${points.map(p=>`${x(p.year).toFixed(1)},${y(p.value).toFixed(1)}`).join(' ')}"/>
+    ${points.map((p,i)=>`<circle class="annual-point ${i===points.length-1?'latest':''}" cx="${x(p.year).toFixed(1)}" cy="${y(p.value).toFixed(1)}" r="${i===points.length-1?radius+1:radius*.72}"/>`).join('')}`;
+}
+function companyChart(company){
+  return `<svg class="annual-chart" data-annual-chart="${company.id}" data-years="${D.totalYears}" viewBox="0 0 480 184" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${esc(company.name)} 누적 흐름, 시작부터 ${D.totalYears}년차까지. 세로축 수치는 표시하지 않습니다.">${annualArtwork(company,480,184)}</svg>`;
+}
+function liveChart(company,teaser){
+  const id=`trail-${company.id}`;
+  return `<svg data-reveal-chart="${company.id}" viewBox="0 0 480 184" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${esc(company.name)}, ${teaser?directionLabel(teaser)+' 방향 연출, 퍼센트 비공개':'결과 공개 대기 중'}">
+    <defs>
+      <linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="50%" y2="0">
+        <stop offset="0" stop-color="currentColor" stop-opacity="0"/>
+        <stop offset=".12" stop-color="currentColor" stop-opacity=".12"/>
+        <stop offset=".48" stop-color="currentColor" stop-opacity=".78"/>
+        <stop offset=".85" stop-color="currentColor"/>
+      </linearGradient>
+    </defs>
+    <path class="plot-grid"/><path class="plot-midline"/>
+    <path class="plot-fill" fill="url(#${id})"/>
+    <path class="plot-line" stroke="url(#${id})"/>
+    <path class="plot-guide"/>
+    <path class="plot-tip" d="M 2 0 L -12 -7 L -8 0 L -12 7 Z"/>
+  </svg>`;
+}
+
+function storyDuration(story){
+  return Math.max(4000,Math.min(30000,1000+Math.ceil((story||'').length/6)*500));
+}
+function storyElapsed(){
+  return Math.max(0,Date.now()+serverClockOffset-D.phaseStartedAt);
+}
+let storyTimer=null;
+function syncStoryTimer(isPresenter,publish){
+  clearTimeout(storyTimer);
+  storyTimer=null;
+  if(!isPresenter||busy||D?.phase!=='reason'||!D.spotlight)return;
+  const {companyId,story}=D.spotlight;
+  const year=D.year,started=D.phaseStartedAt;
+  const remaining=storyDuration(story)-storyElapsed();
+  storyTimer=setTimeout(()=>{
+    if(!busy&&D?.phase==='reason'&&D.year===year&&D.phaseStartedAt===started&&D.spotlight?.companyId===companyId){
+      publish(companyId);
+    }
+  },Math.max(error?2500:0,remaining));
+}
+function spotlightScreen(){
+  const {index,companyId,story,rate,reversed}=D.spotlight;
+  const company=D.companies.find(c=>c.id===companyId);
+  const reading=D.phase==='reason',duration=storyDuration(story);
+  const age=reading?storyElapsed():presentationAge();
+  const sign=reading?'pending':rateDirection(rate);
+  const position=String(index+1).padStart(2,'0'),total=String(D.companies.length).padStart(2,'0');
+  const stepper=D.companies.map((_,i)=>`<i class="${i===index?'current':i<index?'done':''}"></i>`).join('');
+  const color=company.color;
+  const reason=story||'올해의 등락률을 곧 공개합니다.';
+  const title=reading?'결과 스토리':'연간 등락률';
+  const effect=age<700&&!error;
+  return `<section class="reveal-stage company-spotlight ${sign} ${reading?'reading':'published'} ${effect?'entering':''}" data-focus="${companyId}" style="--company-color:${color};--elapsed:-${age}ms;--reading:${duration}ms" aria-live="polite" aria-atomic="true" aria-label="${D.year}년차 ${title}">
+    <div class="spot-progress"><span>${D.year}년차</span><div class="spot-steps" aria-hidden="true">${stepper}</div><span><b>${position}</b> / ${total}</span></div>
+    <div class="spot-center">
+      <div class="spot-name">${symbol(company,index)}<h2>${esc(company.name)}</h2></div>
+      <div class="spot-content">
+        ${reading?`<p class="spot-story${reason.length>100?' extended':''}" tabindex="0">${esc(reason)}</p>`:
+        `<div class="spot-result">
+          <strong class="spot-number">${icon(sign==='up'?'rise':sign==='down'?'fall':'flat')}${pct(rate)}</strong>
+          <div class="spot-direction">${reversed?'<span class="reversal-tag">반전</span>':''}${directionLabel(sign)}</div>
+        </div>`}
+      </div>
+    </div>
+    <div class="spot-track" aria-hidden="true">${reading?'<i></i>':''}</div>
+  </section>`;
+}
+
+function presentationScreen() {
+  if(D.spotlight)return spotlightScreen();
+  const phase=D.phase,live=['suspense','direction'].includes(phase),final=!!D.revealed;
+  const age=presentationAge(),impact=phase==='reveal'&&age<600;
+  return `<section class="reveal-stage stage-${phase}" aria-label="${D.year}년차 회사별 시장"><div class="result-matrix">${D.companies.map((c,i)=>{
+    const result=final?D.revealed.find(o=>o.companyId===c.id):null;
+    const teaser=D.directions?.find(o=>o.companyId===c.id)?.direction;
+    const direction=result?rateDirection(result.rate):teaser;
+    const reversed=result&&teaser&&teaser!==direction;
+    const info=D.current?.information?.find(o=>o.companyId===c.id)?.text;
+    return `<article class="reveal-company ${direction||'pending'} ${final?'is-final':''}" style="--company-color:${c.color}">
+      <div class="reveal-company-heading">${symbol(c,i)}<div><h2>${esc(c.name)}</h2><span>${esc(c.sector)}${reversed?' <span class="reversal-tag">반전</span>':''}</span></div>
+        ${result?`<strong class="rate-badge${impact?' number-enter':''}" style="animation-delay:-${age}ms">${pct(result.rate)}</strong>`:`<span class="market-status">${phase==='lobby'?'READY':live?'LIVE':'MARKET'}</span>`}</div>
+      <div class="reveal-plot">${live?liveChart(c,teaser):companyChart(c)}</div>
+      ${!result&&(live||info)?`<div class="reveal-company-footer">${live?teaser?`<strong class="direction-word">${directionLabel(teaser)}<span>최종 퍼센트는 아직 비공개</span></strong>`:'<span class="suspense-label">결과 공개 대기 중</span><b class="mystery-value">? %</b>':`<p class="reveal-story" tabindex="0">${esc(info)}</p>`}</div>`:''}
+    </article>`;
+  }).join('')}</div></section>`;
+}
+// Sample a stable, unbounded sequence. A point keeps the same price as it
+// travels left, even across a resize or a phase change.
+function marketNoise(seed,k){
+  let z=Math.imul(k,0x9e3779b1)^Math.imul(seed,0x85ebca6b);
+  z=Math.imul(z^(z>>>16),0x7feb352d);
+  z=Math.imul(z^(z>>>15),0x846ca68b);
+  return ((z^(z>>>16))>>>0)/2147483648-1;
+}
+function smoothMarket(seed,t,period){
+  const z=t/period+seed*.713,k=Math.floor(z),u=z-k;
+  // Mostly straight segments with a short rounded join at each turn.
+  const f=u<.16?u*u/.2688:u>.84?1-(1-u)*(1-u)/.2688:(u-.08)/.84;
+  return (1-f)*marketNoise(seed,k)+f*marketNoise(seed,k+1);
+}
+function marketHeight(index,year,t,signal,turnAt){
+  const seed=year*23+index+1;
+  const v=.52*smoothMarket(seed,t,1050)+.34*smoothMarket(seed+127,t,447)+.14*smoothMarket(seed+257,t,209);
+  if(!signal||t<=turnAt)return v;
+  const u=clampPlot((t-turnAt)/1150,0,1),blend=u*u*(3-2*u);
+  return v*(1-.64*blend)+directionSign(signal)*.66*blend;
+}
+function marketTrace(index,year,time,signal,turnAt,width,height){
+  const mid=width/2,center=height/2;
+  const amplitude=Math.min(height*.405,width*.17);
+  const y=t=>center-amplitude*marketHeight(index,year,t,signal,turnAt);
+  const history=5500,step=50,first=time-history,speed=mid/history;
+  const line=[`M0 ${fixed(y(first))}`];
+  // Keep all sample times on the same lattice, so even the bends drift as one.
+  for(let t=(Math.floor(first/step)+1)*step;t<time;t+=step){
+    line.push(`L${fixed((t-first)*speed)} ${fixed(y(t))}`);
+  }
+  const headY=y(time);
+  line.push(`L${fixed(mid)} ${fixed(headY)}`);
+  const angle=clampPlot(Math.atan2(headY-y(time-115),115*speed)*180/Math.PI,-57,57);
+  const scale=clampPlot(Math.min(width/395,height/115),.78,1.9);
+  return {path:line.join(' '),x:mid,y:headY,angle,scale};
+}
+function sizeLivePlot(plot,width,height){
+  plot.width=width;plot.height=height;
+  plot.svg.setAttribute?.('viewBox',chartView(width,height));
+  const mid=height/2,delta=Math.min(height*.33,width*.15);
+  plot.grid.setAttribute('d',`M0 ${mid-delta}H${width} M0 ${mid+delta}H${width} M${width*.25} 0V${height} M${width*.5} 0V${height} M${width*.75} 0V${height}`);
+  plot.baseline.setAttribute('d',`M0 ${mid}H${width}`);
+}
+function drawTrace(plot,time){
+  const {width,height,signal,index}=plot;
+  const trace=marketTrace(index,D.year,time,signal,leadInMs,width,height);
+  const {x,y,scale,angle,path}=trace;
+  plot.line.setAttribute('d',path);
+  plot.fill.setAttribute('d',`${path} V${height} H0Z`);
+  plot.guide.setAttribute('d',`M${x+10*scale} ${fixed(y)}H${width}`);
+  plot.tip.setAttribute('transform',`translate(${x} ${fixed(y)}) rotate(${fixed(angle)}) scale(${fixed(scale)})`);
+}
+function syncRevealAnimation(){
+  if(revealFrame)window.cancelAnimationFrame(revealFrame);
+  revealFrame=0;
+  chartObserver?.disconnect();chartObserver=null;
+  if(!D||document.hidden||!document.querySelectorAll)return;
+  const live=['suspense','direction'].includes(D.phase);
+  const svgs=[...document.querySelectorAll(live?'[data-reveal-chart]':'[data-annual-chart]')];
+  if(!svgs.length)return;
+  const reduced=!!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const plots=new Map(),boxes=new Map();
+  const liveTime=()=>leadInMs+(reduced?(D.phase==='direction'?2100:0):presentationAge());
+  const size=(svg,width,height)=>{
+    if(width<1||height<1)return;
+    const plot=plots.get(svg);
+    if(!plot||plot.width===width&&plot.height===height)return;
+    if(live){
+      sizeLivePlot(plot,width,height);
+      drawTrace(plot,liveTime());
+    }else{
+      plot.width=width;plot.height=height;
+      svg.setAttribute('viewBox',chartView(width,height));
+      svg.innerHTML=annualArtwork(plot.company,width,height);
+    }
+  };
+  if(window.ResizeObserver)chartObserver=new window.ResizeObserver(entries=>{
+    for(const {target,contentRect} of entries)size(boxes.get(target),Math.round(contentRect.width),Math.round(contentRect.height));
+  });
+  const dimensions=svgs.map(chartDimensions);
+  svgs.forEach((svg,index)=>{
+    const id=live?svg.dataset.revealChart:svg.dataset.annualChart;
+    const company=D.companies.find(c=>c.id===id);
+    if(!company)return;
+    const plot={svg,company,index,width:0,height:0};
+    if(live)Object.assign(plot,{
+      signal:D.phase==='direction'?D.directions?.find(o=>o.companyId===id)?.direction:null,
+      grid:svg.querySelector('.plot-grid'),baseline:svg.querySelector('.plot-midline'),
+      line:svg.querySelector('.plot-line'),fill:svg.querySelector('.plot-fill'),
+      guide:svg.querySelector('.plot-guide'),tip:svg.querySelector('.plot-tip'),
+    });
+    plots.set(svg,plot);
+    size(svg,dimensions[index].width,dimensions[index].height);
+    // Observe the CSS container so the animated SVG's own bounds never feed back into layout.
+    const container=svg.parentElement||svg;
+    boxes.set(container,svg);chartObserver?.observe(container);
+  });
+  if(!live||reduced||!window.requestAnimationFrame)return;
+  let prior=-Infinity;
+  const tick=timestamp=>{
+    if(document.hidden||!D||!['suspense','direction'].includes(D.phase)){revealFrame=0;return;}
+    // No duration cap. All companies share a single animation clock.
+    if(timestamp-prior>=15){
+      prior=timestamp;
+      const time=liveTime();
+      for(const plot of plots.values())drawTrace(plot,time);
+    }
+    revealFrame=window.requestAnimationFrame(tick);
+  };
+  revealFrame=window.requestAnimationFrame(tick);
+}
+document.addEventListener('visibilitychange',syncRevealAnimation);
+if(!window.ResizeObserver)window.addEventListener?.('resize',syncRevealAnimation);
+window.matchMedia?.('(prefers-reduced-motion: reduce)').addEventListener?.('change',syncRevealAnimation);
+
+
+function field(path,label,value,{type='text',max=2000,min,step,rows,placeholder=''}={}){return `<label>${label}${rows?`<textarea id="edit-${path}" data-path="${path}" rows="${rows}" maxlength="${max}" placeholder="${esc(placeholder)}">${esc(value)}</textarea>`:`<input id="edit-${path}" data-path="${path}" type="${type}" value="${esc(value)}" ${type==='number'?`min="${min??0}" max="${max}" step="${step??1}"`:`maxlength="${max}"`} ${path.endsWith('.sector')?'':'required'}>`}</label>`;}
+function editScreen(){if(!editor){editor=structuredClone(D.config);originalConfig=JSON.stringify(D.config);}const y=editor.years[editorYear];return `<form id="editor-form" class="editor"><div class="notice"><span>운영자 전용</span> 전광판에는 공개할 차례가 된 결과만 표시됩니다.</div><section class="panel"><div class="panel-heading"><h2>게임 기본 설정</h2><div class="button-row"><label class="button small ghost">불러오기<input id="import-file" type="file" accept=".json,application/json" hidden></label>${button('export-config','내보내기','small ghost','type="button"')}</div></div><div class="settings-grid">${field('title','게임 이름',editor.title,{max:50})}${field('initialCash','시작 자금 (원)',editor.initialCash,{type:'number',min:1,max:1e12})}<label>진행 연수<input id="year-count" type="number" min="1" max="30" value="${editor.years.length}" required><small>기본 8년 · 1~30년 설정 가능</small></label></div></section><section class="panel"><div class="panel-heading"><h2>6개의 회사</h2><span class="muted">회사 이름과 업종을 자유롭게 바꾸세요</span></div><div class="company-editor-grid">${editor.companies.map((c,i)=>`<div class="company-edit">${symbol(c,i)}${field(`companies.${i}.name`,'회사 이름',c.name,{max:24})}${field(`companies.${i}.sector`,'업종',c.sector,{max:24})}</div>`).join('')}</div></section><section class="panel"><div class="panel-heading"><h2>연차별 시나리오</h2><span class="muted">투자 전 정보 / 결과 공개 후 이야기</span></div><div class="year-tabs" role="tablist" aria-label="편집할 연차">${editor.years.map((_,i)=>button('edit-year',`${i+1}년차`,i===editorYear?'active':'',`type="button" role="tab" aria-selected="${i===editorYear}" data-index="${i}"`)).join('')}</div><div class="year-editor">${field(`years.${editorYear}.title`,'연차 제목',y.title,{max:60})}${field(`years.${editorYear}.briefing`,'시장 공통 이야기 <span class="label-tag">투자 전에 공개</span>',y.briefing,{max:3000,rows:3})}${editor.companies.map((c,i)=>`<div class="outcome-editor"><h3><i style="background:${c.color}"></i>${esc(c.name)}</h3><div class="outcome-grid">${field(`years.${editorYear}.outcomes.${i}.information`,'투자 전 정보',y.outcomes[i].information,{rows:3,placeholder:'참가자가 판단할 수 있는 뉴스나 힌트'})}${field(`years.${editorYear}.outcomes.${i}.story`,'결과 스토리 <span class="label-tag secret">공개 전 비밀</span>',y.outcomes[i].story,{rows:3,placeholder:'결과 공개 시 보여줄 이야기'})}<div>${field(`years.${editorYear}.outcomes.${i}.rate`,'연간 등락률 (%)',y.outcomes[i].rate,{type:'number',min:-100,max:10000,step:.01})}<small>30 = +30%<br>-20 = -20%</small>${teaseField(editorYear,i,y.outcomes[i])}</div></div></div>`).join('')}</div></section><div class="editor-save"><span>시나리오는 게임 시작 전까지 수정할 수 있습니다.</span><button class="button primary" ${busy?'disabled':''}>${busy?'저장 중…':'시나리오 저장'}</button></div></form>`;}
+function validImport(c){if(!c||typeof c.title!=='string'||!Number.isSafeInteger(c.initialCash)||!Array.isArray(c.companies)||c.companies.length!==6||!Array.isArray(c.years)||c.years.length<1||c.years.length>30)throw Error('파일 구조를 확인해주세요.');if(!c.companies.every((x,i)=>x&&x.id===`c${i+1}`&&typeof x.name==='string'&&typeof x.sector==='string'&&/^#[0-9a-f]{6}$/i.test(x.color)))throw Error('회사 정보를 확인해주세요.');if(!c.years.every(y=>y&&typeof y.title==='string'&&typeof y.briefing==='string'&&Array.isArray(y.outcomes)&&y.outcomes.length===6&&y.outcomes.every((o,i)=>o&&o.companyId===`c${i+1}`&&typeof o.information==='string'&&typeof o.story==='string'&&Number.isFinite(o.rate)&&(o.tease===undefined||['actual','reverse'].includes(o.tease)))))throw Error('연차별 정보를 확인해주세요.');return c;}
+function downloadJson(data,name){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+
+function teaseField(year,index,outcome){return `<label class="tease-setting">방향 연출<select id="edit-years.${year}.outcomes.${index}.tease" data-path="years.${year}.outcomes.${index}.tease"><option value="actual" ${outcome.tease!=='reverse'?'selected':''}>실제 방향</option><option value="reverse" ${outcome.tease==='reverse'?'selected':''}>반대 방향 · 낚시</option></select><small>반대 방향을 먼저 보여주고 마지막에 실제 퍼센트를 공개합니다. 0%는 보합으로 표시합니다.</small></label>`;}
+
+
+Object.assign(iconPaths,{
+  arrow:'M4 12h16m-7-7 7 7-7 7',left:'M20 12H4m7-7-7 7 7 7',
+  download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',upload:'M12 15V3m-5 5 5-5 5 5M4 15v5h16v-5',
+  edit:'M14 5l5 5M4 20l5-1L21 7l-4-4L5 15z',trash:'M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15m-8 4v7m4-7v7',
+  checkCircle:'M22 12a10 10 0 1 1-3-7M8 11l4 4 9-11',file:'M5 3h10l4 4v14H5zM14 3v5h5M9 12h6M9 16h4',
+  teams:'M2 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 1 0 0 8M20 7v6m-3-3h6',
+  list:'M4 5h16v14H4zM4 10h16M4 14.5h16M10 5v14', reset:'M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7',
+  minus:'M5 12h14', down:'M6 9l6 6 6-6', presentation:'M3 4h18v13H3zM7 21h10m-5-4v4M7 13l3-4 3 2 4-5',
+  folder:'M3 5h7l2 3h9v12H3zM7 13h10',cup:'M7 3v5c0 4 2 7 5 7s5-3 5-7V3zM7 5H3v2c0 3 2 5 5 5m9-7h4v2c0 3-2 5-5 5m-4 3v5m-5 1h10',
+  alert:'M12 2 1 21h22zM12 9v5m0 3v.1',search:'M17 17l5 5M10 18a8 8 0 1 0 0-16 8 8 0 1 0 0 16'
+});
+const el=id=>document.getElementById(id);
+const btn=(a,label,cls='ghost',attrs='')=>button(a,label,cls,'type="button" '+attrs);
+const svgBtn=(a,key,title,attrs='')=>btn(a,icon(key),'only-icon',`title="${esc(title)}" aria-label="${esc(title)}" ${attrs}`);
+const idAttr=t=>`data-id="${t.id}"`;
+const n2=n=>String(n).padStart(2,'0');
+const tidyCash=n=>n>0&&n%100000000===0?won(n/100000000)+'억 원':cashText(n);
+const logo=()=>`<div class="mark"><svg viewBox="0 0 36 32" aria-hidden="true" fill="currentColor"><path d="M1 20 9 12v18H1zm12-4 8-8v22h-8zm12-8 8-8v30h-8z"/></svg><span>UNLOCK <b>MARKET</b></span></div>`;
+function toast(text,bad=false){
+  const t=el('toast');
+  t.className=bad?'bad':'';
+  t.innerHTML=icon(bad?'alert':'checkCircle')+esc(text);
+  t.hidden=false;
+  clearTimeout(toast.timeout);
+  toast.timeout=setTimeout(()=>t.hidden=true,bad?4800:2200);
+}
+function report(e){
+  const message=e?.message||'처리하지 못했습니다. 입력값을 다시 확인해 주세요.';
+  if(el('panel').open){
+    const p=el('panel-error');p.textContent=message;p.hidden=false;
+    p.scrollIntoView({block:'nearest'});
+  }else toast(message,true);
+}
+function promptChoice(title,note,label,fn,danger=false,options=''){
+  const dialog=el('confirm');
+  dialog.innerHTML=`<div class="confirm-body"><h2 id="confirm-title">${esc(title)}</h2>
+    <p>${esc(note)}</p>${options}
+    <div class="row end">${btn('cancel','취소')}${btn('accept',esc(label),danger?'danger':'primary')}</div></div>`;
+  dialog.oncancel=null;
+  dialog.querySelector('[data-action="cancel"]').onclick=()=>dialog.close();
+  dialog.querySelector('[data-action="accept"]').onclick=()=>{
+    dialog.close();
+    try{fn();}catch(e){report(e);}
+  };
+  dialog.showModal();
+  dialog.querySelector('[data-action="'+(danger?'cancel':'accept')+'"]').focus();
+}
+function panel(key,title,body,extra='',focus=''){
+  const p=el('panel');
+  const same=activeDialog===key && p.open;
+  const oldTop=same?p.querySelector('.panel-inner')?.scrollTop:0;
+  activeDialog=key;
+  p.className='layer '+extra;
+  p.innerHTML=`<header class="layer-title"><h2 id="dialog-title">${esc(title)}</h2>${svgBtn('dismiss','x','닫기')}</header>
+    <div class="panel-inner"><p class="warning" id="panel-error" role="alert" hidden></p>${body}</div>`;
+  if(!p.open)p.showModal();
+  if(focus&&el(focus)){el(focus).focus({preventScroll:true});el(focus).select?.();}
+  p.querySelector('.panel-inner').scrollTop=oldTop||0;
+}
+function closePanel(){
+  if(showRanks){showRanks=false;pushScreen();}
+  el('panel').close();
+  el('panel').innerHTML='';
+  activeDialog='';editor=null;
+}
+function dismiss(){
+  if(activeDialog==='settings'&&editor&&JSON.stringify(editor)!==originalConfig){
+    promptChoice('설정을 닫을까요?','저장하지 않은 변경 사항은 사라집니다.','저장하지 않고 닫기',closePanel,true);
+  }else closePanel();
+}
+function syncStorageLabel(){
+  const label=el('save-state');
+  if(label){
+    label.classList.toggle('unsaved',!storageOK||stale);
+    label.innerHTML=storageOK&&!stale?icon('checkCircle')+'자동 저장됨':icon('alert')+'저장 확인 필요';
+  }
+  const bar=el('storage-alert');
+  if(bar){
+    bar.hidden=storageOK&&!stale;
+    if(!bar.hidden)bar.textContent=stale?'다른 창에서 내용이 바뀌었습니다. 이 창을 새로고침해 주세요.':
+      corrupt?'기존 저장본을 읽을 수 없습니다. 백업 관리에서 파일을 복원하거나 새 게임을 시작해 주세요.':
+      '자동 저장을 사용할 수 없습니다. 창을 닫기 전에 백업 관리에서 진행 파일을 저장해 주세요.';
+  }
+}
+const hasScreen=()=>!!popup&&!popup.closed;
+function head(){
+  return `<header class="nav"><div class="nav-in"><div class="row">${logo()}<span class="mode">운영자 모드</span></div>
+    <nav class="row">
+      <span id="save-state"></span>
+      ${btn('files',icon('folder')+'<span>백업 관리</span>','subtle','title="진행 백업 · 복원 · 새 게임" aria-label="백업 관리"')}
+      ${btn('screen',icon('monitor')+'<span>'+(hasScreen()?'전광판 보기':'전광판 열기')+'</span>','ghost','title="프로젝터용 별도 창 열기" aria-label="전광판 열기"')}
+      ${fullscreenButton()}
+    </nav></div></header><div id="storage-alert" role="alert" hidden></div>`;
+}
+function cover(){
+  const prices=[104,99,103,87,92,76,71,77,62,67,75,73,86,81,66,60,69,52,45,49,36,30,43,31,16,23];
+  const candles=prices.slice(1).map((p,i)=>{
+    const h=prices[i],x=10+14*i,up=h>=p;
+    return `<g stroke="${up?'#ff8a56':'#697992'}" fill="${up?'#fa7943':'#8192ae'}"><path d="M${x} ${Math.min(h,p)-6-i%5}V${Math.max(h,p)+7+i%3}"/><rect x="${x-3}" y="${Math.min(h,p)}" width="6" height="${Math.max(2,Math.abs(p-h))}" rx=".8"/></g>`;
+  }).join('');
+  const line='M0 121 26 116 51 104 66 106 90 84 115 79 142 87 163 106 182 94 192 97 212 75 234 81 259 57 278 64 299 42 316 47 349 13';
+  return `<svg class="cover" aria-hidden="true" viewBox="0 0 366 154" preserveAspectRatio="none">
+    <defs>
+     <pattern id="paper" x="0" y="0" width="28" height="26" patternUnits="userSpaceOnUse"><path d="M28 0H0V26" stroke="#a5abc6" stroke-opacity=".24" stroke-width=".75" fill="none"/></pattern>
+     <linearGradient id="candleFill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff7236" stop-opacity=".38"/><stop offset="1" stop-color="#ff7236" stop-opacity="0"/></linearGradient>
+    </defs><rect width="366" height="154" fill="url(#paper)"/>
+    <g opacity=".45" transform="translate(-7,10)">${candles}</g>
+    <path d="${line}V154H0Z" fill="url(#candleFill)"/>
+    <path d="${line}" stroke="#ff854f" stroke-linejoin="round" stroke-width="2.4" fill="none" vector-effect="non-scaling-stroke"/>
+    <circle cx="349" cy="13" r="11" fill="#ff773f" opacity=".2"/><circle cx="349" cy="13" r="4.5" fill="#ff935c" stroke="#ffdcc5" stroke-width="1.5"/>
+    </svg>`;
+}
+function teamForm(){
+  return `<form id="add-team" class="row">
+      <input id="team-name" maxlength="20" autocomplete="off" placeholder="팀 이름 입력 · 기본 ${suggestedName(state)}" aria-label="추가할 팀 이름">
+      <button class="button primary" type="submit">${icon('plus')}팀 추가</button></form>`;
+}
+function teamList(){
+  const {teams,year,phase}=room();
+  return `<div class="roster" id="roster">${teams.length?teams.map((t,i)=>`<div class="roster-line">
+      <span class="num">${n2(i+1)}</span><b>${esc(t.name)}</b>
+      ${phase!=='lobby'?`<small>${cashText(t.balance)}</small>`:''}
+      ${svgBtn('rename','edit',t.name+' 이름 수정',idAttr(t))}
+      ${year===t.joinedYear&&(phase==='lobby'||teams.length>1)?svgBtn('remove','trash',t.name+' 삭제',idAttr(t)):''}
+    </div>`).join(''):`<div class="no-teams">
+      <svg width="112" height="82" viewBox="0 0 112 82" fill="none" aria-hidden="true"><g stroke="#465267" stroke-width="1.7"><circle cx="31" cy="32" r="10" fill="#222c3a"/><circle cx="81" cy="32" r="10" fill="#222c3a"/><path d="M10 61a21 18 0 0 1 42 0v2H10zm50 0a21 18 0 0 1 42 0v2H60z" fill="#212b3a"/></g><g fill="#303c50" stroke="#778398" stroke-width="2"><circle cx="56" cy="26" r="15"/><path d="M27 67a29 24 0 0 1 58 0v3H27z"/></g><circle cx="79" cy="61" r="13" stroke="#181e29" stroke-width="3.5" fill="#ff865a"/><path d="M79 55v12m-6-6h12" stroke="#321e17" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <strong>첫 팀을 추가해 주세요</strong><p>이름을 비워 두면 1팀부터 자동으로 번호를 붙여요.</p></div>`}</div>`;
+}
+const teamHeading=()=>`<div class="split"><h2>참가 팀 <span class="count">${room().teams.length}</span></h2>${btn('bulk',icon('teams')+'여러 팀 추가','subtle')}</div>`;
+function lobbyView(){
+  return `<main class="lobby-wrap"><div class="lobby">
+    <section class="game-details">
+      <div class="cover-card">
+        ${cover()}
+        <div class="hero-text"><div class="phase"><i></i>${D.sample?'연습용 시나리오':'게임 준비'}</div><h1>${esc(D.title)}</h1></div>
+        <div class="metrics">
+          <div><small>팀당 시작 자금</small><b>${tidyCash(D.initialCash)}</b></div>
+          <div><small>진행 기간</small><b>${D.totalYears}년</b></div>
+          <div><small>정산 방식</small><b>매년 현금 정산</b></div>
+        </div>
+      </div>
+      <div class="split companies-title"><h2>투자 회사 <span class="count">6</span></h2><div class="deck-tools"><input type="file" id="load-deck" accept=".json,application/json" hidden>${btn('pick-deck',icon('upload')+'시나리오 불러오기','subtle deck-open','title="이 브라우저에서 시나리오 파일 열기"')}${btn('settings',icon('settings')+'게임 설정','subtle','title="시작 자금, 진행 연수, 시나리오 변경"')}</div></div>
+      <div class="stock-grid">${D.companies.map((c,i)=>`<article>${symbol(c,i)}<div><h3>${esc(c.name)}</h3><small>${esc(c.sector)}</small></div></article>`).join('')}</div>
+    </section>
+    <section class="setup card">${teamHeading()}${teamForm()}${teamList()}
+      <div class="launch"><p>${icon('edit')}게임 시작 후 운영자가 팀별 투자금을 입력합니다.</p>
+        ${btn('start',''+(D.sample?'연습 게임 시작':'게임 시작')+' ','primary full large',D.teams.length?'':'disabled')}</div>
+    </section></div></main>`;
+}
+function teamManager(){
+  panel('teams','팀 관리',`<div class="manager">${teamHeading()}${teamForm()}${teamList()}
+    <p class="note">${D.year}년차에 추가한 팀은 ${cashText(D.initialCash)}으로 시작합니다. 정산 기록이 있는 팀은 이름만 수정할 수 있습니다.</p></div>`,'','team-name');
+}
+function openBulk(){
+  panel('bulk','여러 팀 추가',`<form id="many-form" class="form-stack">
+    <label for="how-many">추가할 팀 수</label>
+    <div class="stepper">${svgBtn('fewer','minus','한 팀 줄이기')}<input type="number" id="how-many" value="4" min="1" max="200" required>${svgBtn('more','plus','한 팀 늘리기')}</div>
+    <p class="note">${esc(suggestedName(state))}부터 빈 번호를 순서대로 붙입니다. 추가한 뒤 이름을 바꿀 수 있습니다.</p>
+    <label for="bulk-names">팀 이름 목록 <small>선택 사항</small></label>
+    <textarea id="bulk-names" rows="4" placeholder="한 줄에 한 팀씩 붙여 넣으면 목록에 있는 팀만 추가됩니다."></textarea>
+    <button type="submit" class="button primary full" id="bulk-confirm">4팀 추가</button></form>`,'','how-many');
+}
+function bulkNames(){
+  return el('bulk-names').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+}
+function updateBulk(){
+  const names=bulkNames();
+  el('how-many').disabled=names.length>0;
+  for(const node of document.querySelectorAll('.stepper button'))node.disabled=!!names.length;
+  const count=names.length||Number(el('how-many').value);
+  el('bulk-confirm').disabled=!Number.isInteger(count)||count<1||(!names.length&&count>200);
+  el('bulk-confirm').textContent=count+'팀 추가';
+}
+function refreshRoster(){
+  queueFilter='';render();
+  if(D.phase==='investing')teamManager();
+  const list=el('roster');
+  if(list)list.scrollTop=list.scrollHeight;
+  el('team-name')?.focus();
+}
+function filesPanel(){
+  panel('files','백업 관리',`<div class="file-stack">
+    <p class="note">${storageOK?'게임은 이 브라우저에 자동 저장됩니다. 다른 기기에서 이어가려면 진행 백업을 저장한 후 새 기기에서 불러오세요.':'자동 저장을 사용할 수 없습니다. 진행 백업을 직접 저장해 주세요.'}</p>
+    ${btn('backup',icon('download')+'진행 백업 저장','ghost full')}
+    <label class="button ghost full" for="read-backup">${icon('upload')}진행 백업 불러오기<input id="read-backup" type="file" accept=".json,application/json" hidden></label>
+    <p class="note">백업에는 미공개 시나리오와 팀별 투자금이 들어 있습니다. 운영자만 보관하세요.</p>
+    ${D.results.length?btn('csv',icon('list')+'정산 내역 저장 (CSV)','ghost full'):''}
+    <hr>${btn('reset',icon('reset')+'새 게임 시작','quiet-danger full')}</div>`);
+}
+function resetChoice(){
+  const opts=`<div class="checklist"><label><input id="keep-config" type="checkbox" checked> 현재 시나리오 유지</label>
+    ${room().teams.length?'<label><input id="keep-names" type="checkbox" checked> 참가 팀 이름 유지</label>':''}</div>`;
+  promptChoice('새 게임을 시작할까요?','현재 투자 내역과 정산 기록이 사라집니다. 필요하면 취소 후 진행 백업을 먼저 저장하세요.','새 게임 시작',()=>{
+    const next=fresh(el('keep-config').checked?room().config:undefined);
+    if(el('keep-names')?.checked)newTeams(next,room().teams.map(t=>t.name));
+    installState(next);
+  },true,opts);
+}
+function installState(next){
+  assertCurrent();
+  closePanel();
+  state=next;corrupt=false;deskView='entry';D=null;
+  persist();render();
+}
+function exportCSV(){
+  const rows=[['연차','순위','팀','연초 현금(원)',...D.companies.map(c=>c.name+'(원)'),'미투자 현금(원)','연간 손익(원)','정산 후 현금(원)','누적 수익률(%)']];
+  for(const h of D.results){
+    const sorted=h.settlements.slice().sort((a,b)=>b.balance-a.balance);
+    sorted.forEach(t=>rows.push([h.year,sorted.findIndex(x=>x.balance===t.balance)+1,t.name,t.opening,...t.allocations,t.opening-draftTotal(t.allocations),t.profit,t.balance,Number(((t.balance/D.initialCash-1)*100).toFixed(2))]));
+  }
+  const fmt=value=>{
+    const protect=typeof value==='string'&&/^[\s]*[=+\-@]/.test(value)?"'":'';
+    return '"'+protect+String(value).replaceAll('"','""')+'"';
+  };
+  const url=URL.createObjectURL(new Blob(['\ufeff',rows.map(r=>r.map(fmt).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8;'}));
+  const a=document.createElement('a');a.href=url;a.download='Unlock_Results_Y'+D.results.length+'.csv';a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+}
+
+
+// Operator entry desk. Selecting another team never submits or discards an unfinished order.
+let queueFilter='';
+const teamPhase=t=>t.allocations?'확정':state.drafts[t.id]?.some(v=>v.trim())?'입력 중':'대기';
+function stageHeader(){
+  return `<div class="split play-title"><div class="row year-title"><h1>${D.year}년차 투자 입력</h1>
+    <span class="round">${n2(D.year)} <span>/ ${n2(D.totalYears)}</span></span></div>
+    <div class="row stage-tools">${D.results.length?btn('ranking',icon('cup')+'순위','subtle'):''}
+      ${btn('market',icon('activity')+'시장 보기','ghost')}
+      ${btn('review',icon('list')+'전체 입력표',allReady()?'primary':'ghost')}</div></div>`;
+}
+function queueMarkup(){
+  const teams=room().teams;
+  return `<aside class="card queue"><div class="q-head"><div class="split"><h2>참가 팀 <span class="count">${teams.length}</span></h2>${btn('manage',icon('teams')+'팀 관리','subtle')}</div>
+    <div class="split progress-text"><span>입력 확정</span><strong>${D.submittedCount} <span>/ ${teams.length}팀</span></strong></div>
+    <div class="meter"><div style="width:${100*D.submittedCount/teams.length}%"></div></div>
+    ${teams.length>7?`<div class="team-find">${icon('search')}<input type="search" id="team-search" aria-label="팀 찾기" placeholder="팀 찾기" value="${esc(queueFilter)}" autocomplete="off"></div>`:''}</div>
+    <div class="queue-list" id="queue-list">${teams.map((t,i)=>`<button type="button" class="queue-team ${t.id===state.selected?'chosen':''}" data-action="select" data-id="${t.id}" aria-pressed="${t.id===state.selected}">
+      <span class="q-index">${n2(i+1)}</span><span class="q-name">${esc(t.name)}<small>${cashText(t.balance)}</small></span>
+      <span class="q-state ${t.allocations?'done':''}">${t.allocations?icon('check'):''}${teamPhase(t)}</span></button>`).join('')}
+      <small id="no-match" hidden>일치하는 팀이 없습니다.</small></div>
+    ${allReady()?btn('review','전체 확인 · 연출 시작 ','primary queue-go'):''}</aside>`;
+}
+function filterQueue(){
+  if(!el('queue-list'))return;
+  if(!el('team-search'))queueFilter='';
+  const word=normalized(queueFilter);
+  let count=0;
+  for(const b of document.querySelectorAll('.queue-team')){
+    b.hidden=!normalized(b.querySelector('.q-name').firstChild.textContent).includes(word);
+    if(!b.hidden)count++;
+  }
+  el('no-match').hidden=count>0;
+}
+function tradeRows(t){
+  const locked=!!t.allocations, raw=locked?t.allocations.map(inMan):state.drafts[t.id]||emptyOrder();
+  return D.companies.map((c,i)=>{
+    const quick=(kind,label,title)=>btn('amount',label,'quick',`data-value="${kind}" data-index="${i}" aria-label="${esc(c.name+' '+title)}" title="${esc(title)}"`);
+    const name=`<label class="order-company" for="value-${i}">${symbol(c,i)}<span>${esc(c.name)}</span></label>`;
+    return `<div class="trade-row" style="--stock:${c.color}" id="row-${i}">
+      ${name}
+      <div class="amount-box"><input id="value-${i}" data-invest="${i}" value="${esc(raw[i])}" inputmode="decimal" placeholder="0" maxlength="24" autocomplete="off" spellcheck="false" aria-label="${esc(t.name)} ${esc(c.name)} 투자금, 만 원" ${locked?'readonly tabindex="-1"':''}><span>만 원</span></div>
+      ${locked?`<strong class="won-exact">${won(t.allocations[i])}원</strong>`:`<div class="row quicks">
+        ${quick('25','+25%','연초 자금의 25% 추가 · '+cashText(incrementFor(t.balance,'25')))}
+        ${quick('50','+50%','연초 자금의 50% 추가 · '+cashText(incrementFor(t.balance,'50')))}
+        ${quick('remaining','남은 돈 전부','남은 현금 전부 추가')}
+        ${svgBtn('amount','x',c.name+' 비우기',`data-index="${i}" data-value="clear"`)}
+      </div>`}
+    </div>`;
+  }).join('');
+}
+function tradeDesk(){
+  const t=currentTeam(), locked=!!t.allocations;
+  return `<section class="card ticket">
+    <div class="split ticket-top"><div class="ticket-name"><h2>${esc(t.name)}</h2><span class="status ${locked?'done':''}">${locked?'확정 완료':'투자 입력'}</span></div>
+    <div class="row capital"><small>보유 현금</small><b>${tidyCash(t.balance)}</b></div></div>
+    <div class="trade-list">${tradeRows(t)}</div>
+    <div class="ticket-foot">
+      <div class="amount-totals" aria-live="polite"><span>투자 합계 <b id="total"></b></span><span><span id="left-label">남은 현금</span> <b id="left"></b></span></div>
+      <div class="allocation" id="allocation" aria-hidden="true"></div>
+      <div class="split entry-end">
+        <div class="entry-notes"><p id="entry-hint"></p>
+        ${locked?'':`<small>Enter로 다음 칸 이동 · Ctrl + Enter로 확정</small>`}</div>
+        <div class="row">${locked?btn('unlock',icon('edit')+'수정','ghost',idAttr(t))+
+          (allReady()?btn('review','전체 확인 ','primary'):btn('pending','미확정 팀으로 ','primary')):
+          btn('clear','비우기','subtle','id="clear-all"')+btn('confirm-team','','primary','id="lock-order"')}</div>
+      </div>
+    </div></section>`;
+}
+function orderScreen(){
+  return `<main class="desk-wrap">${stageHeader()}<div class="desk">${queueMarkup()}${tradeDesk()}</div></main>`;
+}
+function refreshTrade(){
+  if(!el('total'))return;
+  const t=currentTeam();
+  const {values,total,left,malformed,valid}=inspectOrder(state,t);
+  for(const [i,v] of values.entries()){
+    el('row-'+i).classList.toggle('allocated',v>0);
+    el('value-'+i).setAttribute('aria-invalid',!Number.isSafeInteger(v));
+  }
+  el('total').textContent=malformed?'확인 필요':cashText(total);
+  el('left-label').textContent=left<0&&!malformed?'초과 금액':'남은 현금';
+  el('left').textContent=malformed?'—':cashText(Math.abs(left));
+  el('left').classList.toggle('limit',!valid);
+  el('allocation').innerHTML=malformed?'':values.map((v,i)=>`<i style="width:${100*v/Math.max(t.balance,total,1)}%;background:${D.companies[i].color}"></i>`).join('');
+  const note=el('entry-hint');
+  note.classList.toggle('limit',!valid);
+  note.textContent=malformed?'만 원 단위로 소수 넷째 자리까지 입력해 주세요.':
+    left<0?'보유 현금을 '+cashText(-left)+' 초과했습니다.':
+    t.allocations?'연출을 시작하기 전까지 수정할 수 있습니다.':
+    '25 입력 시 25만 원 · 비운 칸은 0원';
+  if(t.allocations)return;
+  const confirm=el('lock-order');
+  confirm.disabled=!valid;
+  confirm.innerHTML=valid&&!total?'전액 현금 확정':D.submittedCount+1===D.teams.length?'확정 후 전체 확인 ':'확정 · 다음 팀 ';
+  el('clear-all').disabled=!state.drafts[t.id]?.some(v=>v!=='');
+  for(const b of document.querySelectorAll('[data-action="amount"]')){
+    const {value:k,index:i}=b.dataset;
+    const amount=amountForButton(t.balance,values,k);
+    b.disabled=k==='clear'?!el('value-'+i).value:(!valid||amount===0);
+    if(k==='remaining')b.title=cashText(amount)+' 추가';
+  }
+  const q=$('.chosen .q-state');
+  if(q)q.textContent=teamPhase(t);
+}
+function writeField(i,raw){
+  assertCurrent();
+  const t=currentTeam();
+  check(room().phase==='investing'&&t&&!t.allocations);
+  (state.drafts[t.id]??=emptyOrder())[i]=raw;
+  el('value-'+i).value=raw;
+  refreshTrade();
+  persist();
+}
+function quickEntry(i,k){
+  const t=currentTeam(), order=inspectOrder(state,t);
+  if(k==='clear')return writeField(i,'');
+  if(!order.valid)return;
+  const add=amountForButton(t.balance,order.values,k);
+  if(add)writeField(i,inMan(order.values[i]+add));
+}
+function focusFirst(){
+  const field=el('value-0');
+  if(field&&!field.readOnly&&window.innerWidth>760){
+    field.focus({preventScroll:true});field.select();
+  }
+}
+function selectOrder(id,edit=false){
+  check(room().phase==='investing'&&room().teams.some(t=>t.id===id));
+  commit(s=>{if(edit)unlockTeam(s,id);else s.selected=id;});
+  queueFilter='';deskView='entry';closePanel();render();focusFirst();
+}
+function confirmOrder(){
+  const t=currentTeam();
+  if(!t||t.allocations||!inspectOrder(state,t).valid)return;
+  const save=()=>{
+    commit(s=>lockTeam(s,t.id));queueFilter='';render();
+    if(allReady())openReview();
+    else focusFirst();
+  };
+  if(!inspectOrder(state,t).total){
+    promptChoice(t.name+'의 전액을 현금으로 남길까요?',cashText(t.balance)+'을 투자하지 않고 그대로 보유합니다.','현금 보유 확정',save);
+  }else save();
+}
+function openReview(){
+  const complete=allReady();
+  const heads=D.companies.map(c=>`<th><i style="background:${c.color}"></i>${esc(c.name)}</th>`).join('');
+  const rows=room().teams.map(t=>{
+    const {values,left,valid}=inspectOrder(state,t);
+    return `<tr><th>${esc(t.name)}<small class="${t.allocations?'done':''}">${teamPhase(t)}</small></th>
+      ${values.map(v=>`<td>${Number.isSafeInteger(v)?v?inMan(v):'–':'오류'}</td>`).join('')}
+      <td class="${valid?'':'limit'}">${valid?inMan(left)||'0':'확인 필요'}</td>
+      <td>${btn(t.allocations?'unlock':'select',t.allocations?'수정':'입력','ghost small',idAttr(t))}</td></tr>`;
+  }).join('');
+  panel('review',D.year+'년차 전체 입력표',`<div class="split table-head"><p>확정 <strong>${D.submittedCount} / ${D.teams.length}팀</strong></p><small>단위는 만 원입니다.</small></div>
+    <div class="table-scroll"><table class="ledger"><thead><tr><th>참가 팀</th>${heads}<th>남은 현금</th><th>관리</th></tr></thead>
+    <tbody>${rows}</tbody></table></div>
+    <div class="split review-foot"><p class="note">${complete?'연출을 시작하면 이번 연차의 투자 금액이 확정됩니다.':'모든 팀의 투자를 확정하면 연출을 시작할 수 있습니다.'}</p>
+      ${complete?btn('animate',icon('play')+D.year+'년차 연출 시작','primary large'):btn('pending','미확정 팀으로 ','primary')}</div>`,'wide');
+}
+
+
+// The projector receives only the current public view. No drafts, future outcomes or allocations are sent.
+const SCREEN_TYPE='um-host-projector-v1';
+let lastPush='',screenSecret=unique();
+if(!SCREEN)try{
+  screenSecret=sessionStorage.getItem(STORAGE_KEY+'-screen')||screenSecret;
+  sessionStorage.setItem(STORAGE_KEY+'-screen',screenSecret);
+}catch{}
+function pushScreen(force=false){
+  if(SCREEN||!hasScreen()||!D)return;
+  const view=Market.projectRoom(room(),rev,null);
+  view.teams=view.teams.map(()=>({}));
+  view.results=view.results.map(h=>({year:h.year,outcomes:h.outcomes}));
+  const ranks=showRanks?rankData(pickedYear):null;
+  const tag=JSON.stringify({...view,serverNow:0,revision:0,ranks});
+  if(!force&&tag===lastPush)return;
+  lastPush=tag;
+  popup.postMessage({type:SCREEN_TYPE,secret:screenSecret,view,ranks},'*');
+}
+function launchScreen(){
+  if(hasScreen()){
+    popup.focus();pushScreen(true);return;
+  }
+  const url=new URL(location.href);
+  url.hash='screen';
+  popup=window.open(url.href,'UM'+screenSecret,'popup,width=1320,height=800,resizable=yes,scrollbars=yes');
+  if(!popup)throw Error('전광판을 열 수 없습니다. 브라우저에서 이 사이트의 팝업을 허용해 주세요.');
+  lastPush='';
+  const buttonLabel=$('[data-action="screen"] span');
+  if(buttonLabel)buttonLabel.textContent='전광판 보기';
+}
+function requestScreen(){
+  if(!window.opener||window.opener.closed)return;
+  window.opener.postMessage({type:SCREEN_TYPE+'-ready',name:window.name,initial:!D},'*');
+}
+window.addEventListener('message',e=>{
+  const localFile=location.protocol==='file:'&&e.origin==='null';
+  if((!localFile&&e.origin!==location.origin)||!e.data||!e.source)return;
+  if(SCREEN){
+    if(e.source!==window.opener||e.data.type!==SCREEN_TYPE||'UM'+e.data.secret!==window.name)return;
+    if(!D||D.phase!==e.data.view.phase||D.year!==e.data.view.year)rememberRevealTransition(e.data.view);
+    D=e.data.view;
+    el('app').innerHTML=board(true,e.data.ranks);
+    syncRevealAnimation();
+  }else if(e.data.type===SCREEN_TYPE+'-ready'&&e.data.name==='UM'+screenSecret&&(!hasScreen()||e.source===popup)){
+    popup=e.source;pushScreen(!!e.data.initial);
+  }
+});
+function rankData(year){
+  const record=D.results.find(h=>h.year===year);
+  if(!record)return null;
+  const sorted=[...record.settlements].sort((a,b)=>b.balance-a.balance||a.name.localeCompare(b.name,'ko'));
+  return {title:year===D.totalYears?'최종 순위':year+'년차 순위',year, rows:sorted.map(t=>({
+    rank:sorted.findIndex(x=>x.balance===t.balance)+1,name:t.name,balance:t.balance,profit:t.profit,
+    change:(t.balance/D.initialCash-1)*100
+  }))};
+}
+function rankTable(data){
+  return `<div class="table-scroll standings"><table><thead><tr><th>순위</th><th>팀</th><th>연간 수익금</th><th>보유 현금</th><th>누적 수익률</th></tr></thead><tbody>
+    ${data.rows.map(t=>`<tr><td><b class="place p-${t.rank}">${n2(t.rank)}</b></td><th>${esc(t.name)}</th>
+      <td class="${t.profit>0?'positive':t.profit<0?'negative':''}">${t.profit>0?'+':''}${won(t.profit)}원</td>
+      <td><b>${won(t.balance)}원</b></td><td>${pct(t.change)}</td></tr>`).join('')}
+    </tbody></table></div>`;
+}
+function ranking(year=D.results.at(-1)?.year){
+  if(!year)return;
+  pickedYear=year;
+  const data=rankData(year);
+  panel('rank',data.title,`<div class="split rank-head"><div class="row">
+    <select id="history-year" aria-label="정산 연차 선택">${D.results.map(h=>`<option value="${h.year}" ${h.year===year?'selected':''}>${h.year}년차</option>`).join('')}</select>
+    <span class="note">총자산 기준 · 동률은 공동 순위</span></div>
+    ${btn('csv',icon('download')+'정산 내역 저장','subtle')}</div>
+    ${rankTable(data)}
+    <div class="row end review-foot">${hasScreen()?btn('public-ranks',icon('monitor')+(showRanks?'전광판 순위 내리기':'전광판에 순위 표시'),showRanks?'primary':'ghost'):''}${btn('dismiss','닫기','ghost')}</div>`,'rank-window');
+  if(showRanks)pushScreen();
+}
+function boardControls(){
+  const phase=D.phase,end=phase==='finished';
+  const labels={
+    investing:'투자 입력으로',suspense:'회사별 결과 공개',direction:'회사별 결과 공개',reason:'등락률 바로 공개',
+    companyRate:D.spotlight?.index===5?'전체 결과 보기':'다음 회사',reveal:'수익금 반영 · 현금 정산',
+    settled:(D.year+1)+'년차 투자 시작',finished:'최종 순위'
+  };
+  const hint={
+    investing:D.submittedCount+' / '+D.teams.length+'팀 입력 확정',suspense:'방향을 먼저 보여주거나 바로 결과를 공개할 수 있습니다.',
+    direction:'방향 연출 후 실제 등락률을 확인하세요.',reason:'이야기가 사라지면 등락률이 자동으로 공개됩니다.',
+    companyRate:D.spotlight?.index===5?'여섯 회사를 모두 공개했습니다.':'다음 회사를 누르면 이야기가 시작됩니다.',
+    reveal:'등락률을 확인한 뒤 수익금을 반영하세요.',settled:'수익금과 남은 현금을 합산했습니다.',finished:'모든 연차의 현금 정산을 마쳤습니다.'
+  };
+  const target=phase==='investing'?'entry':end?'ranking':'progress';
+  return `<div class="host-controls"><div><b>${phases[phase]}</b><small>${hint[phase]}</small></div><div class="button-row">
+    ${phase==='suspense'?btn('direction',icon('activity')+'방향 공개'):''}
+    ${phase==='settled'?btn('ranking',icon('cup')+'순위 보기'):''}
+    ${phase==='investing'&&allReady()?btn('review','전체 입력표'):''}
+    ${end?btn('csv',icon('download')+'결과 저장')+btn('reset',icon('reset')+'새 게임'):''}
+    ${btn(target,icon(end?'cup':phase==='investing'?'edit':'play')+labels[phase],phase==='reason'?'ghost':'primary')}
+  </div></div>`;
+}
+function board(projector=false,ranks=null){
+  const end=D.phase==='finished', lobby=D.phase==='lobby';
+  const description={lobby:`${D.teams.length}팀 · 팀당 ${cashText(D.initialCash)} · 매년 현금 정산`,investing:D.current?.briefing||'투자할 회사를 선택해 주세요.',
+    suspense:'여섯 회사의 주가가 움직이고 있습니다.',direction:'최종 결과는 달라질 수 있습니다.',
+    reason:'회사별 결과 · 잠시 후 등락률 공개',companyRate:'회사별 결과 · 올해의 등락률',
+    reveal:'올해 등락률과 누적 주가 · 현금 정산 전',settled:'모든 투자가 현금으로 정산되었습니다.',finished:'모든 연차의 정산을 마쳤습니다.'}[D.phase];
+  const toolbar=projector?'':(D.results.length&&!end&&D.phase!=='settled'?btn('ranking',icon('cup')+'순위'):'')+
+    btn('files',icon('folder'),'icon-button','aria-label="백업 관리" title="백업 관리"')+
+    btn('screen',icon('monitor'),'icon-button','aria-label="전광판 열기" title="전광판 열기"');
+  const stageTitle=ranks?ranks.title:lobby?'게임 준비':end?'최종 결과':D.year+'년차';
+  const caption=ranks?'총자산 기준 · 동률은 공동 순위':D.phase==='investing'?D.submittedCount+' / '+D.teams.length+'팀 입력 확정':lobby?'팀별 투자금을 진행자에게 알려 주세요.':phases[D.phase];
+  return `<div class="market-app ${projector?'board-app':''}">
+    <header class="topbar">${logo()}<div class="topbar-right"><span class="session-title">${esc(D.title)}</span><span class="pill"><i class="live-dot"></i>${lobby?'게임 준비':D.phase==='investing'?'투자 중':phases[D.phase]}</span></div></header>
+    <main class="main-content"><div class="market-main">
+      <div class="market-toolbar"><div class="market-title"><h1>${stageTitle}<small>${ranks?'':lobby||end?'총 '+D.totalYears+'년':'/ '+D.totalYears+'년'}</small></h1>
+      <p>${esc(ranks?'보유 현금 기준 순위':description)}</p></div>
+      <div class="market-actions">${toolbar}${fullscreenButton()}</div></div>
+      ${ranks?rankTable(ranks):presentationScreen()}
+      ${projector?`<footer class="board-caption"><span>${caption}</span><span>${D.spotlight?(D.spotlight.index+1)+' / 6개 회사':D.teams.length+'팀 참여'}</span></footer>`:boardControls()}
+    </div></main>${projector?'':'<div id="storage-alert" role="alert" hidden></div>'}
+  </div>`;
+}
+function render(){
+  const oldScroll=el('queue-list')?.scrollTop||0;
+  const view=Market.projectRoom(room(),++rev,'operator');
+  if(!D||D.phase!==view.phase||D.year!==view.year)rememberRevealTransition(view);
+  D=view;
+  const isEntry=D.phase==='investing'&&deskView==='entry';
+  el('app').innerHTML=D.phase==='lobby'?head()+lobbyView():isEntry?head()+orderScreen():board();
+  document.title=`${D.title} · ${D.phase==='lobby'?'게임 준비':D.year+'년차'} | UNLOCK MARKET 운영자`;
+  syncStorageLabel();
+  if(isEntry){
+    refreshTrade();filterQueue();
+    el('queue-list').scrollTop=oldScroll;
+    const selected=$('.chosen');
+    if(selected&&!selected.hidden){
+      const rect=selected.getBoundingClientRect(),box=el('queue-list').getBoundingClientRect();
+      if(rect.top<box.top||rect.bottom>box.bottom)el('queue-list').scrollTop+=rect.top-box.top;
+      if(rect.left<box.left||rect.right>box.right)el('queue-list').scrollLeft+=rect.left-box.left;
+    }
+  }
+  syncRevealAnimation();
+  syncStoryTimer(!stale,id=>{
+    try{onCommand('showRate',{companyId:id});}catch(e){report(e);}
+  });
+  pushScreen();
+}
+
+
+function settings(){
+  panel('settings','게임 설정',editScreen(),'editor-window');
+  const current=$('.year-tabs .active');
+  if(current)current.parentNode.scrollLeft=Math.max(0,current.offsetLeft-current.parentNode.offsetLeft-60);
+}
+function yearCount(t){
+  const n=t.valueAsNumber;
+  if(!Number.isInteger(n)||n<1||n>30)return;
+  const resize=()=>{
+    while(editor.years.length<n)editor.years.push({title:(editor.years.length+1)+'년차 이야기',briefing:'',outcomes:editor.companies.map(c=>({companyId:c.id,information:'',story:'',rate:0,tease:'actual'}))});
+    editor.years=editor.years.slice(0,n);
+    editorYear=Math.min(editorYear,n-1);
+    settings();
+  };
+  if(n<editor.years.length){
+    t.value=editor.years.length;
+    promptChoice('진행 연수를 줄일까요?',(n+1)+'년차 이후의 내용이 편집본에서 삭제됩니다.','연수 변경',resize,true);
+  }else if(n>editor.years.length)resize();
+}
+function saveEdits(t){
+  if(!editor||!t.dataset.path)return;
+  const path=t.dataset.path.split('.'),key=path.pop();
+  let obj=editor;
+  for(const field of path)obj=obj[field];
+  obj[key]=t.type==='number'?t.value===''?null:Number(t.value):t.value;
+}
+function nextPhase(){
+  const action=progressAction();
+  if(!action||action==='animate'||action==='start')return;
+  onCommand(action,D.spotlight?{companyId:D.spotlight.companyId}:{});
+  if(action==='next'){queueFilter='';focusFirst();}
+  if(action==='settle')ranking();
+}
+function safeAction(a,t,e){
+  const {id,index,value}=t.dataset;
+  if(a==='dismiss')return dismiss();
+  if(a==='screen')return launchScreen();
+  if(a==='files')return filesPanel();
+  if(a==='backup'){
+    const stamp=clock().replace(/[^0-9]/g,'').slice(0,14);
+    downloadJson(state,`Unlock_Backup_Y${D.year}_${stamp}.json`);return;
+  }
+  if(a==='csv')return exportCSV();
+  if(a==='reset')return resetChoice();
+  if(a==='pick-deck')return el('load-deck').click();
+  if(a==='settings'){editorYear=0;return settings();}
+  if(a==='edit-year'){editorYear=Number(index);return settings();}
+  if(a==='export-config')return downloadJson(editor,'Unlock_Scenario.json');
+  if(a==='manage')return teamManager();
+  if(a==='bulk')return openBulk();
+  if(a==='more'||a==='fewer'){
+    const input=el('how-many');
+    input.value=Math.max(1,Math.min(200,Number(input.value)+(a==='more'?1:-1)));
+    return updateBulk();
+  }
+  if(a==='rename'){
+    const team=room().teams.find(x=>x.id===id);
+    panel('rename','팀 이름 수정',`<form id="rename-form" data-id="${id}" class="form-stack">
+      <label for="rename-name">팀 이름</label><input id="rename-name" value="${esc(team.name)}" maxlength="20" autocomplete="off" required>
+      <button class="button primary" type="submit">이름 저장</button></form>`,'','rename-name');
+    return;
+  }
+  if(a==='remove'){
+    const team=room().teams.find(x=>x.id===id);
+    return promptChoice('‘'+team.name+'’ 등록을 취소할까요?','이 팀의 등록 정보와 이번 연차의 입력 내역이 삭제됩니다.','삭제',()=>{
+      commit(s=>dropTeam(s,id));refreshRoster();
+    },true);
+  }
+  if(a==='start'){
+    queueFilter='';onCommand('start');focusFirst();return;
+  }
+  if(a==='select'||a==='unlock')return selectOrder(id,a==='unlock');
+  if(a==='pending')return selectOrder(room().teams.find(x=>!x.allocations).id);
+  if(a==='amount')return quickEntry(Number(index),value);
+  if(a==='clear'){
+    return promptChoice(currentTeam().name+'의 입력을 비울까요?','이 팀의 이번 연차 투자금 여섯 칸만 비웁니다.','비우기',()=>{
+      commit(s=>delete s.drafts[s.selected]);render();focusFirst();
+    },true);
+  }
+  if(a==='confirm-team'){if(e.detail<=1)confirmOrder();return;}
+  if(a==='review')return openReview();
+  if(a==='entry'||a==='market'){deskView=a;render();return;}
+  if(a==='animate'){
+    check(room().phase==='investing'&&allReady(),'모든 팀의 투자를 확정해 주세요.');
+    // Reject any out-of-range settlement before locking out corrections.
+    const rehearsal=structuredClone(room());
+    playTo(rehearsal,'reveal',null,true);
+    stepRoom(rehearsal,'settle');
+    closePanel();onCommand('animate');return;
+  }
+  if(a==='direction'&&D.phase==='suspense')return onCommand('direction');
+  if(a==='progress'){if(e.detail<=1)nextPhase();return;}
+  if(a==='ranking')return ranking();
+  if(a==='public-ranks'){showRanks=!showRanks;return ranking(pickedYear);}
+}
+document.addEventListener('click',e=>{
+  const target=e.target.closest('[data-action]');
+  if(!target||target.disabled||target.closest('#confirm'))return;
+  e.preventDefault();
+  const a=target.dataset.action;
+  if(a==='fullscreen'){void toggleFullscreen();return;}
+  if(SCREEN)return;
+  if(el('panel-error'))el('panel-error').hidden=true;
+  try{safeAction(a,target,e);}catch(err){report(err);}
+});
+document.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(SCREEN)return;
+  try{
+    const f=e.target;
+    if(f.id==='add-team'){
+      const name=el('team-name').value.trim();
+      commit(s=>newTeams(s,[name]));refreshRoster();
+    }else if(f.id==='many-form'){
+      const names=bulkNames(),count=Number(el('how-many').value);
+      check(names.length||Number.isInteger(count)&&count>0&&count<=200,'추가할 팀 수를 확인해 주세요.');
+      commit(s=>newTeams(s,names.length?names:Array(count).fill('')));
+      closePanel();refreshRoster();
+    }else if(f.id==='rename-form'){
+      const val=el('rename-name').value.trim();
+      commit(s=>renameTeam(s,f.dataset.id,val));
+      closePanel();refreshRoster();
+    }else if(f.id==='editor-form'){
+      check(Number(el('year-count').value)===editor.years.length,'진행 연수를 확인해 주세요.');
+      commit(s=>stepRoom(s.room,'configure',{config:{...editor,sample:editor.sample&&JSON.stringify(editor)===JSON.stringify(Market.defaultConfig())}}));
+      closePanel();render();toast('설정을 저장했습니다.');
+    }
+  }catch(err){report(err);}
+});
+document.addEventListener('input',e=>{
+  if(SCREEN)return;
+  const t=e.target;
+  try{
+    if(t.dataset.invest!==undefined)writeField(+t.dataset.invest,t.value);
+    else if(t.id==='how-many'||t.id==='bulk-names')updateBulk();
+    else if(t.id==='team-search'){queueFilter=t.value;filterQueue();}
+    else saveEdits(t);
+  }catch(err){report(err);}
+});
+document.addEventListener('change',async e=>{
+  if(SCREEN)return;
+  const t=e.target;
+  try{
+    if(t.id==='year-count')return yearCount(t);
+    if(t.id==='history-year')return ranking(Number(t.value));
+    if(t.id==='load-deck'||t.id==='read-backup'||t.id==='import-file'){
+      const file=t.files?.[0];
+      t.value='';
+      if(!file)return;
+      check(file.size<=30*1024*1024,'선택한 백업이 너무 큽니다. 파일을 확인해 주세요.');
+      let data;
+      try{data=JSON.parse((await file.text()).replace(/^\uFEFF/,''));}
+      catch{throw Error('올바른 JSON 파일을 선택해 주세요.');}
+      if(!t.isConnected)return;
+      if(t.id==='load-deck'){
+  if(room().phase!=='lobby')return;
+  const config=Market.validateConfig(validImport(data));
+  const apply=()=>{commit(s=>stepRoom(s.room,'configure',{config}));render();toast('시나리오를 불러왔습니다.');};
+  if(D.sample && JSON.stringify(D.config)===JSON.stringify(Market.defaultConfig()))apply();
+  else promptChoice('시나리오를 바꿀까요?',config.title+' · '+config.years.length+'년 · 팀 이름은 유지되고 시작 자금이 새로 적용됩니다.','변경',apply);
+  return;
+}
+if(t.id==='import-file'){
+        editor=Market.validateConfig(validImport(data));editorYear=0;settings();
+        toast('설정을 확인한 뒤 시나리오 저장을 눌러 주세요.');
+      }else{
+        let restored;
+        try{restored=restore(data);}catch{throw Error('진행 백업의 형식이나 정산 내역을 확인해 주세요. 현재 게임은 그대로 유지됩니다.');}
+        const r=restored.room;
+        promptChoice('백업에서 이어서 진행할까요?',`${r.config.title} · ${r.teams.length}팀 · ${r.year}년차 ${phases[r.phase]}\n현재 게임이 선택한 백업으로 교체됩니다.`,'복원',()=>{
+          installState(restored);toast('백업을 복원했습니다.');
+        },true);
+      }
+    }
+  }catch(err){report(err);}
+});
+document.addEventListener('focusin',e=>{if(e.target.dataset?.invest!==undefined)e.target.select();});
+document.addEventListener('keydown',e=>{
+  if(SCREEN||e.isComposing||e.repeat||el('confirm').open||el('panel').open||D?.phase!=='investing')return;
+  if(e.key==='Escape'&&deskView==='market'){deskView='entry';render();return;}
+  if(e.key!=='Enter'||deskView!=='entry')return;
+  if((e.ctrlKey||e.metaKey)&&el('lock-order')&&!el('lock-order').disabled){
+    e.preventDefault();confirmOrder();return;
+  }
+  if(e.target.dataset.invest===undefined)return;
+  e.preventDefault();
+  const next=+e.target.dataset.invest+(e.shiftKey?-1:1);
+  const target=el('value-'+Math.max(0,next))||el('lock-order');
+  target?.focus();target?.select?.();
+});
+el('panel').addEventListener('cancel',e=>{e.preventDefault();dismiss();});
+window.addEventListener('storage',e=>{
+  if(SCREEN||e.key!==STORAGE_KEY||e.newValue===storageSnapshot)return;
+  stale=true;clearTimeout(storyTimer);syncStorageLabel();
+});
+window.addEventListener('beforeunload',e=>{
+  if(SCREEN)return;
+  if(!storageOK&&room().teams.length||editor&&JSON.stringify(editor)!==originalConfig){
+    e.preventDefault();e.returnValue='';
+  }
+});
+if(SCREEN){
+  document.title='UNLOCK MARKET · 전광판';
+  el('app').innerHTML='<div class="waiting">운영자 화면에서 전광판을 열어 주세요.</div>';
+  requestScreen();
+  setInterval(()=>{
+    if(!window.opener||window.opener.closed){
+      if(D){D=null;syncRevealAnimation();el('app').innerHTML='<div class="waiting">운영자 창이 닫혔습니다.</div>';}
+    }else requestScreen();
+  },2500);
+}else{
+  openStore();render();
+}
+</script>
+</body></html>

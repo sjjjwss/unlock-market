@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#10151e"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src wss://itty.ws; form-action 'none'; base-uri 'none'">
+<link rel="icon" href="data:,">
+<title>UNLOCK MARKET · 내 주문</title>
+<style>
+:root{font-family:Arial,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;color-scheme:dark;--accent:#ff895b;--ink:#f4f7fd;--muted:#acb9cc;--panel:#191f2b;--line:#2d3747;--mint:#70ddbb;color:var(--ink);background:#0f131b;font-variant-numeric:tabular-nums;letter-spacing:-.025em}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body,h1,h2,p{margin:0}body{min-height:100dvh;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+button,input{font:inherit;letter-spacing:inherit;color:inherit;min-width:0}
+button{border:1px solid #3a4557;border-radius:10px;background:#222c3a;padding:11px 15px;cursor:pointer;font-weight:700;touch-action:manipulation}
+button:active:not(:disabled){background:#323f54;transform:translateY(1px)}button:disabled{cursor:default;opacity:.41}
+input{border:1px solid #3b475a;border-radius:10px;background:#101620;padding:13px;outline:none}
+input:focus,button:focus-visible{outline:2px solid #ff905e;outline-offset:1px}
+input::placeholder{color:#7f8ca2}
+small,p,.year{color:var(--muted);font-size:14px}
+h1,h2,strong,b{line-height:1.3}h1{font-size:clamp(22px,6vw,30px);letter-spacing:-.055em}h2{font-size:20px}
+.row,.mark,.line label,.field,#connection{display:flex;align-items:center;gap:8px;min-width:0}
+.spread{justify-content:space-between}
+header{border-bottom:1px solid #282f3e;background:#121720}
+header>div,main,footer>div,#retry{max-width:560px;margin:auto;width:calc(100% - 32px)}
+header>div{height:62px}
+.mark{gap:7px;font-size:15px;letter-spacing:-.045em}.mark svg{width:23px;fill:var(--accent)}.mark b{font-weight:900}.mark span span{font-weight:400;color:#d3d9e4}
+#connection{font-size:13px;color:#efbc7d;gap:6px}
+#connection:before{content:"";height:7px;width:7px;border-radius:50%;background:currentColor}
+#connection.good{color:var(--mint)}
+[hidden]{display:none!important}
+main{padding:18px 0 calc(24px + env(safe-area-inset-bottom))}
+.intro{padding-top:clamp(10px,4.8dvh,62px);max-width:405px;margin:auto}
+.intro-art{display:block;width:100%;margin:0 auto 25px;max-height:155px}
+.tagline{font-size:14px;font-weight:700;color:#ff986d;margin-bottom:8px}
+.intro h1{margin-bottom:9px}
+.intro p,.success p{font-size:15px}.intro label{font-size:15px;font-weight:bold}
+#join{display:grid;gap:10px;margin:32px 0 20px}
+#nick{font-size:17px;height:54px}
+.cta{color:#20130d;background:var(--accent);border:0;display:block;width:100%;min-height:50px;font-size:16px}
+.cta:disabled{background:#323c4b;color:#94a3ba;opacity:1}.cta:active:not(:disabled){background:#ffad88}
+#join .cta,#reopen{margin-top:6px}
+.privacy,.intro .privacy{font-size:13px;color:#94a3b9;text-align:center;margin:18px 0}
+.balance,.success,.line,.details,dialog{border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.balance{background:radial-gradient(ellipse at 104% -12%,#6b3b2b80,transparent 70%),linear-gradient(110deg,#202735,#191f2a);padding:19px 20px}
+.balance p{margin:17px 0 3px}.balance h1{font-size:clamp(25px,7.4vw,33px);letter-spacing:-.04em}
+.year{font-size:14px;color:#ffb291;white-space:nowrap}.team{font-weight:bold;overflow-wrap:anywhere}
+.gain{color:#ff997a;font-size:15px;margin-top:8px}.blue{color:#85b4ff}
+.section-title{margin:24px 2px 13px;align-items:baseline}
+.lines{display:grid;gap:10px}
+.line{padding:14px 14px 13px;border-radius:14px}
+.line label{font-weight:bold;font-size:16px;flex:1;line-height:1.35;word-break:break-all}
+.symbol{height:31px;width:31px;display:grid;place-items:center;background:color-mix(in srgb,currentColor 10%,transparent);border-radius:9px;flex-shrink:0}
+.symbol svg{width:20px}.c0{color:#ff916a}.c1{color:#82afff}.c2{color:#4cdbb4}.c3{color:#c6a6ff}.c4{color:#efbd66}.c5{color:#70d6ed}
+.field{width:46%;max-width:210px;gap:5px}.field input{width:0;flex:1;text-align:right;padding:8px 9px;font-size:16px;font-weight:600;border-radius:8px;height:39px;scroll-margin:80px 0 210px}
+.field span{font-size:14px;color:#bfcbdd;white-space:nowrap}.field input.invalid{border-color:#ff7367}
+.quick{display:grid;grid-template-columns:1fr 1fr 1.65fr 1.05fr;gap:6px;margin-top:11px}
+.quick button{font-size:14px;padding:8px 2px;min-height:39px;color:#d5deec;border-color:#334055;border-radius:8px;background:#222d3e;white-space:nowrap}
+.quick button[data-set=all]{color:#ffab86;background:#30262a;border-color:#513632}
+.quick button:last-child{background:transparent;color:#aeb9ca}
+main:has(footer){padding-bottom:calc(153px + env(safe-area-inset-bottom))}
+footer{position:fixed;bottom:0;left:0;right:0;z-index:3;padding:13px 0 calc(13px + env(safe-area-inset-bottom));background:#151b26f7;border-top:1px solid #333f51;box-shadow:0 -8px 24px #080d1644;backdrop-filter:blur(14px)}
+.totals{margin-bottom:12px;align-items:start}.totals>div{display:grid;gap:2px;max-width:49%}.totals b{font-size:16px}.totals>div:last-child{text-align:right}
+#left{color:var(--mint)}#left.warn,.bad{color:#ff907f!important}
+.success,.details{padding:23px 18px;text-align:center;margin-top:14px}
+.success h2{margin:14px 0 7px}.success p{font-size:14px}
+.checkmark{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;margin:2px auto;background:#153632;color:#68dfba}
+.checkmark svg{width:31px}.details{text-align:left}.details h2{font-size:18px;margin-bottom:9px}
+.details>.row,#preview>.row{border-bottom:1px solid var(--line);padding:12px 0;font-size:15px}
+.details>.row:last-child,#preview>.row:last-child{color:var(--mint);border:0;padding-bottom:0}
+dialog{padding:22px;width:min(92%,440px);color:var(--ink);max-height:92dvh;overflow:auto;box-shadow:0 24px 100px #0007}
+dialog::backdrop{background:#03070edb}#preview{margin:14px 0 18px}#confirm .buttons{display:grid;grid-template-columns:1fr 1.5fr;gap:10px;margin-top:22px}
+#notice{background:#293444;color:#d3ffe9;position:fixed;top:12px;width:min(92%,480px);left:50%;transform:translateX(-50%);border-radius:12px;border:1px solid #3e4a5c;padding:15px;text-align:center;z-index:5;font-size:15px;box-shadow:0 12px 40px #0005}
+#retry{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0 0;font-size:14px;color:#ffbd91}
+#retry button{white-space:nowrap;flex-shrink:0;font-size:14px;padding:7px 10px}
+.starting{padding-top:24vh;color:#a9b8cc;text-align:center}
+@media(max-width:375px){.quick{gap:4px}.quick button,.field span{font-size:13px}.line{padding:11px 10px}.line label{font-size:14px;gap:5px}.symbol{height:26px;width:26px}header>div,main,footer>div,#retry{width:calc(100% - 24px)}.privacy{font-size:12px}.field{width:47%}}
+@media(max-height:460px){header>div{height:45px}.intro{padding-top:0}.intro-art{max-height:80px}.balance{padding:12px}footer{position:static;border:none;padding:0;background:none;box-shadow:none}footer>div{width:100%}main:has(footer){padding-bottom:30px}}
+</style></head>
+<body><header><div class="row spread"><div class="mark"><svg viewBox="0 0 36 32" aria-hidden="true"><path d="M1 20 9 12v18H1zm12-4 8-8v22h-8zm12-8 8-8v30h-8z"/></svg><span><b>UNLOCK</b> <span>MARKET</span></span></div><div id="connection">연결 중</div></div></header>
+<div id="retry" hidden><span id="reason"></span><button id="retry-btn">다시 연결</button></div>
+<main id="phone"><p class="starting">참가 정보를 확인하고 있습니다.</p></main>
+<dialog id="confirm" aria-labelledby="question"><h2 id="question">주문 확인</h2><div id="preview"></div><p>확정 후에는 운영자에게 요청해야 주문을 수정할 수 있습니다.</p><div class="buttons"><button id="cancel">취소</button><button id="approve" class="cta">주문 확정</button></div></dialog>
+<p id="notice" role="status" hidden></p><script>// A separate authenticated channel for each phone, with no shared decryption key.
+const LiveWire=(()=>{
+  const enc=new TextEncoder(), dec=new TextDecoder('utf-8',{fatal:true});
+  const b64=bytes=>{
+    let s='';for(let i=0;i<bytes.length;i+=8192)s+=String.fromCharCode(...bytes.subarray(i,i+8192));
+    return btoa(s).replaceAll('+','-').replaceAll('/','_').replaceAll('=','');
+  };
+  const un64=s=>Uint8Array.from(atob(s.replaceAll('-','+').replaceAll('_','/')),c=>c.charCodeAt(0));
+  const rnd=n=>crypto.getRandomValues(new Uint8Array(n)), id=()=>b64(rnd(16));
+  const valid=s=>typeof s==='string'&&/^[A-Za-z0-9_-]{87}$/.test(s)&&b64(un64(s))===s&&un64(s)[0]===4;
+  const algo={name:'ECDH',namedCurve:'P-256'};
+  async function create(){
+    const pair=await crypto.subtle.generateKey(algo,true,['deriveKey']);
+    return {pub:b64(new Uint8Array(await crypto.subtle.exportKey('raw',pair.publicKey))),jwk:await crypto.subtle.exportKey('jwk',pair.privateKey)};
+  }
+  async function load(rec){
+    if(!valid(rec.pub)||b64(Uint8Array.of(4,...un64(rec.jwk.x),...un64(rec.jwk.y)))!==rec.pub)throw Error('연결 정보를 확인해 주세요.');
+    return {pub:rec.pub,key:await crypto.subtle.importKey('jwk',rec.jwk,algo,false,['deriveKey'])};
+  }
+  async function pair(local,remote){
+    if(!valid(remote)||local.pub===remote)throw Error('참가 주소를 다시 확인해 주세요.');
+    const pub=await crypto.subtle.importKey('raw',un64(remote),algo,false,[]);
+    return crypto.subtle.deriveKey({name:'ECDH',public:pub},local.key,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+  }
+  async function seal(key,label,body){
+    const iv=rnd(12);
+    const block=await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:enc.encode(label)},key,enc.encode(JSON.stringify(body)));
+    const out=new Uint8Array(12+block.byteLength);out.set(iv);out.set(new Uint8Array(block),12);return b64(out);
+  }
+  async function open(key,label,text){
+    if(typeof text!=='string'||text.length>90000)throw Error('잘못된 응답입니다.');
+    const b=un64(text);
+    const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12),additionalData:enc.encode(label)},key,b.subarray(12));
+    return JSON.parse(dec.decode(bytes));
+  }
+  async function name(pub){return 'um2-'+b64(new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode('um2/'+pub)))).slice(0,32)}
+  // Only encrypted data goes over the relay. No order is accepted on send alone.
+  function connect(channel,receive,change){
+    let ws,closed=false,wait=0,retry,ready=false,lastActivity=0,beat,tick;
+    const queue=new Map();
+    const status=b=>{ready=b;change(ready)};
+    function pump(){
+      clearTimeout(tick);
+      if(!ready||ws?.readyState!==1||!queue.size)return;
+      const first=queue.keys().next().value,packet=queue.get(first);queue.delete(first);
+      try{ws.send(packet)}catch{reset();return}
+      tick=setTimeout(pump,33);
+    }
+    let nextAt=0;
+    function send(packet,uid,tag){
+      if(!ready||ws?.readyState!==1||queue.size>450)return false;
+      let out=JSON.stringify(packet);
+      if(out.length>95000)return false;
+      if(uid!=null&&uid!==''&&String(uid).length<=160&&!String(uid).includes('\x1f'))out='\x1f'+uid+'\x1f'+out;
+      queue.set(tag||id(),out);
+      if(queue.size===1){clearTimeout(tick);tick=setTimeout(pump,Math.max(0,nextAt-Date.now()));nextAt=Date.now()+35}
+      return true;
+    }
+    function reset(){
+      const old=ws;ws=null;clearTimeout(retry);clearTimeout(tick);
+      queue.clear();if(old)try{old.close()}catch{}
+      if(ready)status(false);
+      if(closed)return;
+      const delay=Math.min(12000,850*Math.pow(1.7,wait++))+Math.random()*1300;
+      retry=setTimeout(start,delay);
+    }
+    function start(){
+      if(closed||ws)return;
+      clearTimeout(retry);lastActivity=Date.now();
+      try{
+        const sock=ws=new WebSocket('wss://itty.ws/c/'+channel+'?announce=1');
+        sock.onopen=()=>{if(ws!==sock)return;lastActivity=Date.now();wait=0;status(true)};
+        sock.onmessage=e=>{
+          if(ws!==sock||typeof e.data!=='string'||e.data.length>101000)return;
+          lastActivity=Date.now();
+          try{
+            const out=JSON.parse(e.data);
+            if(out?.type==='join'&&out.self)return;
+            const p=out?.message;
+            if(!p||p.u!==2||typeof p.b!=='string')return;
+            Promise.resolve(receive(p,out.uid)).catch(()=>{});
+          }catch{}
+        };
+        sock.onclose=()=>{if(ws===sock)reset()};
+        sock.onerror=()=>{if(ws===sock)reset()};
+      }catch{reset()}
+    }
+    function wake(){if(!closed&&!document.hidden){if(!ws)start();else if(ws.readyState!==1&&Date.now()-lastActivity>13000)reset()}}
+    beat=setInterval(()=>{if(ws&&ws.readyState===0&&Date.now()-lastActivity>13500)reset()},5000);
+    window.addEventListener('online',wake);document.addEventListener('visibilitychange',wake);
+    start();
+    return {send,get connected(){return ready},retry(){if(!closed)reset()},close(){
+      closed=true;clearInterval(beat);window.removeEventListener('online',wake);document.removeEventListener('visibilitychange',wake);reset();
+    }};
+  }
+  return {b64,un64,valid,id,create,load,pair,seal,open,name,connect};
+})();
+
+'use strict';
+const W=LiveWire, byId=id=>document.getElementById(id), home=byId('phone');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const won=n=>n.toLocaleString('ko-KR')+'원', money=n=>{let a=Math.abs(n),k=Math.floor(a/10000),b=a%10000;return (n<0?'-':'')+(k?k.toLocaleString('ko-KR')+'만 ':'')+(b||!k?b.toLocaleString('ko-KR'):'')+'원'};
+const selfText='주문 내역과 잔고는 우리 팀과 운영자만 볼 수 있어요.';
+const hostPublic=location.hash.slice(1),stash='um.mobile.'+hostPublic;
+const put=(name,v)=>localStorage.setItem(stash+name,JSON.stringify(v));
+const read=name=>{try{return JSON.parse(localStorage.getItem(stash+name))}catch{return null}};
+const icons=['M5 10h14v11H5z M8 10V7a4 4 0 0 1 8 0 M12 14v3','M7 16v-2a5 5 0 0 1 1-10 5 5 0 0 1 8 0 5 5 0 0 1 1 10v2z M7 19h10','M6 9h12v12H6z M9 9V6h6v3 M10 3h5 M10 14h4','M3 21h18M6 21V10l5-5v16M14 21v-9l4-4v13','M12 2l3 6.5 7 .9-5 5 1.3 7L12 18l-6.3 3.4 1.3-7-5-5 7-.9z','M12 3a8 8 0 1 1-8 8 8 8 0 0 1 8-8 M12 11l-5 10M12 11l5 10M12 11V3M4 11h16'];
+const sym=i=>`<span class="symbol c${i}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[i]}"/></svg></span>`;
+let conn,own,k,channel,sid,view,tag='',last=0,rev=-1,inflight=null,opened=0,lastSync=0,lastAttempt=0,online=false,entryName='',draft=[],draftID='',retries=0,hasJoined=false;
+function status(){
+  online=!!conn?.connected&&!!last&&Date.now()-last<26000;
+  const s=byId('connection');
+  s.classList.toggle('good',online);s.textContent=online?'연결됨':last?'재연결 중':'연결 중';
+  const lock=byId('retry');
+  lock.hidden=online||(!opened&&!conn);
+  if(!online&&lock.hidden===false)byId('reason').textContent=!navigator.onLine?'인터넷 연결을 확인해 주세요.':opened&&Date.now()-opened>9000?'운영자 연결을 기다립니다. 같은 게임 링크인지 확인하세요.':'운영자와 연결 중입니다.';
+  if(byId('enter'))byId('enter').disabled=!online||!!inflight||!byId('nick').value.trim();
+  if(byId('order'))updateOrder();
+}
+function notice(message,bad=false){
+  const el=byId('notice');el.textContent=message;el.hidden=!message;el.classList.toggle('bad',bad);
+  clearTimeout(notice.timer);if(message)notice.timer=setTimeout(()=>{el.hidden=true},bad?5200:2500);
+}
+function blank(hint,sub,refresh=false){
+  home.innerHTML=`<section class="intro">${brandArt()}<h1>${esc(hint)}</h1><p>${esc(sub)}</p>${refresh?'<button class="cta" id="reopen">다시 연결</button>':''}</section>`;
+  if(byId('reopen'))byId('reopen').onclick=()=>location.reload();
+}
+function brandArt(){
+  return `<svg class="intro-art" viewBox="0 0 332 126" aria-hidden="true"><defs><linearGradient id="shade" x2="0" y2="1"><stop stop-color="#ff7f47" stop-opacity=".44"/><stop offset="1" stop-color="#ff7847" stop-opacity="0"/></linearGradient><pattern id="grid" patternUnits="userSpaceOnUse" width="27" height="24"><path d="M27 0H0V24" fill="none" stroke="#b6a699" stroke-opacity=".17"/></pattern></defs><path fill="url(#grid)" d="M0 0H332V125H0z"/>${Array.from({length:19},(_,i)=>{let v=[94,99,83,78,66,75,68,56,62,40,45,54,63,52,46,30,37,18,13][i],x=12+i*17;return `<path stroke="${i%3===1?'#71829d':'#ff905e'}" stroke-opacity=".65" d="M${x} ${v-10}v29m0-20v12"/><rect x="${x-3}" y="${v-2}" width="6" height="13" rx="1" fill="${i%3===1?'#596c88':'#c36943'}"/>`}).join('')}<path fill="url(#shade)" d="M0 109L42 90 66 97 109 60 141 71 166 54 203 79 236 53 266 62 315 16V126H0z"/><path d="M0 109L42 90 66 97 109 60 141 71 166 54 203 79 236 53 266 62 315 16" stroke="#ff9867" stroke-width="2.5" fill="none"/><circle cx="315" cy="16" r="12" fill="#ff8a55" opacity=".18"/><circle cx="315" cy="16" r="4" fill="#ffad7c"/></svg>`;
+}
+function balance(){
+  const settled=view.phase==='settled'||view.phase==='finished';
+  return `<section class="balance"><div class="row spread"><span class="team">${esc(view.name)}</span><span class="year">${view.phase==='lobby'?'게임 준비':view.year+'년차 / '+view.years+'년'}</span></div><p>${settled?'정산 후 잔고':view.phase==='lobby'?'시작 잔고':'보유 잔고'}</p><h1>${won(view.balance)}</h1>${settled?`<div class="gain ${view.profit<0?'blue':''}">이번 연차 손익 &nbsp; ${view.profit>0?'+':''}${won(view.profit||0)}</div>`:''}</section>`;
+}
+function signIn(){
+  home.innerHTML=`<section class="intro">${brandArt()}<div class="tagline">휴대폰 주문</div><h1>어떤 팀으로 참여할까요?</h1>
+  <p>한 팀에서 한 대의 휴대폰만 사용해 주세요.</p>
+  <form id="join"><label for="nick">팀 이름</label><input id="nick" maxlength="20" required enterkeyhint="go" autocomplete="off" placeholder="팀 이름을 입력하세요" value="${esc(entryName)}"><button class="cta" id="enter" disabled>참가하기</button></form>
+  <p class="privacy">${selfText}</p></section>`;
+}
+function valueOf(raw){
+  if(!raw)return 0;
+  if(!/^(?:\d+(?:\.\d{0,4})?|\.\d{1,4})$/.test(raw))return NaN;
+  const [a,b='']=raw.split('.'),v=Number((a||'0')+b.padEnd(4,'0'));return Number.isSafeInteger(v)?v:NaN;
+}
+const asMan=n=>!n?'':Math.floor(n/10000)+((n%10000)?'.'+String(n%10000).padStart(4,'0').replace(/0+$/,''):'');
+const inspect=()=>{const vals=draft.map(valueOf),sum=vals.reduce((a,b)=>a+b,0),good=Number.isSafeInteger(sum)&&sum>=0;return {vals,sum,good,rem:good?view.balance-sum:0}};
+function addFor(action){
+  if(action==='all')return inspect().rem;
+  const base=Math.floor(view.balance*(action==='half'?0.5:0.25));
+  return base<10000?base:Math.floor(base/10000)*10000;
+}
+function orders(){
+  const key='.draft.'+view.year+'-'+view.ref;
+  if(draftID!==key){draftID=key;const saved=read(key);draft=Array.isArray(saved)&&saved.length===6&&saved.every(v=>typeof v==='string'&&v.length<=22)?saved:Array(6).fill('')}
+  return `<div class="row section-title spread"><h2>투자 주문</h2><small>입력 단위 · 만 원</small></div><div class="lines">
+  ${view.stocks.map((name,i)=>`<article class="line"><div class="row spread"><label for="m${i}">${sym(i)}<span>${esc(name)}</span></label><div class="field"><input id="m${i}" data-i="${i}" autocomplete="off" inputmode="decimal" enterkeyhint="${i===5?'done':'next'}" maxlength="22" placeholder="0" value="${esc(draft[i])}"><span>만 원</span></div></div>
+    <div class="quick">${[['quarter','+25%'],['half','+50%'],['all','남은 돈 전부'],['clear','비우기']].map(([action,label])=>`<button type="button" data-set="${action}" data-idx="${i}" aria-label="${esc(name)} ${label}">${label}</button>`).join('')}</div></article>`).join('')}</div>
+  <p class="privacy">${selfText}</p>
+  <footer><div><div class="row spread totals"><div><small>주문 합계</small><b id="total"></b></div><div><small>남은 현금</small><b id="left"></b></div></div>
+    <button class="cta" id="order" disabled>주문 확인</button></div></footer>`;
+}
+function draw(){
+  const v=view;
+  if(v.phase==='join')signIn();
+  else if(v.phase==='closed')blank('참가가 마감됐습니다','이미 참여했다면 입장할 때 사용한 휴대폰과 브라우저에서 링크를 다시 열어 주세요.');
+  else if(v.phase==='investing'&&!v.amounts){
+    home.innerHTML=balance()+orders();updateOrder();
+  }else{
+    const done=v.phase==='settled'||v.phase==='finished';
+    const [title,help]=v.phase==='lobby'?['참가 완료','운영자가 게임을 시작하면 주문 화면이 열립니다.']:done?(v.phase==='finished'?['게임 종료','모든 연차의 정산이 끝났습니다.']:['정산 완료','다음 연차가 시작되면 주문 화면이 열립니다.']):v.phase==='revealing'?['결과 공개 중','정산이 끝나면 잔고가 갱신됩니다.']:['주문 완료','주문을 수정하려면 운영자에게 알려 주세요.'];
+    const list=v.amounts&&v.stocks?`<section class="details"><h2>내 주문</h2>${summary(v.amounts)}</section>`:'';
+    home.innerHTML=balance()+`<section class="success"><div class="checkmark"><svg viewBox="0 0 24 24"><path d="m5 12 4 4 10-10" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h2>${title}</h2><p>${help}</p></section>${list}<p class="privacy">${selfText}</p>`;
+  }
+  status();
+}
+function summary(values){
+  return values.map((v,i)=>v?`<div class="row spread"><span>${esc(view.stocks[i])}</span><b>${money(v)}</b></div>`:'').join('')+
+  `<div class="row spread"><span>남은 현금</span><b>${money(view.balance-values.reduce((a,b)=>a+b,0))}</b></div>`;
+}
+function updateOrder(){
+  const {sum,good,rem}=inspect(),button=byId('order');
+  byId('total').textContent=good?money(sum):'금액 확인';
+  byId('left').textContent=good?money(rem):'—';
+  byId('left').classList.toggle('warn',rem<0);
+  button.disabled=!online||!!inflight||!good||rem<0;
+  button.textContent=inflight?'주문 전송 중':!good?'소수점 네 자리까지 입력하세요':rem<0?'잔고를 초과했습니다':sum?'주문 확인':'전액 현금 보유';
+  for(const el of document.querySelectorAll('[data-set]')){
+    const a=el.dataset.set,n=el.dataset.idx,delta=addFor(a);
+    el.disabled=!!inflight||(a==='clear'?!draft[n]:!good||delta<=0||delta>rem);
+  }
+  for(let i=0;i<6;i++){const field=byId('m'+i);field.readOnly=!!inflight;field.classList.toggle('invalid',!Number.isSafeInteger(valueOf(field.value)))}
+}
+function saveDraft(){try{put(draftID,draft)}catch{}updateOrder()}
+home.addEventListener('input',e=>{
+  if(e.target.id==='nick'){entryName=e.target.value;status()}
+  if(e.target.dataset.i!=null){draft[+e.target.dataset.i]=e.target.value.trim();saveDraft()}
+});
+home.addEventListener('keydown',e=>{
+  if(e.key!=='Enter'||e.target.dataset.i==null||e.isComposing)return;e.preventDefault();
+  const next=byId('m'+(+e.target.dataset.i+1));if(next){next.focus();next.select()}else e.target.blur();
+});
+home.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='join'&&entryName.trim())sendAction('join',{name:entryName.trim()})});
+home.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||b.disabled||inflight)return;
+  if(b.dataset.set){
+    const i=+b.dataset.idx,a=b.dataset.set;
+    draft[i]=a==='clear'?'':asMan(valueOf(draft[i])+addFor(a));byId('m'+i).value=draft[i];saveDraft();
+  }
+  if(b.id==='order'){
+    const check=inspect();if(!check.good||check.rem<0)return;
+    byId('question').textContent=check.sum?'이대로 주문할까요?':'전액 현금으로 보유할까요?';
+    byId('preview').innerHTML=summary(check.vals);byId('confirm').showModal();
+  }
+});
+byId('cancel').onclick=()=>byId('confirm').close();
+byId('approve').onclick=()=>{
+  byId('confirm').close();
+  const check=inspect();if(check.good&&check.rem>=0)sendAction('buy',{amounts:check.vals,year:view.year,ref:view.ref});
+};
+byId('retry-btn').onclick=()=>{if(conn?.connected){sendSync();if(Date.now()-opened>10000&&Date.now()-last>22000)conn.retry()}else conn?.retry()};
+async function transmit(req){
+  if(!conn?.connected||!own)return;
+  const s=sid, b=await W.seal(k,'up/'+channel+'/'+own.pub,{...req,sid:s});
+  if(s===sid)conn.send({u:2,from:own.pub,b},null,req.mid);
+}
+function sendSync(){
+  if(!conn?.connected)return;
+  lastSync=Date.now();
+  transmit({kind:'sync',mid:W.id()}).catch(()=>{});
+}
+function sendAction(kind,body){
+  if(inflight||!online){notice('연결 후 다시 시도해 주세요.',true);return}
+  inflight={kind,...body,mid:W.id()};lastAttempt=Date.now();retries=0;
+  transmit(inflight).catch(()=>{});status();
+  if(byId('enter'))byId('enter').textContent='입장 중';
+}
+async function receive(p){
+  if(p.to!==own.pub||!p.b||!k)return;
+  const reply=await W.open(k,'down/'+channel+'/'+own.pub,p.b);
+  if(reply.sid!==sid||!reply.view||!Number.isSafeInteger(reply.rev)||reply.rev<rev)return;
+  last=Date.now();rev=reply.rev;
+  const next=reply.view,newTag=JSON.stringify(next);
+  const ack=inflight&&(reply.mid===inflight.mid||(inflight.kind==='join'&&next.name)||(inflight.kind==='buy'&&(next.amounts||next.phase!=='investing'||next.ref!==inflight.ref)));
+  if(ack){inflight=null;if(reply.error)notice(reply.error,true);if(byId('enter'))byId('enter').textContent='참가하기'}
+  if(tag!==newTag){
+    if(byId('confirm').open)byId('confirm').close();
+    if(draftID&&(next.amounts||next.ref!==view?.ref||next.year!==view?.year)){try{localStorage.removeItem(stash+draftID)}catch{}draftID=''}
+    const topChange=next.phase!==view?.phase||!!next.amounts!==!!view?.amounts;
+    tag=newTag;view=next;draw();if(topChange)scrollTo(0,0);
+  }
+  status();
+}
+async function startPhone(){
+  if(!W.valid(hostPublic)){blank('참가 링크가 필요합니다','운영자가 보여 주는 QR을 스캔하거나 받은 참가 링크를 열어 주세요.');byId('connection').textContent='입장 대기';return}
+  try{
+    if(!crypto.subtle)throw Error('web crypto');
+    let rec=read('.identity');
+    if(!rec){rec=await W.create();if(!read('.identity'))put('.identity',rec);else rec=read('.identity')}
+    own=await W.load(rec);k=await W.pair(own,hostPublic);channel=await W.name(hostPublic);
+  }catch{blank('참가 정보를 저장할 수 없습니다','기본 브라우저에서 사이트 저장을 허용하고 참가 링크를 다시 열어 주세요.',true);return}
+  opened=Date.now();
+  conn=W.connect(channel,receive,ok=>{
+    if(ok){sid=W.id();rev=-1;opened=Date.now();sendSync();if(inflight)transmit(inflight).catch(()=>{})}
+    else{last=0}
+    status();
+  });
+  const interval=11500+Math.random()*2500;
+  setInterval(()=>{
+    const now=Date.now();status();
+    if(!conn.connected)return;
+    if(inflight&&now-lastAttempt>2600){
+      if(++retries>4){inflight=null;notice('확인 응답이 없습니다. 주문 상태를 확인해 주세요.',true);if(byId('enter'))byId('enter').textContent='참가하기';sendSync();status()}
+      else{lastAttempt=now;transmit(inflight).catch(()=>{})}
+    }
+    if(now-lastSync>(online?interval:3500))sendSync();
+    if(now-(last||opened)>39000)conn.retry();
+  },1100);
+  document.addEventListener('visibilitychange',()=>{if(!document.hidden){sendSync();status()}});
+  window.addEventListener('pageshow',()=>{sendSync();status()});
+}
+startPhone();
+</script></body></html>

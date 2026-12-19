@@ -1,0 +1,3618 @@
+<!doctype html>
+<html lang="ko"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src wss://itty.ws; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="휴대폰 주문과 결과 공개를 관리하는 UNLOCK MARKET 운영자 화면입니다.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHJlY3Qgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiByeD0iOSIgZmlsbD0iIzEzMTcyMCIvPjxwYXRoIGZpbGw9IiNmZjg3NTkiIGQ9Ik02IDI0bDctN3YxNkg2em0xMC01IDctN3YyMWgtN3ptMTAtNyA3LTd2MjhoLTd6Ii8+PC9zdmc+">
+  <title>UNLOCK MARKET · 휴대폰 주문 관리</title>
+  <style>:root{color-scheme:dark;--bg:#11151c;--panel:#1b2029;--panel2:#212732;--line:#303643;--muted:#a2a9b6;--text:#f2f4f8;--orange:#ff8058;--blue:#68aeff;--green:#aadf9a;--sidebar:220px}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}button,input,textarea,select{font:inherit}button,a,input,textarea{touch-action:manipulation}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.4}button,a{ -webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{color:inherit}button:focus-visible,a:focus-visible{outline:2px solid var(--orange);outline-offset:4px}h1,h2,h3,p{margin:0}h1{font-size:30px;letter-spacing:-1px;line-height:1.4}h2{font-size:20px;letter-spacing:-.5px;line-height:1.5}h3{font-size:17px;letter-spacing:-.3px}p{white-space:pre-wrap;overflow-wrap:anywhere}em{font-style:normal}small{font-size:13px;color:var(--muted)}.icon{width:20px;height:20px;flex-shrink:0;vertical-align:middle}.muted{color:var(--muted);font-size:14px}.positive{color:var(--orange)!important}.negative{color:var(--blue)!important}.full{width:100%}.eyebrow{font-size:12px;letter-spacing:2px;color:var(--orange);font-weight:700;display:block;margin-bottom:10px}.button{border:1px solid transparent;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:11px 18px;font-weight:600;white-space:nowrap;font-size:14px;line-height:1.5;transition:background .18s,transform .18s}.button:not(:disabled):active{transform:translateY(1px)}.button.primary{color:#1b1c20;background:var(--orange)}.button.primary:hover:not(:disabled){background:#ff9676}.button.ghost{background:#202630;border-color:#363d49}.button.ghost:hover{background:#2b333e}.button.light{background:#f1f2f5;color:#151921;padding-inline:24px}.button.small{padding:7px 11px;font-size:13px}.icon-button{border:1px solid var(--line);background:transparent;border-radius:8px;padding:10px;display:inline-flex;align-items:center;justify-content:center;color:var(--muted)}.icon-button:hover{color:var(--text);background:#262d38}.icon-button.tiny{padding:6px;border:0}.icon-button.tiny .icon{width:14px;height:14px}.text-button{border:0;background:transparent;color:var(--muted);display:inline-flex;align-items:center;gap:7px;padding:4px 0;font-size:14px}.text-button:hover{color:var(--orange)}.text-button .icon{width:15px;height:15px}.button-row{display:flex;align-items:center;gap:10px}.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #3c3f3b;border-radius:24px;padding:5px 11px;font-size:13px;background:#242b27;color:#c5dfb7;white-space:nowrap}.pill .icon{width:15px;height:15px}.pill.subdued{background:#222832;color:#b7bfce;border-color:#343c48}.live-dot{width:6px;height:6px;background:#b6db91;border-radius:50%}
+.editor>.panel{margin-top:23px}.notice{padding:15px 19px;border:1px solid #3f4a59;background:#222a35;border-radius:8px;font-size:13px;line-height:1.8;color:#b8c3d2;margin:15px 0}.notice>span{color:#ffd1bd;margin-right:10px;white-space:nowrap}.notice>b{color:var(--text)}.settings-grid{display:grid;grid-template-columns:1.2fr 1fr .65fr;gap:22px;padding:24px}.checkbox{display:flex;align-items:center;gap:10px;padding:0 24px 23px;flex-wrap:wrap;font-size:13px}.checkbox input{margin:0}.checkbox span{color:#8592a5;font-size:12px}.company-editor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:24px}.company-edit{padding:17px;border:1px solid #343d49;border-radius:9px;background:#1e2530}.company-edit .company-symbol{margin-bottom:12px}.company-edit label{font-size:12px;margin-bottom:10px}.company-edit input{font-size:14px!important;padding:9px 11px!important}.year-tabs{display:flex;overflow-x:auto;gap:6px;padding:18px 24px;border-bottom:1px solid var(--line)}.year-tabs .button{background:#232a35;color:#abb7c7;font-weight:500;padding:8px 17px;border:1px solid transparent}.year-tabs .button.active{background:#ff805813;color:var(--orange);border-color:#ff80584a}.year-editor{padding:25px}.year-editor>label{margin-bottom:20px}.label-tag{display:inline-block;font-size:10px;color:#aac8a7;padding:1px 6px;background:#a8d18f0e;border:1px solid #a8d18f20;border-radius:4px;margin-left:7px;vertical-align:middle}.label-tag.secret{color:#efb197;border-color:#ff805826;background:#ff805809}.outcome-editor{padding-top:24px;border-top:1px solid var(--line);margin-top:24px}.outcome-editor h3{display:flex;align-items:center;gap:9px;margin-bottom:16px;font-size:15px}.outcome-grid{display:grid;grid-template-columns:1fr 1fr 150px;gap:18px}.outcome-grid label{font-size:13px}.outcome-grid small{display:block;font-size:12px;margin-top:12px}.outcome-grid textarea{font-size:14px}.editor-save{position:sticky;bottom:16px;background:#29313e;border:1px solid #4c596b;border-radius:10px;padding:16px 22px;margin-top:25px;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 10px 25px #0004;z-index:10}.editor-save>span{font-size:13px;color:#afbbcd}
+/* Fit the board to the available viewport, including projector and 4K layouts. */
+.market-app {
+  --u:min(1vw,1.87vh);
+  --u:min(1vw,1.87dvh);
+  --gap:clamp(9px,calc(.84 * var(--u)),28px);
+  --pad:clamp(14px,calc(1.55 * var(--u)),58px);
+  --card-pad:clamp(11px,calc(1.02 * var(--u)),36px);
+  --sub:clamp(12px,calc(.83 * var(--u)),27px);
+  --title:clamp(17px,calc(1.3 * var(--u)),48px);
+  --line-weight:clamp(2.2px,calc(.17 * var(--u)),5px);
+  --card-radius:clamp(11px,calc(.8 * var(--u)),26px);
+  display:flex;flex-direction:column;min-width:0;
+}
+.market-app{height:100vh;height:100dvh;min-height:320px}
+.market-app .topbar{height:clamp(48px,calc(3.8 * var(--u)),132px);padding-inline:var(--pad);flex-shrink:0}
+.market-app .brand small{display:none}
+.market-app .brand-symbol{width:2em;height:2em;border-radius:.5em}
+.market-app .brand-symbol .icon{width:1.25em;height:1.25em}
+.market-app .brand{font-size:clamp(15px,calc(1.05 * var(--u)),33px)}
+.market-app .topbar-right{min-width:0;gap:var(--gap);margin-left:var(--gap)}
+.market-app .session-title{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:var(--sub)}
+.market-app .topbar .pill{flex-shrink:0;font-size:var(--sub)}
+.market-app .main-content{
+  display:flex;flex:1 1 auto;flex-direction:column;min-height:0;width:100%;
+  max-width:218vh;max-width:218dvh;margin:0 auto;
+  padding:var(--gap) var(--pad) calc(1.15 * var(--gap));
+}
+.market-main{flex:1 1 auto;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:var(--gap);min-height:0;min-width:0}
+.market-toolbar,.market-title h1,.market-actions{display:flex;align-items:center}
+.market-toolbar{justify-content:space-between;gap:var(--gap);min-width:0}
+.market-title{min-width:0}
+.market-title h1,.board-app .market-title h1{gap:.48em;align-items:baseline;line-height:1.25;font-size:clamp(20px,calc(1.52 * var(--u)),52px);white-space:nowrap}
+.market-title h1 small{font-size:.63em;letter-spacing:0;font-weight:400}
+.market-title p{font-size:var(--sub);line-height:1.5;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.market-actions{gap:clamp(5px,calc(.52 * var(--u)),18px);flex-shrink:0}
+.market-actions .button{font-size:var(--sub);padding:.5em .85em;border-radius:.55em}
+.market-actions .icon-button{padding:.56em}
+.market-actions .icon{width:1.35em;height:1.35em}
+.reveal-stage{min-width:0;min-height:0;display:flex;flex-direction:column}
+.result-matrix{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));
+  min-width:0;min-height:0;gap:var(--gap,16px);flex:1 1 auto;
+}
+.reveal-company{
+  --signal:var(--company-color);position:relative;min-width:0;min-height:0;overflow:hidden;
+  display:flex;flex-direction:column;border:1px solid #303b4a;border-radius:var(--card-radius,13px);
+  background:linear-gradient(145deg,#1c2532,#171e28);
+}
+.reveal-company.up{--signal:#ff8058}.reveal-company.down{--signal:#68aeff}.reveal-company.flat{--signal:#c5cddd}
+.reveal-company-heading{display:flex;align-items:center;gap:.58em;padding:var(--card-pad,15px) var(--card-pad,16px) 0;flex-shrink:0;font-size:var(--title,20px)}
+.reveal-company-heading>div{min-width:0}
+.reveal-company-heading h2{font-size:1em;line-height:1.32;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reveal-company-heading>div>span{font-size:max(11px,.58em);color:#94a4b9;display:block;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.reveal-company-heading .company-symbol{width:1.9em;height:1.9em;border-radius:.5em;flex-shrink:0}
+.reveal-company-heading .company-symbol .icon{width:1.05em;height:1.05em}
+.market-status{margin-left:auto;color:#90a1b7;font-weight:600;font-size:max(10px,.52em);letter-spacing:.11em}
+.rate-badge{margin-left:auto;font-size:1.53em;line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.04em;color:var(--signal);white-space:nowrap}
+.reveal-plot{position:relative;flex:1 1 0;min-height:0;margin:calc(var(--gap,14px) * .5) var(--card-pad,14px) 0;color:var(--signal)}
+.reveal-plot svg{position:absolute;inset:0;display:block;width:100%;height:100%;overflow:hidden}
+.plot-grid,.year-grid,.plot-midline,.plot-guide{stroke:#485871;stroke-width:1;fill:none;opacity:.35}
+.year-grid{opacity:.22}
+.plot-midline{stroke:#728198;stroke-dasharray:4 6;opacity:.45}
+.plot-guide{stroke:currentColor;stroke-dasharray:2 6;opacity:.23;stroke-width:1.1}
+.year-label{font-family:Arial,"Malgun Gothic",sans-serif;fill:#99a7bc}
+.plot-line,.annual-line{stroke-width:var(--line-weight,2.4px);fill:none;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.annual-line{stroke:currentColor}
+.plot-fill{opacity:.055}
+.plot-tip{fill:currentColor;stroke:currentColor;stroke-width:1.4;stroke-linejoin:round;filter:drop-shadow(0 0 4px currentColor)}
+.annual-point{fill:currentColor}
+.annual-point.latest{stroke:#19212c;stroke-width:2;vector-effect:non-scaling-stroke}
+.reveal-company-footer{font-size:var(--sub,13px);height:4.15em;flex-shrink:0;display:flex;align-items:center;gap:.7em;justify-content:space-between;padding:.38em var(--card-pad,16px) .8em}
+.reveal-story{font-size:1em;line-height:1.46;max-height:2.92em;overflow:auto;scrollbar-width:thin;color:#b8c4d4;white-space:pre-wrap}
+.reveal-story:focus-visible{outline:1px solid var(--signal)}
+.suspense-label{font-size:1em;color:#9eafc5}
+.mystery-value{font-weight:500;font-size:1.65em;color:#8b9bb0}
+.direction-word{display:flex;align-items:center;gap:.55em;color:var(--signal);font-size:1.73em;line-height:1.2}
+.direction-word>span{color:#97a5b9;font-size:.55em;font-weight:400}
+.reversal-tag{font-size:.9em;border:1px solid #a7b5ca55;border-radius:4px;padding:.15em .47em;white-space:nowrap;flex-shrink:0}
+.number-enter{animation:badge-enter .48s cubic-bezier(.18,.8,.26,1) both}
+.reveal-plot:last-child{margin-bottom:var(--card-pad,14px)}
+.reveal-company-heading>div{flex:1;min-width:0}
+.reveal-company-heading .reversal-tag{color:var(--signal);margin-inline-start:.4em;font-size:.9em;line-height:1.35;padding:0 .25em;display:inline-block}
+.market-main .host-controls .button-row{flex:0 1 auto;gap:.6em;align-items:center}
+.market-main .host-controls .button-row .button{white-space:nowrap}
+@keyframes badge-enter{0%{opacity:0;transform:translateY(.25em) scale(.92)}60%{transform:translateY(0) scale(1.055)}100%{opacity:1;transform:none}}
+.market-main .host-controls{
+  position:static;inset:auto;margin:0;padding:.7em 1.03em;box-shadow:none;min-width:0;
+  border:1px solid #303b4a;border-radius:var(--card-radius);background:#1b2330;font-size:var(--sub);
+  flex-direction:row;align-items:center;gap:var(--gap);
+}
+.market-main .host-controls .control-step{display:none}
+.market-main .host-controls small{font-size:.95em;line-height:1.4}
+.market-main .host-controls b{font-size:1.12em;line-height:1.35}
+.market-main .host-controls .button{font-size:1.1em;width:auto;gap:.62em;padding:.65em 1.35em;border-radius:.55em}
+.market-main .host-controls .button .icon{width:1.22em;height:1.22em}
+.market-main .host-controls .primary{min-width:13.7em}
+.board-caption{display:flex;align-items:center;justify-content:space-between;padding:.48em 0;font-size:var(--sub);color:#9aabc2}
+.player-app .reveal-stage .result-matrix,.history-matrix{grid-template-rows:repeat(2,clamp(225px,29vh,360px))}
+.history-matrix{margin-top:12px}.history-matrix .reveal-plot{margin-bottom:12px}
+.market-dialog-backdrop{position:fixed;inset:0;background:#060a12bd;z-index:70;display:flex;align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(5px)}.market-dialog{position:relative;background:#141b26;border:1px solid #3a475a;border-radius:16px;padding:24px;max-width:1100px;width:100%;max-height:90dvh;overflow:auto;overscroll-behavior:contain;box-shadow:0 20px 70px #0006}.market-dialog-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.market-dialog .editor-save{position:sticky;bottom:-24px;left:auto;width:auto;margin:20px -24px -24px;padding:16px 24px}.market-dialog .section-heading{margin-bottom:18px}.market-dialog .section-heading h1{font-size:23px}.market-dialog .notice{font-size:13px}.market-dialog .team-list{max-height:55dvh;overflow:auto}.market-dialog .share-link{margin-bottom:16px}.market-dialog .ranking-panel{margin-bottom:0}.market-dialog .ranking-table td{white-space:nowrap}.market-dialog .lobby-facts{padding:12px 0}.market-dialog .dialog-note{font-size:13px;color:var(--muted);margin:12px 0}
+.tease-setting{margin-top:16px}.tease-setting select{margin-top:7px;font-size:13px}.tease-setting small{display:block;font-size:12px;line-height:1.6;margin-top:6px;font-weight:400}
+html:fullscreen .market-app>.topbar,html.is-fullscreen .market-app>.topbar{display:none}
+html:fullscreen .market-app .main-content,html.is-fullscreen .market-app .main-content{padding-top:var(--gap);padding-bottom:var(--gap)}
+@media (min-width:761px) and (max-width:1080px){
+  .market-app .session-title,.reveal-company-heading .company-symbol{display:none}
+  .market-actions .button{padding:.48em .66em}
+  .reveal-company-heading{gap:6px}
+  .rate-badge{font-size:1.25em}
+}
+@media (orientation:portrait) and (min-width:761px){
+  .market-main .result-matrix{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr))}
+}
+@media (max-height:720px) and (orientation:landscape){
+  .market-app{--gap:8px;--pad:14px;--card-pad:10px;--sub:12px;--title:17px}
+  .market-app .topbar{height:44px}
+  .market-title h1,.board-app .market-title h1{font-size:20px}
+  .reveal-company-heading>div>span{display:none}
+  .reveal-company-heading .company-symbol{width:1.55em;height:1.55em}
+  .reveal-company-footer{height:3.6em;padding-block:.27em .41em}
+  .market-main .host-controls{padding:.5em .85em}
+}
+@media (orientation:landscape) and (max-height:550px){
+  .market-app{--gap:6px;--pad:10px;--card-pad:8px;--sub:11px;--title:15px}
+  .market-app>.topbar,.market-title p,.market-main .host-controls small,.reveal-company-heading .company-symbol,.direction-word>span{display:none}
+  .market-title h1,.board-app .market-title h1{font-size:17px}
+  .market-actions .button,.market-main .host-controls .button{padding:.36em .7em}
+  .market-app .reveal-company-footer{height:2.65em;padding-block:.3em}
+  .reveal-story{max-height:1.45em}
+  .market-main .host-controls{padding:.35em .7em}
+  .rate-badge{font-size:1.2em}
+}
+@media (max-width:760px) and (orientation:landscape){
+  .market-actions .button{font-size:11px;padding:.4em .52em}
+  .market-actions{gap:4px}
+  .reveal-company-heading .company-symbol,.reveal-company-heading>div>span,.direction-word>span{display:none}
+  .market-main .host-controls>div:not(.button-row){min-width:0}
+  .market-main .host-controls .primary{min-width:0}
+  .market-main .host-controls .button{font-size:12px}
+}
+@media (max-width:760px) and (orientation:portrait), (max-width:540px){
+  .market-app{--gap:9px;--pad:12px;--card-pad:10px;--sub:11px;--title:15px}
+  .market-app{height:auto;min-height:100vh;min-height:100dvh}
+  .market-app .topbar{height:50px;padding-inline:var(--pad)}
+  .market-app .brand{font-size:13px}
+  .market-app .role-tag,.market-app .session-title,.market-status{display:none}
+  .market-toolbar{align-items:flex-start;flex-wrap:wrap;gap:7px}
+  .market-title p{max-width:90vw}
+  .market-actions{gap:5px;flex-wrap:wrap;max-width:100%}
+  .market-actions .button{padding:.48em .65em}
+  .market-main{grid-template-rows:auto auto auto}
+  .result-matrix,.history-matrix{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(3,clamp(178px,23dvh,250px))}
+  .reveal-company-heading{padding:10px 10px 0;gap:4px;flex-wrap:wrap}
+  .reveal-company-heading .company-symbol,.reveal-company-heading>div>span{display:none}
+  .rate-badge{font-size:1.3em}
+  .reveal-company-footer{height:3.85em;padding:5px 10px 8px}
+  .reveal-company-footer .mystery-value{font-size:1.25em}
+  .direction-word{font-size:18px;flex-direction:column;gap:2px;align-items:flex-start}
+  .direction-word>span{font-size:9px}
+  .market-main .host-controls{position:sticky;bottom:8px;z-index:30;padding:9px;gap:8px;flex-wrap:wrap}
+  .market-main .host-controls small{display:none}
+  .market-main .host-controls .primary{min-width:0;flex:1;font-size:13px}
+  .market-dialog-backdrop{padding:8px}.market-dialog{padding:16px;max-height:95dvh;border-radius:12px}
+  .market-dialog .editor-save{bottom:-16px;margin:16px -16px -16px;padding:12px 16px}
+  .market-dialog .settings-grid{grid-template-columns:1fr}
+  .player-app .reveal-stage .result-matrix,.player-app .history-matrix{grid-template-columns:1fr;grid-template-rows:repeat(6,255px)}
+}
+
+/* One company occupies the same stage as the six annual charts. */
+.company-spotlight{
+  --signal:var(--company-color);--unit:min(1vw,1.82vh);--unit:min(1vw,1.82dvh);
+  --inset:clamp(14px,calc(2.4 * var(--unit)),94px);
+  position:relative;isolation:isolate;overflow:hidden;display:grid;
+  grid-template-rows:auto minmax(0,1fr) auto;
+  padding:clamp(12px,calc(1.85 * var(--unit)),70px) var(--inset);
+  border-radius:var(--card-radius,16px);border:1px solid #384454;
+  background:linear-gradient(165deg,#1b2533,#121a25);text-align:center
+}
+.company-spotlight::before,.company-spotlight::after{content:"";pointer-events:none;position:absolute;inset:0;z-index:-1}
+.company-spotlight::before{background:radial-gradient(ellipse 65% 80% at 50% 105%,var(--signal),transparent 88%);opacity:.115}
+.company-spotlight::after{background:linear-gradient(90deg,#99b4d511 1px,transparent 1px),linear-gradient(#99b4d511 1px,transparent 1px);background-size:clamp(28px,4vw,130px) clamp(28px,4vw,130px);mask-image:linear-gradient(110deg,#0009,transparent 42%,transparent 58%,#0009)}
+.company-spotlight.up{--signal:var(--orange)}
+.company-spotlight.down{--signal:var(--blue)}
+.company-spotlight.flat{--signal:#d0d8e5}
+.spot-progress{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1em;font-size:clamp(12px,calc(1.05 * var(--unit)),36px);color:#9eafc7;line-height:1.4;font-variant-numeric:tabular-nums}
+.spot-progress>span:first-child{text-align:left}
+.spot-progress>span:last-child{text-align:right;letter-spacing:.06em}
+.spot-progress b{color:#f5f8ff}
+.spot-steps{display:flex;gap:.42em;align-items:center}
+.spot-steps i{width:1.5em;height:.25em;border-radius:1em;background:#39485a}
+.spot-steps .done{background:#9baec4}
+.spot-steps .current{width:2.4em;background:var(--company-color)}
+.spot-center{display:grid;grid-template-rows:auto minmax(0,1fr);align-content:center;max-height:100%;width:100%;min-height:0;align-self:center;padding-block:clamp(10px,calc(2 * var(--unit)),70px);gap:clamp(12px,calc(2 * var(--unit)),75px)}
+.spot-name{display:flex;justify-content:center;align-items:center;gap:.5em;font-size:clamp(24px,calc(3 * var(--unit)),106px);min-width:0}
+.spot-name h2{font-size:1em;letter-spacing:-.045em;line-height:1.28;overflow-wrap:anywhere;word-break:keep-all;text-wrap:balance}
+.spot-name .company-symbol{flex-shrink:0;width:1.48em;height:1.48em;display:grid;place-items:center;border-radius:.38em;font-size:1em}
+.spot-name .company-symbol .icon{width:.88em;height:.88em}
+.spot-content{display:grid;justify-items:center;align-items:center;min-width:0;min-height:0;overflow:auto;scrollbar-width:thin}
+.spot-story{width:100%;max-width:28em;margin-inline:auto;letter-spacing:-.029em;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;font-size:clamp(18px,calc(2.4 * var(--unit)),88px);font-weight:600;color:#f4f7fb;padding:.15em .12em}
+.spot-story.extended{font-size:clamp(16px,calc(1.65 * var(--unit)),58px);max-width:43em}
+.spot-story:focus-visible{outline:1px solid var(--signal);outline-offset:-1px}
+.reading .spot-story{animation:story-in .38s cubic-bezier(.2,.7,.3,1) var(--elapsed) both,story-out .34s ease-in calc(var(--reading) + var(--elapsed) - 340ms) forwards}
+.spot-track{width:min(32em,60%);height:clamp(3px,calc(.25 * var(--unit)),8px);border-radius:1em;margin:auto;overflow:hidden}
+.reading .spot-track{background:#4e627866}
+.spot-track i{display:block;height:100%;background:var(--company-color);transform-origin:left;animation:count-story var(--reading) linear var(--elapsed) both}
+.spot-result{color:var(--signal);display:flex;align-items:center;flex-direction:column;gap:clamp(6px,calc(.7 * var(--unit)),28px);padding:.4em 0}
+.spot-number{display:flex;align-items:center;justify-content:center;gap:.16em;letter-spacing:-.065em;font-size:clamp(56px,min(14vw,22dvh),510px);line-height:1.06;font-weight:800;font-variant-numeric:tabular-nums;padding-inline:.2em}
+.spot-number .icon{width:.62em;height:.62em;stroke-width:2.25}
+.spot-direction{font-size:clamp(18px,calc(1.85 * var(--unit)),64px);font-weight:700;display:flex;align-items:center;gap:.55em;line-height:1.4}
+.spot-direction .reversal-tag{font-size:.7em;color:#f4d177;border-color:#f4d17788}
+.published.entering .spot-number{animation:company-pop .52s cubic-bezier(.22,.9,.3,1) var(--elapsed) both}
+.published.entering .spot-direction{animation:story-in .38s ease-out calc(160ms + var(--elapsed)) both}
+.player-app .company-spotlight{min-height:350px;height:min(69dvh,780px)}
+.player-app .company-spotlight .spot-number{font-size:clamp(50px,min(13vw,16dvh),165px)}
+.player-app .company-spotlight .spot-story{font-size:clamp(17px,2.2vw,34px)}
+@keyframes story-in{from{opacity:0;transform:translateY(.35em)}to{opacity:1;transform:none}}
+@keyframes story-out{from{opacity:1;transform:none}to{opacity:0;transform:translateY(-.25em)}}
+@keyframes count-story{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes company-pop{0%{opacity:0;transform:scale(.78)}44%{opacity:1;transform:scale(1.055)}75%{opacity:1;transform:scale(.99)}100%{opacity:1;transform:none}}
+@media (max-aspect-ratio:4/3) and (min-width:761px){
+  .spot-story{font-size:clamp(23px,3.2vw,56px)}
+  .spot-name{font-size:clamp(30px,3.9vw,68px)}
+}
+@media(max-height:550px) and (orientation:landscape){
+  .company-spotlight{padding:6px 12px}
+  .spot-center{padding-block:5px;gap:6px}
+  .spot-name{font-size:clamp(17px,4.8dvh,25px)}
+  .spot-story{font-size:clamp(14px,4.2dvh,21px);line-height:1.42;max-width:31em}
+  .spot-result{padding:0;gap:2px}
+  .spot-number{font-size:clamp(34px,17dvh,92px)}
+  .spot-direction{font-size:15px}
+  .spot-progress{font-size:11px}
+}
+@media (max-width:760px) and (orientation:portrait),(max-width:540px){
+  .company-spotlight{height:58vh;height:58dvh;min-height:340px;max-height:730px}
+  .spot-story{font-size:clamp(17px,4.85vw,28px);line-height:1.53}
+  .spot-name{font-size:clamp(21px,5.95vw,34px)}
+  .spot-steps{gap:4px}
+  .spot-steps i{width:.9em}
+  .spot-steps .current{width:1.45em}
+  .spot-number{font-size:min(16vw,104px)}
+  .market-main .host-controls .button-row{flex-wrap:wrap;gap:5px}
+  .market-main .host-controls .button-row .button{font-size:12px;padding:.6em .72em}
+  .reveal-company-heading>div{flex:1 0 100%}
+  .reveal-company-heading>.company-symbol+div{min-width:0;max-width:100%}
+  .is-final .rate-badge{margin-left:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .number-enter,.published.entering .spot-number,.published.entering .spot-direction,.reading .spot-story,.spot-track i{animation:none}
+}
+
+
+@media(min-width:761px) and (min-aspect-ratio:4/3){.spot-center{height:min(100%,calc(32 * var(--unit)))}}
+/* Operator controls */
+:root{--bg:#0e1117;--surface:#171c25;--field:#10151e;--muted:#a4afc1;--edge:#2a3240;--line:#2a3240;--text:#f5f7fb;--orange:#ff8759;--ok:#79dcb4;--max:1260px;--space:clamp(16px,1.8vw,30px);--nav:72px}
+html{scrollbar-color:#465269 transparent;scrollbar-width:thin}
+body{font-family:"Segoe UI",Arial,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.015em;word-break:keep-all}
+*:focus-visible{outline-offset:3px}
+[hidden]{display:none!important}
+button,input,select,textarea{letter-spacing:inherit}
+.button{gap:7px;border-radius:9px;min-height:40px;line-height:1.4;font-size:14px;padding:10px 16px;transition:background-color .16s,transform .16s,color .16s,border-color .16s}
+.button .icon{width:18px;height:18px}
+.button.primary{background:#ff8759;color:#20130f;font-weight:700}
+.button.primary:hover:not(:disabled){background:#ffa07c}
+.button.primary:disabled{background:#343c4b;opacity:1;color:#9aa5b9}
+.button.ghost{background:#202733;border-color:#344052;color:#e2e8f2}
+.button.ghost:hover:not(:disabled){background:#2b3546;border-color:#566786}
+.button.subtle,.button.only-icon,.button.icon-button{background:transparent;color:#bac4d5;padding:7px 9px;min-height:36px;font-size:13px}
+.button.subtle:hover:not(:disabled),.button.only-icon:hover:not(:disabled),.button.icon-button:hover{background:#ffffff0c;color:#fff}
+.button.only-icon,.button.icon-button{padding:8px}
+.button.danger,.button.quiet-danger{color:#ffad99;border:1px solid #734337;background:#412822}
+.button.quiet-danger{background:none;border-color:var(--line)}
+.button.danger:hover,.button.quiet-danger:hover{background:#563229}
+.button.large{min-height:50px;font-size:16px;font-weight:700}
+.button.small{min-height:32px;font-size:13px;padding:6px 12px}
+.row,.split,.ticket-name,.mark,.nav-in,.topbar,.topbar-right,.phase,.ticket-top,.market-main .host-controls{display:flex;align-items:center;gap:10px;min-width:0}
+.split,.nav-in,.topbar,.market-main .host-controls{justify-content:space-between}
+.end{justify-content:flex-end}
+label{display:block;font-size:14px;font-weight:600;line-height:1.5;color:#d7deeb}
+input:not([type=checkbox]),select,textarea{border:1px solid #364154;background:var(--field);border-radius:9px;color:#eff4fc;outline:none;width:100%;min-width:0;padding:11px 14px;font-size:15px;line-height:1.4;transition:border-color .18s,box-shadow .18s}
+input::placeholder,textarea::placeholder{color:#7c899e;font-weight:400}
+input:not([type=checkbox]):focus,select:focus,textarea:focus{border-color:var(--orange);box-shadow:0 0 0 3px #ff875918}
+input[type=checkbox]{accent-color:var(--orange);height:16px;width:16px}
+input[readonly]{pointer-events:none}
+label.button{cursor:pointer}
+textarea{resize:vertical}
+small,.note{font-size:13px;color:var(--muted);font-weight:400;line-height:1.65}
+h1,h2,h3,b,strong{font-weight:700}
+h2{font-size:20px;letter-spacing:-.04em}
+h3{font-size:16px;letter-spacing:-.03em}
+hr{width:100%;border:0;border-top:1px solid var(--line);margin:7px 0}
+#app{min-height:100vh;min-height:100dvh}
+.nav,.topbar{background:#131720;border-bottom:1px solid #272e3a}
+.nav-in{height:var(--nav);width:min(var(--max),92%);margin:auto}
+.mark{font-family:Arial,sans-serif;gap:11px;white-space:nowrap;font-weight:900;font-size:18px;letter-spacing:-.035em;color:#fafbff;line-height:1}
+.mark b{font-weight:500;color:#c5cada;letter-spacing:.005em}
+.mark svg{width:1.74em;height:1.62em;color:var(--orange)}
+.mode{font-size:12px;color:var(--muted);border-left:1px solid #394251;line-height:1.4;padding-left:18px;margin-left:8px}
+#save-state{display:flex;align-items:center;gap:6px;font-size:12px;color:#99a7bb;margin-right:12px}
+#save-state .icon{width:16px;height:16px;color:var(--ok)}
+#save-state.unsaved,#save-state.unsaved .icon{color:#ffb67c}
+.nav-in .button{font-size:13px;min-height:38px}
+.nav-in .icon-button .icon{width:20px;height:20px}
+#storage-alert,.warning{color:#ffba90;background:#38251d;font-size:14px;padding:10px 16px;text-align:center}
+#storage-alert{z-index:20;position:sticky;top:0}
+.market-app #storage-alert{position:fixed;top:0;left:0;right:0;pointer-events:none}
+#toast{display:flex;align-items:center;gap:10px;position:fixed;bottom:30px;left:50%;transform:translateX(-50%);z-index:90;max-width:92vw;width:max-content;background:#ebf2fd;color:#131822;box-shadow:0 10px 38px #0006;border-radius:12px;font-weight:600;line-height:1.5;font-size:14px;padding:14px 20px}
+#toast.bad{color:#7d2c12;background:#ffded2}
+.card,.cover-card,.stock-grid article,.panel{background:var(--surface);border-radius:17px;border:1px solid var(--edge);min-width:0}
+.lobby-wrap{width:min(var(--max),92%);margin:auto;padding:clamp(26px,5.6dvh,78px) 0 30px}
+.lobby{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(22px,2.6vw,42px);min-height:0;align-items:stretch}
+.game-details{display:flex;flex-direction:column;min-width:0}
+.cover-card{display:flex;isolation:isolate;position:relative;flex-direction:column;justify-content:space-between;overflow:hidden;padding:clamp(24px,2.2vw,38px);min-height:clamp(235px,30dvh,310px);background:radial-gradient(ellipse at 102% 20%,#39251f,transparent 57%),linear-gradient(122deg,#212735,#181d27 70%);border-color:#343b48}
+.cover{position:absolute;z-index:-1;right:-1px;top:6%;width:66%;height:71%;mask-image:linear-gradient(90deg,transparent,#000 39%);opacity:.92}
+.phase{color:#ff9d72;font-size:14px;font-weight:700;gap:9px}
+.phase i{width:8px;height:8px;background:var(--orange);box-shadow:0 0 0 4px #ff87591a;border-radius:50%}
+.hero-text h1{font-size:clamp(32px,2.75vw,46px);line-height:1.27;letter-spacing:-.06em;margin:12px 0 26px;max-width:85%;word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;text-shadow:1px 2px 12px #14192285}
+.metrics{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,.87fr) minmax(0,1.18fr);padding-top:20px;border-top:1px solid #ffffff20;gap:8px}
+.metrics>div{display:flex;flex-direction:column;gap:3px;min-width:0}
+.metrics b{font-size:clamp(18px,1.5vw,25px);line-height:1.4;letter-spacing:-.04em;overflow-wrap:anywhere}
+.metrics div:last-child b{font-size:clamp(17px,1.32vw,22px);line-height:1.6}
+.companies-title{margin:clamp(18px,3.4dvh,32px) 0 12px}
+.companies-title button,.setup>.split button,.q-head>.split button,.manager>.split button{margin-right:-7px}
+.count{color:var(--orange);font-size:.95em;line-height:1;font-family:Arial,sans-serif;margin-left:3px}
+.stock-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:12px;flex:1}
+.stock-grid article{display:flex;align-items:center;gap:clamp(12px,1.1vw,18px);padding:15px clamp(14px,1.45vw,26px);min-height:clamp(82px,10.9dvh,116px);border-radius:13px}
+.stock-grid article h3{line-height:1.42;overflow-wrap:anywhere;font-size:clamp(15px,1.15vw,19px)}
+.stock-grid article small{display:block;margin-top:3px;font-size:13px;overflow-wrap:anywhere}
+.company-symbol{display:inline-grid;place-items:center;width:44px;height:44px;flex-shrink:0;border-radius:12px}
+.company-symbol .icon{width:24px;height:24px}
+.setup,.manager{display:flex;flex-direction:column;gap:18px;min-width:0}
+.setup{padding:var(--space)}
+.setup h2,.manager h2{font-size:22px}
+#add-team{gap:9px}
+#add-team input{flex:1;height:46px}
+#add-team .button{height:46px;padding-inline:18px}
+.roster{position:relative;flex:1 0 0;overflow:auto;min-height:185px;border-top:1px solid var(--line);overscroll-behavior:contain}
+.no-teams{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:5px}
+.no-teams strong{font-size:17px;color:#dee5f0;letter-spacing:-.04em;margin-top:10px}
+.no-teams p{color:var(--muted);font-size:13px}
+.roster-line{display:flex;align-items:center;gap:8px;min-height:56px;padding:9px 0;border-bottom:1px solid var(--line)}
+.roster-line b{flex:1;overflow-wrap:anywhere;font-size:15px}
+.num,.q-index{font-family:Arial,sans-serif;color:#8996ad;font-size:13px;font-variant-numeric:tabular-nums;min-width:2.1em}
+.roster-line .button{padding:6px;min-height:30px;color:#8996ad}
+.roster-line [data-action=remove]:hover{color:#ff946f;background:#ff865612}
+.launch{display:grid;gap:13px;border-top:1px solid var(--line);padding-top:19px}
+.launch p{font-size:13px;color:#abb6c9;text-align:center}
+.launch p .icon{height:15px;width:15px;margin-right:7px}
+.launch .button{min-height:54px}
+/* Investment desk */
+.desk-wrap{margin:auto;width:min(var(--max),92%);padding:clamp(16px,3.1dvh,36px) 0 28px}
+.play-title{margin-bottom:clamp(14px,2.6dvh,32px)}
+.year-title{gap:17px}
+.year-title h1{font-size:clamp(24px,2vw,32px);letter-spacing:-.06em}
+.round{font-size:16px;font-weight:700;color:var(--orange)}
+.round span,.progress-text strong span{font-weight:400;color:var(--muted)}
+.desk{display:grid;grid-template-columns:minmax(225px,25%) minmax(0,1fr);gap:clamp(18px,1.7vw,30px);align-items:stretch}
+.queue{display:flex;flex-direction:column;min-height:0;padding:0 0 10px}
+.q-head{padding:20px 20px 17px;border-bottom:1px solid var(--line)}
+.progress-text{font-size:13px;color:var(--muted);margin:13px 0 8px}
+.progress-text strong{color:var(--text);font-size:14px}
+.meter,.allocation{display:flex;height:5px;border-radius:8px;overflow:hidden;background:#303949}
+.meter div{background:var(--ok);border-radius:inherit}
+.team-find{position:relative;margin-top:16px}
+.team-find .icon{position:absolute;width:15px;left:12px;top:8px;color:#8e9bb1;pointer-events:none}
+#team-search{padding:7px 11px 7px 34px;font-size:13px}
+.queue-list{flex:1 1 0;min-height:120px;padding:9px;overflow-y:auto;overscroll-behavior:contain}
+#no-match{display:block;text-align:center;margin:14px}
+.queue-team{width:100%;background:transparent;border:1px solid transparent;padding:12px 11px;display:flex;align-items:center;gap:2px;border-radius:10px;text-align:left}
+.queue-team:hover{background:#fff1}
+.queue-team.chosen{border-color:#ff895980;background:#ff875911}
+.q-name{font-size:15px;font-weight:700;line-height:1.42;overflow-wrap:anywhere;flex:1}
+.q-name small{display:block;margin-top:3px;font-size:12px}
+.chosen .q-index,.chosen .q-name{color:#ff986e}
+.q-state{display:inline-flex;align-items:center;gap:3px;white-space:nowrap;color:#94a2b8;font-size:12px;margin-left:4px}
+.q-state .icon{width:14px;height:14px;stroke-width:2.6}
+.done{color:var(--ok)!important}
+.queue-go{margin:8px 12px}
+.ticket{padding:0 var(--space)}
+.ticket-top{border-bottom:1px solid var(--line);padding:clamp(15px,2.2dvh,25px) 0}
+.ticket-name h2{font-size:clamp(21px,1.65vw,28px);overflow-wrap:anywhere;line-height:1.35}
+.status{border-radius:6px;background:#ff885914;color:#ff9f77;padding:4px 8px;font-size:12px;white-space:nowrap}
+.status.done{background:#79dcb414}
+.capital{flex-shrink:0}
+.capital b{font-size:21px;letter-spacing:-.04em}
+.trade-list{padding:5px 0}
+.trade-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(137px,23%) minmax(263px,35%);gap:clamp(12px,1.6vw,30px);align-items:center;padding:clamp(8px,1.55dvh,19px) 0;border-bottom:1px solid var(--line)}
+.trade-row:last-child{border-bottom:none}
+.order-company{display:flex;align-items:center;gap:12px;font-size:clamp(14px,1.1vw,17px);font-weight:700;color:var(--text);overflow-wrap:anywhere;cursor:text}
+.order-company .company-symbol{width:38px;height:38px;border-radius:10px}
+.order-company .icon{width:21px;height:21px}
+.amount-box{position:relative}
+.amount-box input:not([type=checkbox]){text-align:right;height:43px;width:100%;font-size:20px;font-weight:600;letter-spacing:-.025em;padding:6px 52px 7px 8px}
+.allocated .amount-box input:not(:focus){border-color:color-mix(in srgb,var(--stock) 54%,var(--field))}
+.amount-box input[aria-invalid=true]{border-color:var(--orange)!important}
+.amount-box span{position:absolute;right:13px;top:50%;transform:translateY(-50%);color:#afbbcd;font-size:13px;pointer-events:none}
+.quicks{display:grid;grid-template-columns:1fr 1fr 1.63fr auto;gap:6px}
+.button.quick{padding:7px 8px;min-height:37px;border:1px solid #343e50;background:#222a38;font-size:13px;color:#d5deee;font-weight:600}
+.button.quick:hover:not(:disabled){border-color:#ff865e80;background:#ff88591c;color:#ffaa83}
+.quicks .only-icon{padding:6px}
+.won-exact{text-align:right;font-size:16px;font-weight:500;color:#bbc9dd}
+.ticket-foot{border-top:1px solid #343e4d;padding:clamp(12px,1.9dvh,22px) 0}
+.amount-totals{display:flex;align-items:center;justify-content:space-between;gap:15px;font-size:14px;color:#b2bdd0}
+.amount-totals b{font-size:clamp(19px,1.5vw,25px);letter-spacing:-.04em;color:#f8f9fc;margin-left:9px}
+#left{color:var(--ok)}
+.limit{color:#ff9775!important}
+.allocation{height:7px;margin:10px 0 clamp(16px,2.4dvh,26px)}
+.entry-notes p{font-size:13px;color:#b9c6da;line-height:1.45}
+.entry-notes small{display:block;color:#8d9db5;font-size:12px;margin-top:3px}
+.entry-end .primary{min-height:46px;min-width:168px;font-size:15px}
+/* Shared dialogs */
+dialog{color:var(--text);background:var(--surface);border:1px solid #394559;box-shadow:0 24px 120px #0008;border-radius:18px;padding:0;width:min(490px,94vw);max-width:none;max-height:92dvh;overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+dialog::backdrop{background:#050912b8;backdrop-filter:blur(5px)}
+#confirm{width:min(440px,94vw)}
+.confirm-body{padding:27px;overflow-y:auto}
+.confirm-body p{margin:12px 0 24px;font-size:14px;color:#b5bfd0;line-height:1.7}
+.confirm-body h2{overflow-wrap:anywhere}
+.checklist{display:grid;gap:8px;margin-bottom:24px}
+.checklist label{display:flex;align-items:center;gap:8px}
+.layer-title{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 24px;border-bottom:1px solid var(--line)}
+.layer-title .button{margin-right:-6px}
+.panel-inner{min-height:0;overflow:auto;padding:22px 24px;overscroll-behavior:contain}
+.panel-inner .warning{margin:0 0 16px;border-radius:9px}
+.form-stack,.file-stack{display:grid;gap:12px}
+.form-stack label:not(:first-child){margin-top:8px}
+.form-stack small{margin-left:6px}
+.stepper{display:grid;grid-template-columns:44px 1fr 44px;gap:8px}
+.stepper .button{border:1px solid #3c495f;background:#242c3b}
+.stepper input{text-align:center}
+.manager .roster{min-height:0;max-height:45dvh;flex:auto}
+.manager .split h2{font-size:17px}
+.editor-window{width:min(1060px,95vw)}
+.editor .notice{margin:0}
+.editor .panel{overflow:hidden;border-radius:12px;background:#1b222e}
+.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:15px 24px;border-bottom:1px solid var(--line)}
+.panel-heading h2{font-size:17px}
+.editor label input,.editor label textarea,.editor label select{margin-top:7px}
+.editor .settings-grid{grid-template-columns:1.2fr 1fr .8fr}
+.editor .year-tabs{position:relative}
+.editor .editor-save{bottom:-23px;background:#232d3e;margin-inline:-24px;margin-bottom:-23px;border-radius:0;border:0;border-top:1px solid #37445b}
+.editor label small{display:block;margin-top:5px}
+.wide{width:min(1300px,96vw)}
+.rank-window{width:min(920px,96vw)}
+.rank-head,.table-head{margin-bottom:16px;flex-wrap:wrap}
+.rank-head select{width:auto;font-size:14px;padding:8px 10px}
+.table-head strong{color:var(--orange)}
+.table-scroll{overflow:auto;max-height:54dvh;min-height:0;overscroll-behavior:contain;border:1px solid #344053;border-radius:12px}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:15px;line-height:1.4;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:15px 16px;border-bottom:1px solid #2e3848}
+thead th{color:#aebad0;font-size:.88em;font-weight:500;background:#202938;position:sticky;top:0;z-index:2}
+tr:last-child :is(td,th){border-bottom:0}
+tbody tr:hover{background:#ffffff06}
+.ledger{font-size:14px}
+.ledger td,.ledger th{padding:11px 10px}
+.ledger th{max-width:145px;white-space:normal;min-width:84px;overflow-wrap:anywhere}
+.ledger th i{display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 6px 1px 0}
+.ledger th:first-child{text-align:left;position:sticky;left:0;padding-left:14px}
+.ledger thead th:first-child{z-index:3}
+.ledger tbody th:first-child{background:var(--surface)}
+.ledger th small{display:block;font-size:12px}
+.review-foot{margin-top:20px;flex-wrap:wrap}
+.standings tr>:first-child{text-align:center;width:80px}
+.standings tr>:nth-child(2){text-align:left;white-space:normal;overflow-wrap:anywhere;min-width:90px}
+.place{font-size:1.1em;color:#b9c6db}
+.p-1{color:var(--orange)}
+/* Stage */
+.waiting{display:grid;place-items:center;min-height:100dvh;color:#aebbd2}
+.topbar .mark{font-size:clamp(15px,calc(1.08 * var(--u)),36px)}
+.topbar-right .session-title{color:var(--muted)}
+.topbar-right .pill{font-size:var(--sub)}
+.market-main .host-controls small{display:block;margin-top:4px}
+.market-main .host-controls b{color:var(--text)}
+.market-main .host-controls .button-row{display:flex;align-items:center}
+.market-main .host-controls .button,.market-actions .button{min-height:0}
+.market-actions .icon-button{padding:.5em;border:1px solid #353e4d}
+.market-app .standings{max-height:none;background:var(--surface)}
+.market-app .standings table{font-size:clamp(16px,calc(1.5 * var(--u)),50px)}
+.market-app .standings th,.market-app .standings td{padding:1em}
+.market-app .standings tr:first-child .p-1{color:var(--orange)}
+.market-title{overflow:hidden}
+.market-title h1{flex-shrink:0}
+.market-main .market-title{display:block}
+
+@media(min-width:1700px) and (min-height:970px){
+  :root{--max:clamp(1380px,72vw,1750px);--space:32px;--nav:84px}
+  .lobby-wrap{padding-top:clamp(60px,8dvh,150px)}
+  .cover-card{min-height:clamp(310px,29dvh,420px)}
+  .stock-grid article{min-height:clamp(116px,11dvh,144px)}
+  .stock-grid .company-symbol{width:52px;height:52px}
+  .stock-grid h3{font-size:20px}
+  .stock-grid article small,.q-state,.entry-notes p,.progress-text,.q-name small,.launch p,.nav-in .button{font-size:15px}
+  .mark,.order-company{font-size:20px}
+  .trade-row{padding-block:clamp(19px,2dvh,30px)}
+  .button.quick,.entry-end .primary,.q-name{font-size:17px;min-height:44px}
+  .amount-box input:not([type=checkbox]){height:50px;font-size:23px}
+  .desk-wrap{padding-top:4.8dvh}
+}
+@media(max-width:1150px){
+  .nav-in,.lobby-wrap,.desk-wrap{width:95%}
+  .stock-grid article{gap:10px;padding:12px}
+  .stock-grid .company-symbol{width:37px;height:37px}
+  .stock-grid .company-symbol .icon{width:21px}
+  .lobby{gap:18px}
+  .trade-row{gap:11px;grid-template-columns:minmax(0,1fr) minmax(127px,22%) 251px}
+  .trade-row .button.quick{font-size:12px;padding:6px 4px}
+  .quicks{gap:4px}
+  .q-head{padding:14px 15px}
+  .q-head h2{font-size:17px}
+  .entry-end .primary{min-width:132px;padding:10px;font-size:14px}
+  .order-company{gap:8px}
+  .order-company .company-symbol{width:31px;height:31px;border-radius:8px}
+  .amount-box input:not([type=checkbox]){font-size:18px}
+  .roster-line b{font-size:14px}
+  .q-index{min-width:1.7em}
+}
+@media(max-width:980px){
+  #save-state{font-size:0;margin:0;gap:0}
+  .desktop-only,.mode{display:none}
+  .queue-team{padding-inline:7px}
+  .q-index{display:none}
+  .desk{grid-template-columns:190px minmax(0,1fr);gap:12px}
+  .q-head{padding:13px 11px}
+  .q-head button{font-size:12px!important;gap:4px;padding-left:6px}
+  .q-head h2{font-size:16px}
+  .q-name{font-size:14px}
+  .ticket{padding-inline:13px}
+  .trade-row{grid-template-columns:minmax(0,1fr) minmax(109px,23%) 221px;gap:8px}
+  .trade-row .button.quick{font-size:11px}
+  .order-company .company-symbol{display:none}
+  .allocated .order-company{color:var(--stock)}
+  .order-company{font-size:13px}
+  .entry-notes p{font-size:12px}
+  .entry-notes small{font-size:11px}
+  .trade-row .amount-box input:not([type=checkbox]){font-size:16px;padding-right:42px}
+  .amount-box span{right:9px;font-size:12px}
+  .stock-grid article{padding:12px 10px}
+  .stock-grid article h3{font-size:14px}
+  .stock-grid article small{font-size:12px}
+  .stock-grid .company-symbol{width:30px;height:32px;border-radius:8px}
+  .stock-grid .company-symbol .icon{width:18px}
+  #add-team input{font-size:14px}
+  .cover-card{padding:20px}
+  .lobby{grid-template-columns:1.2fr 1fr}
+  .company-editor-grid{grid-template-columns:repeat(2,1fr)}
+  .settings-grid,.outcome-grid{gap:12px;padding-inline:10px}
+  .panel-heading{padding:14px}
+}
+@media(max-height:810px) and (min-width:761px){
+  :root{--nav:60px}
+  .lobby-wrap{padding-top:clamp(16px,3dvh,28px);padding-bottom:16px}
+  .cover-card{min-height:216px;padding:23px}
+  .metrics{padding-top:13px}
+  .hero-text h1{margin:9px 0 18px}
+  .companies-title{margin:17px 0 10px}
+  .stock-grid article{min-height:clamp(72px,11.7dvh,98px);padding-block:10px}
+  .setup{gap:14px;padding:19px}
+  .launch{gap:10px;padding-top:13px}
+  .launch .button{min-height:45px}
+  .desk-wrap{padding:16px 0}
+  .play-title{margin-bottom:14px}
+  .ticket-top{padding-block:13px}
+  .trade-list{padding:2px 0}
+  .trade-row{padding-block:clamp(6px,calc((100dvh - 638px)/12),12px)}
+  .trade-row .amount-box input:not([type=checkbox]){height:39px}
+  .ticket-foot{padding:12px 0}
+  .allocation{margin:8px 0 14px}
+  .entry-end .primary{min-height:41px}
+  .q-head{padding-top:12px;padding-bottom:12px}
+  .queue-team{padding-block:9px}
+  .team-find{margin-top:11px}
+  .progress-text{margin:7px 0 6px}
+}
+@media(max-height:705px) and (min-width:761px){
+  :root{--nav:53px}
+  .desk-wrap{padding:9px 0}
+  .nav-in .button,.play-title .button{min-height:34px;padding:7px 10px;font-size:13px}
+  .play-title{margin-bottom:8px}
+  .year-title h1{font-size:23px}
+  .ticket-top{padding:9px 0}
+  .ticket-name h2,.capital b{font-size:19px}
+  .trade-row{padding-block:5px}
+  .trade-row .amount-box input:not([type=checkbox]){height:35px;font-size:17px}
+  .trade-row .button{min-height:32px}
+  .order-company .company-symbol{height:33px;width:33px}
+  .ticket-foot{padding:8px 0 10px}
+  .amount-totals b{font-size:18px}
+  .allocation{margin:6px 0 11px}
+  .cover-card{min-height:184px;padding:18px 22px}
+  .hero-text h1{font-size:31px;margin:6px 0 15px}
+  .metrics b,.metrics div:last-child b{font-size:18px;line-height:1.4}
+  .companies-title{margin:10px 0 7px}
+  .stock-grid{gap:9px}
+}
+@media(max-width:760px){
+  :root{--nav:58px}
+  .mark{font-size:14px;gap:6px}
+  .nav-in,.desk-wrap,.lobby-wrap{width:calc(100% - 28px)}
+  .nav-in nav.row{gap:4px}
+  .nav-in .button{padding:8px;min-height:35px}
+  .desk-wrap,.lobby-wrap{padding:16px 0}
+  .lobby,.desk{display:flex;flex-direction:column;gap:15px}
+  .game-details{display:contents}
+  .cover-card{order:0;min-height:0;padding:20px}
+  .hero-text h1{font-size:28px;margin:6px 0 18px}
+  .phase{font-size:12px}
+  .metrics{padding-top:12px;grid-template-columns:1fr .8fr 1.12fr}
+  .metrics b,.metrics div:last-child b{font-size:16px;line-height:1.5}
+  .metrics small{font-size:12px}
+  .companies-title{order:2;margin:1px 0 -7px}
+  .stock-grid{order:3;gap:8px}
+  .stock-grid article{min-height:75px}
+  .setup{order:1;gap:13px}
+  .setup .roster{flex:auto;min-height:0;max-height:285px}
+  .roster:has(.no-teams){min-height:151px}
+  .no-teams svg{height:52px}
+  .no-teams strong{font-size:15px;margin-top:3px}
+  .no-teams p,.launch p{font-size:12px}
+  .launch{padding-top:14px;gap:11px}
+  .launch .button{min-height:45px}
+  .play-title{gap:10px;flex-wrap:wrap;margin:0 0 12px}
+  .stage-tools .button{min-height:32px;font-size:12px;padding:6px 10px}
+  .year-title h1{font-size:21px}
+  .stage-tools{gap:5px}
+  .round{font-size:14px}
+  .queue{padding:0}
+  .q-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding:7px 13px}
+  .q-head>.split{justify-content:start;gap:12px}
+  .q-head>.progress-text{gap:5px;margin:0;font-size:12px}
+  .q-head .meter,.team-find{grid-column:1/-1;margin-top:0}
+  .queue-list{display:flex;gap:5px;flex:auto;min-height:0;overflow:auto;padding:7px}
+  .queue-team{width:auto;min-width:99px;max-width:195px;flex:0 0 auto;gap:8px;padding:6px 9px;text-align:left;background:#ffffff05}
+  .q-state,.q-name small{font-size:11px}
+  .queue-go{display:none}
+  .ticket{padding:0 15px}
+  .ticket-top{padding:12px 0}
+  .ticket-name h2{font-size:19px}
+  .capital b{font-size:17px}
+  .capital{gap:6px}
+  .trade-row{grid-template-columns:minmax(0,1fr) 126px;gap:7px 12px;padding-block:10px}
+  .order-company{font-size:15px}
+  .order-company .company-symbol{display:inline-grid}
+  .quicks{grid-column:1/-1;gap:7px}
+  .trade-row .button.quick{font-size:13px}
+  .trade-row .amount-box input:not([type=checkbox]){height:36px}
+  .won-exact{grid-column:1/-1;font-size:13px}
+  .ticket-foot{position:sticky;bottom:0;background:var(--surface);box-shadow:0 -6px 10px #0002;padding:12px 0;z-index:2}
+  .amount-totals{font-size:12px}
+  .amount-totals b{font-size:15px;margin-left:4px}
+  .allocation{margin:8px 0 12px}
+  .entry-notes small{display:none}
+  .entry-end .primary{font-size:14px;min-width:0;min-height:40px}
+  .entry-end .row{gap:4px;flex-shrink:0}
+  .layer-title,.panel-inner{padding:14px}
+  .form-stack,.file-stack{gap:10px}
+  .editor .settings-grid,.company-editor-grid,.outcome-grid{grid-template-columns:1fr;padding:12px;gap:14px}
+  .year-editor,.year-tabs{padding:14px}
+  .editor .editor-save{bottom:-14px;margin:14px -14px -14px;padding:12px 14px;gap:10px}
+  .editor .editor-save>span{font-size:12px}
+  table,.ledger{font-size:13px}
+  th,td{padding:11px}
+  .review-foot .button.primary{width:100%;min-height:40px}
+  .market-app .mark{font-size:14px}
+  .market-main .host-controls{flex-wrap:wrap}
+  .market-main .host-controls .button-row{flex-wrap:wrap}
+}
+@media(max-width:530px){
+  .nav-in nav .button span{display:none}
+  .nav-in nav .button{padding:8px}
+  .nav-in nav .ghost{border:none;background:transparent}
+  .nav-in nav .icon{height:18px;width:18px}
+  .stock-grid article{align-items:start;flex-direction:column;gap:7px;padding:13px}
+  .stock-grid article h3{font-size:14px}
+  .status{display:none}
+  .ticket-top{gap:5px}
+  .capital small{font-size:12px}
+  .ticket-name h2{font-size:17px}
+  .q-head h2,.q-head button{white-space:nowrap}
+  .entry-end{gap:8px;flex-wrap:wrap}
+  .entry-end .row{width:100%;justify-content:end}
+  .entry-end .primary{flex:1}
+  .amount-totals b{display:block;margin:0}
+  .amount-totals>span:last-child{text-align:right}
+  .order-company{font-size:14px}
+  .market-main .host-controls .button{font-size:12px;padding:8px 10px}
+  .market-main .host-controls small{display:none}
+  .rank-head .row{flex-wrap:wrap}
+}
+@media(max-width:374px){
+  #save-state,.q-head>.progress-text>span,.order-company .company-symbol{display:none}
+  .metrics b,.metrics div:last-child b{font-size:14px}
+  #add-team .button{padding-inline:10px}
+  .mark{font-size:13px}
+  .nav-in nav .button{padding:6px}
+  .trade-row{grid-template-columns:minmax(0,1fr) 106px;gap:6px}
+  .stock-grid{grid-template-columns:1fr}
+  .market-main .reveal-company-heading h2{font-size:13px;white-space:normal;word-break:keep-all;overflow-wrap:anywhere}
+  .market-main .reveal-company-heading{padding-inline:7px}
+  .market-main .rate-badge{font-size:1.12em}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.nav-in .button,.button.subtle,.button.quick,.ticket-foot .entry-notes p,.stock-grid article small,.q-state,.q-name small,.review-foot .note{font-size:14px}select{appearance:none;padding-right:36px!important;background-image:linear-gradient(45deg,transparent 50%,#a4afc1 50%),linear-gradient(135deg,#a4afc1 50%,transparent 50%);background-position:calc(100% - 18px) 50%,calc(100% - 13px) 50%;background-size:5px 5px;background-repeat:no-repeat}@media(max-width:1150px){.trade-row .button.quick,.q-state,.q-name small{font-size:12px}}@media(max-width:980px){.trade-row .button.quick,.q-state,.q-name small{font-size:11px}}@media(max-width:760px){.trade-row .button.quick{font-size:13px}.stage-tools .button,.nav-in .button,.button.subtle{font-size:12px}.entry-notes p{font-size:12px!important}}@media(min-width:1700px) and (min-height:970px){.button.quick{font-size:17px}}
+.gate{display:grid;min-height:100dvh;align-items:center;justify-items:center;padding:20px;background:radial-gradient(ellipse at 48% 10%,#1f293b,#0e1117 67%)}.gate .card{max-width:450px;padding:clamp(22px,5vw,38px);width:100%}.gate .mark{margin-bottom:32px}.gate h1{font-size:26px;margin-bottom:12px}.gate .note{margin-top:7px}.gate form{display:grid;gap:10px;margin-top:26px}.gate form button{margin-top:6px}
+.live-lobby{grid-template-columns:1.12fr 1fr;gap:clamp(20px,2vw,40px)}
+.live-lobby .game-details{display:flex;gap:18px}
+.live-lobby .cover-card{min-height:clamp(194px,27dvh,298px);padding:clamp(21px,2vw,40px)}
+.live-lobby .hero-text h1{font-size:clamp(26px,2.35vw,42px)}
+.invite-card{flex:1;display:flex;gap:clamp(17px,2vw,32px);align-items:center;padding:clamp(17px,1.5vw,28px);background:linear-gradient(130deg,#1d2532,#171e2a)}
+.open-code{display:block;flex:0 0 40%;background:transparent;border:none;padding:0;cursor:zoom-in;max-width:265px}
+.room-qr{display:block;width:100%;aspect-ratio:1;background:white;border-radius:12px}
+.open-code:hover{outline:3px solid #ff8759;outline-offset:4px;border-radius:12px}
+.instructions{flex:1;min-width:0}.instructions h2{font-size:clamp(19px,1.38vw,26px)}
+.instructions p,.no-teams p,.big-code p,.privacy-note p,.list-top small{font-size:14px;line-height:1.65;color:#adb9ce;word-break:keep-all}
+.instructions p{margin:9px 0 19px}
+.invite-tools{display:flex;flex-wrap:wrap;gap:9px}
+.invite-tools .button{padding-inline:13px;flex:1 1 auto}
+.invite-tools .button.primary{color:#ffac88;background:#ff875916;border:1px solid #ff87594f}
+.invite-tools .button.primary:hover:not(:disabled){color:#ffc4a9;background:#ff87592a}
+.invite-card button,.privacy-note .button{font-size:14px}
+.privacy-note{padding:0 3px;gap:3px}.privacy-note .button{margin-right:-5px}
+.privacy-note .icon{vertical-align:middle;margin-right:4px}
+.privacy-note p .icon{color:#6cd7b2}
+.link-status{display:inline-flex;align-items:center;gap:7px;color:#e9bb86;font-size:14px;white-space:nowrap}
+.link-status::before{content:"";height:7px;width:7px;border-radius:50%;background:currentColor}
+.link-status.is-up{color:#72d9b1}
+.waiting-icon{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:#222c3b;border:1px solid #343f51;margin:0 auto 18px}
+.waiting-icon .icon{width:35px;height:35px;color:#ffc09f}
+.phone-setup .no-teams{min-height:200px;padding:23px 8px;justify-content:center}
+.phone-setup .launch p{font-size:14px}
+.phone-setup .roster{min-height:220px}
+.big-code{display:grid;gap:18px;text-align:center;justify-items:center}
+.big-code .room-qr{width:min(100%,42dvh,380px)}
+.join-field{display:flex;gap:8px;width:100%;min-width:0}
+.join-field input{flex:1;min-width:0}
+.qr-stage{height:100dvh;display:flex;flex-direction:column;padding:2.4vw 4vw;overflow:auto;background:radial-gradient(ellipse at 20% 15%,#29262b,#10151e 62%)}
+.qr-stage section{display:flex;flex:1;align-items:center;justify-content:space-around;gap:5vw}
+.qr-stage section>div{max-width:46%}
+.qr-stage .room-qr{width:min(46vw,74dvh);border-radius:2vw}
+.qr-stage .phase{font-size:clamp(17px,1.5vw,36px)}
+.qr-stage h1{font-size:clamp(32px,3.9vw,85px);margin:.6em 0;line-height:1.25;overflow-wrap:anywhere}
+.qr-stage p,.qr-stage strong{font-size:clamp(22px,2.25vw,48px);display:block;color:#bec9d9;line-height:1.55}
+.qr-stage strong{font-size:clamp(17px,1.9vw,40px);color:#fff;margin-top:1.25em}
+.qr-stage b{color:var(--accent,#ff8759);font-size:1.2em}
+.live-desk{display:grid;gap:20px;width:min(1100px,92%);padding-top:clamp(24px,4dvh,62px)}
+.live-desk h1{font-size:clamp(26px,2.3vw,42px);margin-top:4px}
+.order-track,.orders-in{padding:clamp(18px,2vw,28px)}
+.order-track .split b{font-size:25px}.order-track b span{color:#b4c0d2;font-size:19px}
+.order-track small{margin-left:15px;font-size:15px}
+.order-track progress{display:block;margin-top:18px;appearance:none;width:100%;height:7px;border:0;border-radius:6px;background:#313a4a;accent-color:#ff8759;overflow:hidden}
+.order-track progress::-webkit-progress-bar{background:#313a4a}
+.order-track progress::-webkit-progress-value{background:#ff8759}
+.list-top{padding-bottom:18px}
+.live-line{display:grid;grid-template-columns:35px minmax(130px,1fr) minmax(120px,1fr) 94px 170px;gap:15px;align-items:center;min-height:72px;border-top:1px solid var(--line);padding-block:12px}
+.live-line .row{justify-content:flex-end;gap:3px}.live-line .button{min-height:36px;font-size:14px}
+.live-line .identity{display:flex;gap:15px;align-items:center;flex-wrap:wrap;overflow-wrap:anywhere}
+.funds{text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.stamp{font-size:14px;color:#b1bccf;background:#242d3a;justify-self:end;border-radius:7px;padding:5px 11px}
+.stamp.in{color:#79e2b6;background:#173731}
+.summary-orders .split{padding:14px 0;border-bottom:1px solid var(--line)}
+.summary-orders .split:last-child{color:#ffab89;border:0}
+#again{margin-top:18px}
+@media(max-width:1050px){.live-lobby{grid-template-columns:1fr 1fr}.live-lobby .cover-card{min-height:212px}.invite-tools{gap:6px}.invite-card{padding:16px;gap:15px}.instructions p{margin:6px 0 12px}.live-line{grid-template-columns:24px 1fr 1fr 90px 155px;gap:9px}.live-line .identity{gap:3px;flex-direction:column;align-items:flex-start}.privacy-note p{font-size:13px}}
+@media(max-width:760px){.live-lobby{gap:13px;display:flex}.live-lobby .game-details{gap:10px}.live-lobby .cover-card{min-height:154px;gap:19px}.phone-setup .roster{min-height:90px;max-height:315px}.phone-setup .no-teams{min-height:116px}.waiting-icon{display:none}.invite-card{min-height:0;gap:14px}.open-code{flex-basis:42%}.instructions h2{font-size:17px}.instructions p{font-size:13px}.invite-tools .button{min-height:36px;font-size:13px;padding:8px}.invite-tools .button.ghost{display:none}.live-lobby .privacy-note{padding:0 1px}.privacy-note p{font-size:12px}.privacy-note .icon{display:none}.desk-line>.row{flex-direction:column;gap:5px}.order-track small{display:block;margin-left:0;font-size:13px}.live-desk{gap:13px}.live-line{grid-template-columns:minmax(0,1fr) auto auto;gap:9px}.live-line>.num{display:none}.live-line .row{grid-column:2/4;grid-row:2}.live-line .funds{grid-row:2;grid-column:1;text-align:left;font-size:14px}.live-line .identity{grid-column:1/3;flex-direction:row;align-items:center;gap:10px}.stamp{grid-column:3}.list-top{display:block}.list-top small{font-size:12px}.order-track .button.large{font-size:14px;padding:10px}.live-line .button{padding:7px 10px}.qr-stage section{flex-direction:column;align-items:center;justify-content:center;text-align:center}.qr-stage section>div{max-width:100%}.qr-stage .phase{justify-content:center}.qr-stage .room-qr{width:min(80vw,52dvh)}.qr-stage h1{font-size:26px}.qr-stage p{font-size:16px}}
+
+
+</style>
+</head>
+<body>
+  <div id="app"></div>
+  <dialog id="panel" aria-labelledby="dialog-title"></dialog>
+  <dialog id="confirm" aria-labelledby="confirm-title"></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>게임을 실행하려면 브라우저에서 자바스크립트를 허용해 주세요.</noscript>
+  <script>/* Copyright (c) 2009 Kazuhiko Arase. MIT License.
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE. */
+window.RoomQR=(function(){const modules={'./index':function(module,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+},
+'./QR8bitByte':function(module,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},
+'./QRBitBuffer':function(module,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},
+'./QRErrorCorrectLevel':function(module,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},
+'./QRMaskPattern':function(module,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},
+'./QRMath':function(module,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},
+'./QRMode':function(module,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},
+'./QRPolynomial':function(module,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},
+'./QRRSBlock':function(module,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},
+'./QRUtil':function(module,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+}};const cache={};function load(n){if(!cache[n]){const m=cache[n]={exports:{}};modules[n](m,load)}return cache[n].exports}return load("./index")})();</script>
+<script>'use strict';
+
+const scenarioData={};
+const Market=(()=>{const eventScenario=scenarioData;
+
+                                                                     
+
+class GameError extends Error { status        ; constructor(message        , status = 400) { super(message); this.status = status; } }
+function requireThat(test         , message        , status = 400)               { if (!test) throw new GameError(message, status); }
+const isMoney = (x         )              => typeof x === "number" && Number.isSafeInteger(x) && x >= 0;
+const clean = (s         , max        , label        , required = true) => {
+  requireThat(typeof s === "string" && s.length <= max, `${label}을(를) ${max}자 이내로 입력해주세요.`);
+  const v = s.trim(); requireThat(!required || v.length > 0, `${label}을(를) 입력해주세요.`); return v;
+};
+
+function validateConfig(raw     )         {
+  requireThat(raw && typeof raw === "object", "게임 설정을 확인해주세요.");
+  const title = clean(raw.title, 50, "게임 이름");
+  requireThat(isMoney(raw.initialCash) && raw.initialCash >= 1 && raw.initialCash <= 1_000_000_000_000, "시작 자금은 1원부터 1조 원까지 입력할 수 있습니다.");
+  requireThat(Array.isArray(raw.companies) && raw.companies.length === 6, "회사는 정확히 6개가 필요합니다.");
+  const companies = raw.companies.map((c     , i        ) => ({ id: `c${i+1}`, name: clean(c.name, 24, "회사 이름"), sector: clean(c.sector, 24, "업종", false), color: /^#[0-9a-f]{6}$/i.test(c.color) ? c.color : "#fe7852" }));
+  requireThat(new Set(companies.map((c     ) => c.name.normalize("NFKC").toLocaleLowerCase())).size === 6, "회사 이름은 서로 다르게 입력해주세요.");
+  requireThat(Array.isArray(raw.years) && raw.years.length >= 1 && raw.years.length <= 30, "진행 연수는 1~30년으로 설정해주세요.");
+  const years = raw.years.map((y     , yi        ) => {
+    requireThat(Array.isArray(y.outcomes) && y.outcomes.length === 6, `${yi+1}년차의 회사별 정보를 모두 입력해주세요.`);
+    return { title: clean(y.title, 60, "연차 제목"), briefing: clean(y.briefing, 3000, "시장 이야기", false), outcomes: y.outcomes.map((o     , i        ) => {
+      requireThat(typeof o.rate === "number" && Number.isFinite(o.rate) && o.rate >= -100 && o.rate <= 10000 && Math.abs(o.rate * 100 - Math.round(o.rate * 100)) < 0.000001, `${yi+1}년차 변동률은 -100%~10,000%, 소수 둘째 자리까지 입력해주세요.`);
+      requireThat(o.tease === undefined || o.tease === "actual" || o.tease === "reverse", `${yi+1}년차 방향 연출 설정을 확인해주세요.`);
+      return { companyId: companies[i].id, information: clean(o.information, 2000, "투자 전 정보", false), story: clean(o.story, 2000, "결과 스토리", false), rate: o.rate, tease: o.tease ?? "actual" };
+    }) };
+  });
+  return { title, initialCash: raw.initialCash, companies, years, sample: raw.sample !== false };
+}
+
+function defaultConfig(title = eventScenario.title)         {
+  // Validation rebuilds nested objects. Edits in one room never change another.
+  return validateConfig({ ...eventScenario, title });
+}
+
+function addTeam(room      , id        , tokenHash        , name         , now        ) {
+  requireThat(room.phase === "lobby", "이미 시작된 게임입니다. 새로운 팀은 입장할 수 없습니다.", 409);
+  const trimmed = clean(name, 20, "닉네임");
+  requireThat(!room.teams.some(t => t.name.normalize("NFKC").toLocaleLowerCase() === trimmed.normalize("NFKC").toLocaleLowerCase()), "이미 사용 중인 닉네임입니다. 다른 이름을 입력해주세요.", 409);
+  room.teams.push({ id, tokenHash, name:trimmed, balance:room.config.initialCash, allocations:null, joinedAt:now });
+}
+
+function submitInvestment(room      , team      , year         , amounts         ) {
+  requireThat(year === room.year, "연차가 변경되었습니다. 새로고침 후 다시 확인해주세요.", 409);
+  requireThat(room.phase === "investing", "지금은 투자를 제출할 수 없습니다.", 409);
+  requireThat(Array.isArray(amounts) && amounts.length === 6 && amounts.every(isMoney), "투자금은 0 이상의 정수로 입력해주세요.");
+  const total = (amounts            ).reduce((a,b)=>a+b,0);
+  requireThat(Number.isSafeInteger(total) && total <= team.balance, "투자금 합계가 보유 현금을 초과합니다.");
+  if (team.allocations) { requireThat(JSON.stringify(team.allocations) === JSON.stringify(amounts), "제출한 투자는 수정할 수 없습니다.", 409); return; }
+  team.allocations = [...amounts]            ;
+}
+
+function settleRound(room      ) {
+  const outcomes = room.config.years[room.year-1].outcomes;
+  const settlements = room.teams.map(team => {
+    requireThat(team.allocations, "모든 팀의 투자가 제출되어야 합니다.", 409);
+    const opening = team.balance;
+    // Per-company profit is rounded to the nearest won. Integer basis points avoid floating-point drift.
+    const exactProfit = team.allocations.reduce((sum, amount, i) => {
+      const numerator = BigInt(amount) * BigInt(Math.round(outcomes[i].rate * 100));
+      const rounded = numerator >= 0n ? (numerator + 5000n) / 10000n : -((-numerator + 4999n) / 10000n);
+      return sum + rounded;
+    }, 0n);
+    const profit = Number(exactProfit);
+    requireThat(Number.isSafeInteger(opening + profit) && opening + profit >= 0, "정산 금액이 처리 가능한 범위를 초과했습니다.");
+    team.balance = opening + profit;
+    const record = { teamId:team.id, name:team.name, opening, allocations:[...team.allocations], profit, balance:team.balance };
+    team.allocations = null;
+    return record;
+  });
+  room.history.push({ year:room.year, title:room.config.years[room.year-1].title, outcomes:structuredClone(outcomes), settlements });
+  room.phase = room.year === room.config.years.length ? "finished" : "settled";
+}
+
+function hostCommand(room      , action        , body     ) {
+  if (action === "configure") {
+    requireThat(room.phase === "lobby", "게임 시작 후에는 시나리오를 수정할 수 없습니다.", 409);
+    room.config = validateConfig(body.config);
+    room.teams.forEach(t => { t.balance = room.config.initialCash; });
+    return;
+  }
+  if (action === "remove") {
+    requireThat(room.phase === "lobby", "팀 내보내기는 입장 대기 중에만 가능합니다.", 409);
+    requireThat(room.teams.some(t => t.id === body.teamId), "팀을 찾을 수 없습니다.", 404);
+    room.teams = room.teams.filter(t => t.id !== body.teamId); return;
+  }
+  if (action === "start") {
+    requireThat(room.phase === "lobby" && room.teams.length > 0, "한 팀 이상 입장한 후 게임을 시작해주세요.", 409);
+    validateConfig(room.config); room.phase = "investing"; room.year = 1; return;
+  }
+  requireThat(body.year === room.year, "진행 단계가 변경되었습니다. 화면을 다시 확인해주세요.", 409);
+  if (action === "reopen") {
+    requireThat(room.phase === "investing", "투자 시간에만 제출을 되돌릴 수 있습니다.", 409);
+    const team = room.teams.find(t=>t.id===body.teamId); requireThat(team, "팀을 찾을 수 없습니다.", 404); team.allocations = null; return;
+  }
+  if (action === "cash") {
+    requireThat(room.phase === "investing", "투자 시간에만 현금 보유 처리가 가능합니다.", 409);
+    const team = room.teams.find(t=>t.id===body.teamId); requireThat(team, "팀을 찾을 수 없습니다.",404);
+    requireThat(!team.allocations, "이미 제출한 팀입니다.",409); team.allocations = Array(6).fill(0); return;
+  }
+  if (action === "animate") {
+    requireThat(room.phase === "investing" && room.teams.length > 0 && room.teams.every(t=>t.allocations), "모든 팀이 투자를 제출해야 결과를 공개할 수 있습니다.",409);
+    room.usedDirection = false; room.phase = "suspense"; room.phaseStartedAt = Date.now(); return;
+  }
+  if (action === "direction") {
+    requireThat(room.phase === "suspense", "결과 연출을 시작한 후 방향을 공개해주세요.",409);
+    room.usedDirection = true; room.phase = "direction"; room.phaseStartedAt = Date.now(); return;
+  }
+  if (action === "reveal") {
+    requireThat(room.phase === "direction" || room.phase === "suspense", "결과 연출을 시작해주세요.",409);
+    room.companyIndex = 0;
+    room.phase = "reason"; room.phaseStartedAt = Date.now(); return;
+  }
+  if (action === "showRate" || action === "nextCompany") {
+    const index = room.companyIndex;
+    requireThat(index !== undefined && body.companyId === room.config.companies[index].id, "공개 중인 회사가 바뀌었습니다.",409);
+    if (action === "showRate") {
+      if (room.phase === "companyRate") return;
+      requireThat(room.phase === "reason", "먼저 이 회사의 결과 이유를 확인해주세요.",409);
+      room.phase = "companyRate";
+    } else {
+      requireThat(room.phase === "companyRate", "등락률 공개 후 다음 회사로 이동할 수 있습니다.",409);
+      if (index + 1 === room.config.companies.length) {
+        delete room.companyIndex;
+        room.phase = "reveal";
+      } else {
+        room.companyIndex = index + 1;
+        room.phase = "reason";
+      }
+    }
+    room.phaseStartedAt = Date.now(); return;
+  }
+  if (action === "chart") { requireThat(room.phase === "reveal", "결과 공개 후 그래프를 확인해주세요.",409); room.phase="chart"; return; }
+  if (action === "settle") {
+    if ((room.phase === "settled" || room.phase === "finished") && room.history.some(h=>h.year===room.year)) return;
+    requireThat(room.phase === "reveal" || room.phase === "chart", "최종 결과 공개 후 정산할 수 있습니다.",409); settleRound(room); return;
+  }
+  if (action === "next") { requireThat(room.phase === "settled" && room.year < room.config.years.length, "다음 연차를 시작할 수 없습니다.",409); room.year++; room.phase="investing"; return; }
+  throw new GameError("알 수 없는 요청입니다.");
+}
+
+function projectRoom(room      , revision        , tokenHash               )           {
+  const isHost = tokenHash !== null && tokenHash === room.hostHash;
+  const me = tokenHash ? room.teams.find(t => t.tokenHash === tokenHash) : undefined;
+  const current = room.phase === "lobby" ? null : room.config.years[room.year-1];
+  const index = room.companyIndex;
+  const outcome = index === undefined ? undefined : current?.outcomes[index];
+  // Never send the other five results to the floor or the phones mid-reveal.
+  const spotlight = outcome && index !== undefined && (room.phase === "reason" || room.phase === "companyRate")
+    ? { index, companyId:outcome.companyId, ...(room.phase === "reason"
+        ? {story:outcome.story}
+        : {rate:outcome.rate, reversed:!!room.usedDirection && outcome.tease === "reverse" && outcome.rate !== 0}) }
+    : null;
+  const reveal = ["reveal","chart","settled","finished"].includes(room.phase);
+  return {
+    code:room.code,title:room.config.title,initialCash:room.config.initialCash,companies:room.config.companies,
+    totalYears:room.config.years.length,phase:room.phase,year:room.year,revision,
+    phaseStartedAt:room.phaseStartedAt ?? null,serverNow:Date.now(),spotlight,
+    directions:current && (room.phase === "direction" || (room.phase === "reveal" && room.usedDirection !== false)) ? current.outcomes.map(o => {
+      const sign = Math.sign(o.rate) * (o.tease === "reverse" ? -1 : 1);
+      return {companyId:o.companyId,direction:sign > 0 ? "up"          : sign < 0 ? "down"          : "flat"         };
+    }) : null,
+    teams:room.teams.map(t=>({id:t.id,name:t.name,balance:t.balance,submitted:!!t.allocations})),
+    submittedCount:room.teams.filter(t=>t.allocations).length,
+    current:current ? {title:current.title,briefing:current.briefing,information:current.outcomes.map(o=>({companyId:o.companyId,text:o.information}))} : null,
+    results:room.history, revealed:reveal ? room.config.years[room.year-1].outcomes : null,
+    sample:room.config.sample,role:isHost?"host":me?"player":"board",
+    me:me?{id:me.id,name:me.name,balance:me.balance,allocations:me.allocations}:null,
+    ...(isHost?{config:room.config}:{}),
+  };
+}
+
+return {defaultConfig,validateConfig,addTeam,submitInvestment,hostCommand,projectRoom,GameError};})();
+
+const $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const won=n=>new Intl.NumberFormat('ko-KR').format(n), short=n=>n>=1e8?`${Number((n/1e8).toFixed(2))}억`:n>=1e4?`${Number((n/1e4).toFixed(1))}만`:won(n), pct=n=>`${n>0?'+':''}${Number(n.toFixed(2))}%`;
+const iconPaths={chart:'M4 20V10m8 10V4m8 16V8',grid:'M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z',people:'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m20 0v-2a4 4 0 0 0-3-3.87M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8m8-7.87a4 4 0 0 1 0 7.75',check:'M20 6 9 17l-5-5',copy:'M9 9h12v12H9zM5 15H3V3h12v2',monitor:'M3 3h18v14H3zm5 18h8m-4-4v4',phone:'M6 2h12v20H6zm4 17h4',lock:'M5 11h14v10H5zm3 0V7a4 4 0 0 1 8 0v4',settings:'M4 7h16M4 17h16M8 4v6m8 4v6',help:'M9 9a3 3 0 1 1 5 2.2c-1.3.8-2 1.2-2 2.8m0 3v.1M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20',play:'m8 4 12 8-12 8z',plus:'M12 4v16M4 12h16',x:'m6 6 12 12M6 18 18 6',wallet:'M3 5h17v15H3zm0 0V3h14v2m-1 6h5v5h-5z',activity:'M2 12h5l3-8 4 16 3-8h5',leaf:'M4 20 17 7M4 16C1 7 9 2 21 3c1 12-4 19-13 16',star:'m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z',bag:'M5 7h14l2 14H3zm3 0V5a4 4 0 0 1 8 0v2',car:'m5 6-3 8v6h3v-3h14v3h3v-6l-3-8zM3 12h18M6 14v1m12-1v1',expand:'M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6',radio:'M8 8a6 6 0 0 0 0 8m8-8a6 6 0 0 1 0 8M4 4a12 12 0 0 0 0 16M20 4a12 12 0 0 1 0 16m-8-8v.01'};
+const icon=(name,cls='')=>`<svg class="icon ${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${iconPaths[name]||iconPaths.chart}"/></svg>`;
+const phases={lobby:'입장 대기',investing:'투자 접수 중',suspense:'결과 연출 중',direction:'방향 공개',reason:'결과 스토리',companyRate:'등락률 공개',reveal:'전체 결과',chart:'주가 그래프',settled:'정산 완료',finished:'게임 종료'};
+
+Object.assign(iconPaths,{
+  unlock:'M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0m-4 7v3',
+  kitchen:'M6 14a5 5 0 1 1 1-10 6 6 0 0 1 10 0 5 5 0 1 1 1 10v7H6zM6 17h12',
+  beauty:'M6 10h12l2 4v7H4v-7zM9 10V6h6v4M8 3h8m-4 0v3m-2 9h4',
+  tower:'M3 21h18M5 21V5l9-2v18m0-12h5v12M8 8h2m-2 4h2m-2 4h2',
+  park:'M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm0-10a8 8 0 1 1 0 16 8 8 0 0 1 0-16ZM7 22l5-10 5 10M4 10h6m4 0h6m-8-8v6M6.4 4.4l4.2 4.2m2.8 0 4.2-4.2M5 22h14',
+  rise:'M3 17l7-7 4 4 7-8m-7 0h7v7',
+  fall:'M3 7l7 7 4-4 7 8m-7 0h7v-7',
+  flat:'M3 12h18m-5-5 5 5-5 5'
+});
+const symbol=(c,i)=>`<span class="company-symbol" style="color:${c.color};background:${c.color}18">${icon(['unlock','kitchen','beauty','tower','star','park'][i])}</span>`;
+const button=(action,text,cls='ghost',extra='')=>`<button class="button ${cls}" data-action="${action}" ${extra}>${text}</button>`;
+
+const amountUnit=10000;
+function cashText(n){
+  const a=Math.abs(n),man=Math.trunc(a/amountUnit),tail=a%amountUnit;
+  return (n<0?'-':'')+(man?won(man)+'만 ':'')+(tail||!man?won(tail)+'원':'원');
+}
+const draftTotal=draft=>draft.reduce((sum,x)=>sum+Number(x||0),0);
+function incrementFor(balance,kind){
+  if(kind!=='25'&&kind!=='50')return 0;
+  // Always use the cash at the start of this year, irrespective of the draft.
+  return Math.floor(balance/(amountUnit*(kind==='25'?4:2)))*amountUnit;
+}
+function amountForButton(balance,draft,kind){
+  const remaining=balance-draftTotal(draft);
+  const step=kind==='remaining'?remaining:incrementFor(balance,kind);
+  return step>0&&step<=remaining?step:0;
+}
+function useAmountButton(balance,draft,index,kind){
+  if(kind==='clear'){draft[index]='';return;}
+  const add=amountForButton(balance,draft,kind);
+  if(add)draft[index]=String(Number(draft[index]||0)+add);
+}
+
+function progressAction(){
+  return {lobby:'start',investing:'animate',suspense:'reveal',direction:'reveal',reason:'showRate',companyRate:'nextCompany',reveal:'settle',chart:'settle',settled:'next'}[D.phase];
+}
+
+iconPaths.shrink='M9 3v6H3m12-6v6h6M9 21v-6H3m12 6v-6h6';
+function fullscreenActive(){
+  return !!(document.fullscreenElement||document.webkitFullscreenElement);
+}
+function fullscreenIcon(){
+  return fullscreenActive()?icon('shrink'):icon('expand');
+}
+function fullscreenButton(){
+  const active=fullscreenActive(),label=active?'전체 화면 종료':'전체 화면';
+  return button('fullscreen',fullscreenIcon(),'icon-button',`title="${label}" aria-label="${label}" aria-pressed="${active}"`);
+}
+function updateFullscreen(){
+  const active=fullscreenActive(),label=active?'전체 화면 종료':'전체 화면';
+  document.documentElement?.classList.toggle('is-fullscreen',active);
+  const control=document.querySelector('[data-action="fullscreen"]');
+  if(control){
+    control.innerHTML=fullscreenIcon();
+    control.setAttribute('aria-label',label);
+    control.setAttribute('aria-pressed',String(active));
+    control.title=label;
+  }
+  if(!window.ResizeObserver)syncRevealAnimation();
+}
+async function toggleFullscreen(){
+  try{
+    const root=document.documentElement;
+    if(fullscreenActive())await (document.exitFullscreen||document.webkitExitFullscreen).call(document);
+    else await (root.requestFullscreen||root.webkitRequestFullscreen).call(root);
+    updateFullscreen();
+  }catch{toast('이 브라우저에서는 전체 화면을 사용할 수 없습니다.');}
+}
+document.addEventListener('fullscreenchange',updateFullscreen);
+document.addEventListener('webkitfullscreenchange',updateFullscreen);
+
+
+
+// All changes are local to the host. The room uses the same won-based accounting as the phone edition.
+// A separate authenticated channel for each phone, with no shared decryption key.
+const LiveWire=(()=>{
+  const enc=new TextEncoder(), dec=new TextDecoder('utf-8',{fatal:true});
+  const b64=bytes=>{
+    let s='';for(let i=0;i<bytes.length;i+=8192)s+=String.fromCharCode(...bytes.subarray(i,i+8192));
+    return btoa(s).replaceAll('+','-').replaceAll('/','_').replaceAll('=','');
+  };
+  const un64=s=>Uint8Array.from(atob(s.replaceAll('-','+').replaceAll('_','/')),c=>c.charCodeAt(0));
+  const rnd=n=>crypto.getRandomValues(new Uint8Array(n)), id=()=>b64(rnd(16));
+  const valid=s=>typeof s==='string'&&/^[A-Za-z0-9_-]{87}$/.test(s)&&b64(un64(s))===s&&un64(s)[0]===4;
+  const algo={name:'ECDH',namedCurve:'P-256'};
+  async function create(){
+    const pair=await crypto.subtle.generateKey(algo,true,['deriveKey']);
+    return {pub:b64(new Uint8Array(await crypto.subtle.exportKey('raw',pair.publicKey))),jwk:await crypto.subtle.exportKey('jwk',pair.privateKey)};
+  }
+  async function load(rec){
+    if(!valid(rec.pub)||b64(Uint8Array.of(4,...un64(rec.jwk.x),...un64(rec.jwk.y)))!==rec.pub)throw Error('연결 정보를 확인해 주세요.');
+    return {pub:rec.pub,key:await crypto.subtle.importKey('jwk',rec.jwk,algo,false,['deriveKey'])};
+  }
+  async function pair(local,remote){
+    if(!valid(remote)||local.pub===remote)throw Error('참가 주소를 다시 확인해 주세요.');
+    const pub=await crypto.subtle.importKey('raw',un64(remote),algo,false,[]);
+    return crypto.subtle.deriveKey({name:'ECDH',public:pub},local.key,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+  }
+  async function seal(key,label,body){
+    const iv=rnd(12);
+    const block=await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:enc.encode(label)},key,enc.encode(JSON.stringify(body)));
+    const out=new Uint8Array(12+block.byteLength);out.set(iv);out.set(new Uint8Array(block),12);return b64(out);
+  }
+  async function open(key,label,text){
+    if(typeof text!=='string'||text.length>90000)throw Error('잘못된 응답입니다.');
+    const b=un64(text);
+    const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:b.subarray(0,12),additionalData:enc.encode(label)},key,b.subarray(12));
+    return JSON.parse(dec.decode(bytes));
+  }
+  async function name(pub){return 'um2-'+b64(new Uint8Array(await crypto.subtle.digest('SHA-256',enc.encode('um2/'+pub)))).slice(0,32)}
+  // Only encrypted data goes over the relay. No order is accepted on send alone.
+  function connect(channel,receive,change){
+    let ws,closed=false,wait=0,retry,ready=false,lastActivity=0,beat,tick;
+    const queue=new Map();
+    const status=b=>{ready=b;change(ready)};
+    function pump(){
+      clearTimeout(tick);
+      if(!ready||ws?.readyState!==1||!queue.size)return;
+      const first=queue.keys().next().value,packet=queue.get(first);queue.delete(first);
+      try{ws.send(packet)}catch{reset();return}
+      tick=setTimeout(pump,33);
+    }
+    let nextAt=0;
+    function send(packet,uid,tag){
+      if(!ready||ws?.readyState!==1||queue.size>450)return false;
+      let out=JSON.stringify(packet);
+      if(out.length>95000)return false;
+      if(uid!=null&&uid!==''&&String(uid).length<=160&&!String(uid).includes('\x1f'))out='\x1f'+uid+'\x1f'+out;
+      queue.set(tag||id(),out);
+      if(queue.size===1){clearTimeout(tick);tick=setTimeout(pump,Math.max(0,nextAt-Date.now()));nextAt=Date.now()+35}
+      return true;
+    }
+    function reset(){
+      const old=ws;ws=null;clearTimeout(retry);clearTimeout(tick);
+      queue.clear();if(old)try{old.close()}catch{}
+      if(ready)status(false);
+      if(closed)return;
+      const delay=Math.min(12000,850*Math.pow(1.7,wait++))+Math.random()*1300;
+      retry=setTimeout(start,delay);
+    }
+    function start(){
+      if(closed||ws)return;
+      clearTimeout(retry);lastActivity=Date.now();
+      try{
+        const sock=ws=new WebSocket('wss://itty.ws/c/'+channel+'?announce=1');
+        sock.onopen=()=>{if(ws!==sock)return;lastActivity=Date.now();wait=0;status(true)};
+        sock.onmessage=e=>{
+          if(ws!==sock||typeof e.data!=='string'||e.data.length>101000)return;
+          lastActivity=Date.now();
+          try{
+            const out=JSON.parse(e.data);
+            if(out?.type==='join'&&out.self)return;
+            const p=out?.message;
+            if(!p||p.u!==2||typeof p.b!=='string')return;
+            Promise.resolve(receive(p,out.uid)).catch(()=>{});
+          }catch{}
+        };
+        sock.onclose=()=>{if(ws===sock)reset()};
+        sock.onerror=()=>{if(ws===sock)reset()};
+      }catch{reset()}
+    }
+    function wake(){if(!closed&&!document.hidden){if(!ws)start();else if(ws.readyState!==1&&Date.now()-lastActivity>13000)reset()}}
+    beat=setInterval(()=>{if(ws&&ws.readyState===0&&Date.now()-lastActivity>13500)reset()},5000);
+    window.addEventListener('online',wake);document.addEventListener('visibilitychange',wake);
+    start();
+    return {send,get connected(){return ready},retry(){if(!closed)reset()},close(){
+      closed=true;clearInterval(beat);window.removeEventListener('online',wake);document.removeEventListener('visibilitychange',wake);reset();
+    }};
+  }
+  return {b64,un64,valid,id,create,load,pair,seal,open,name,connect};
+})();
+
+const SCREEN = location.hash === '#screen';
+const STORAGE_KEY = 'unlock.market.mobile.host.v2.4bffe606515680a0';
+const FORMAT = 'unlock-market-phones/2';
+const emptyOrder = () => Array(6).fill('');
+const clock = () => new Date().toISOString();
+const unique = () => Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
+function check(value, message='백업 파일의 게임 기록을 확인해 주세요.') {
+  if(!value) throw new Error(message);
+}
+function fresh(config=Market.defaultConfig()){
+  return {format:FORMAT,serial:0,selected:null,drafts:{},room:{
+    code:'LOCAL', hostHash:'operator', createdAt:clock(), config:Market.validateConfig(config),
+    teams:[], phase:'lobby', year:1, history:[]
+  }};
+}
+const normalized = s => s.trim().normalize('NFKC').toLocaleLowerCase();
+function suggestedName(s){
+  const used = new Set(s.room.teams.map(t=>normalized(t.name)));
+  let n=1;
+  while(used.has(n+'팀')) n++;
+  return n+'팀';
+}
+function registerTeam(s,name,id='t'+(++s.serial),joinedYear=s.room.year) {
+  const r=s.room;
+  check(['lobby','investing'].includes(r.phase),'투자 입력 중에만 팀을 추가할 수 있습니다.');
+  check(!r.teams.some(t=>t.id===id));
+  // A new team starts with the original cash and has no entries in settled years.
+  const group={...r,phase:'lobby'};
+  try { Market.addTeam(group,id,'local-'+id,name,clock()); }
+  catch(e) { throw Error(e.message.replaceAll('닉네임','팀 이름')); }
+  const t=r.teams.at(-1);
+  t.joinedYear=joinedYear;
+  if(!s.selected)s.selected=id;
+  return t;
+}
+function newTeams(s,names){
+  const firstEmpty = !s.room.teams.some(t=>!t.allocations);
+  const added=names.map(name=>registerTeam(s,name||suggestedName(s)));
+  if(firstEmpty)s.selected=added[0].id;
+}
+function renameTeam(s,id,name){
+  const r=s.room, t=r.teams.find(team=>team.id===id);
+  check(t && ['lobby','investing'].includes(r.phase));
+  check(name.trim() && name.trim().length<=20,'팀 이름은 1~20자로 입력해 주세요.');
+  check(!r.teams.some(item=>item!==t && normalized(item.name)===normalized(name)),'이미 사용 중인 팀 이름입니다.');
+  t.name=name.trim();
+  for(const h of r.history){
+    const line=h.settlements.find(x=>x.teamId===id);
+    if(line)line.name=t.name;
+  }
+}
+function dropTeam(s,id){
+  const r=s.room, t=r.teams.find(team=>team.id===id);
+  check(t && t.joinedYear===r.year && ['lobby','investing'].includes(r.phase),'정산 기록이 있는 팀은 삭제할 수 없습니다.');
+  check(r.phase==='lobby'||r.teams.length>1,'진행 중에는 한 팀 이상이 필요합니다.');
+  r.teams=r.teams.filter(team=>team!==t);
+  delete s.drafts[id];delete s.net.map[id];
+  if(s.selected===id)s.selected=r.teams[0]?.id||null;
+}
+function stepRoom(r,action,extra={}){
+  Market.hostCommand(r,action,{year:r.year,...extra});
+}
+// Parse decimal 만 원 as text, so 0.0001만 원 always means 1원, including a residual cash sweep.
+function toWon(value){
+  let str=String(value).trim();
+  if(!str)return 0;
+  if(str.includes(',')&&!/^\d{1,3}(,\d{3})+(\.\d{0,4})?$/.test(str))return NaN;
+  str=str.replaceAll(',','');
+  if(!/^(?:\d+(?:\.\d{0,4})?|\.\d{1,4})$/.test(str))return NaN;
+  const [whole,fraction='']=str.split('.');
+  const n=Number((whole||'0')+fraction.padEnd(4,'0'));
+  return Number.isSafeInteger(n)?n:NaN;
+}
+function inMan(n){
+  if(!n)return '';
+  const text=String(n).padStart(5,'0');
+  return (text.slice(0,-4)+'.'+text.slice(-4)).replace(/\.?0+$/,'');
+}
+function inspectOrder(s,t){
+  const values=t.allocations||((s.drafts[t.id]||emptyOrder()).map(toWon));
+  const total=draftTotal(values),left=t.balance-total;
+  const malformed=values.some(v=>!Number.isSafeInteger(v)||v<0)||!Number.isSafeInteger(total);
+  return {values,total,left,malformed,valid:!malformed && left>=0};
+}
+function lockTeam(s,id){
+  const r=s.room, t=r.teams.find(x=>x.id===id);
+  check(t&&!t.allocations,'이미 확정된 팀입니다.');
+  const {values,valid}=inspectOrder(s,t);
+  check(valid,'금액을 다시 확인해 주세요.');
+  Market.submitInvestment(r,t,r.year,values);
+  delete s.drafts[id];
+  const i=r.teams.indexOf(t);
+  const next=[...r.teams.slice(i+1),...r.teams.slice(0,i)].find(x=>!x.allocations);
+  if(next)s.selected=next.id;
+}
+function unlockTeam(s,id){
+  const t=s.room.teams.find(x=>x.id===id);
+  check(t?.allocations,'수정할 팀을 선택해 주세요.');
+  s.drafts[id]=t.allocations.map(inMan);
+  stepRoom(s.room,'reopen',{teamId:id});
+  s.selected=id;
+}
+function playTo(r,phase,index,usedDirection){
+  if(phase==='investing')return;
+  stepRoom(r,'animate');
+  if(phase==='suspense')return;
+  if(usedDirection||phase==='direction')stepRoom(r,'direction');
+  if(phase==='direction')return;
+  stepRoom(r,'reveal');
+  for(let i=0;i<6;i++){
+    const companyId=r.config.companies[i].id;
+    if(i===index&&phase==='reason')return;
+    stepRoom(r,'showRate',{companyId});
+    if(i===index&&phase==='companyRate')return;
+    stepRoom(r,'nextCompany',{companyId});
+  }
+  check(phase==='reveal');
+}
+// Replay the original orders. Never trust uploaded balances, prices outside the scenario or displayed profits.
+function restore(raw){
+  check(raw?.format===FORMAT && raw.room,'운영자 버전에서 저장한 진행 백업 파일을 선택해 주세요.');
+  const old=raw.room,s=fresh(old.config),r=s.room;
+  check(Number.isSafeInteger(raw.serial)&&raw.serial>=0&&raw.serial<=1e9);
+  s.serial=raw.serial;
+  check(Array.isArray(old.teams)&&Array.isArray(old.history)&&Number.isInteger(old.year)&&old.year>=1&&old.year<=r.config.years.length);
+  const settled=['finished','settled'].includes(old.phase);
+  check(old.history.length===old.year-(settled?0:1));
+  if(old.phase==='lobby')check(old.year===1);
+  for(const t of old.teams){
+    check(typeof t.id==='string'&&/^t[1-9]\d*$/.test(t.id)&&Number(t.id.slice(1))<=s.serial);
+    check(Number.isInteger(t.joinedYear)&&t.joinedYear>=1&&t.joinedYear<=old.year);
+    registerTeam(s,t.name,t.id,t.joinedYear);
+  }
+  if(old.phase!=='lobby'){
+    const all=r.teams;
+    for(let year=1;year<=old.year;year++){
+      r.teams=all.filter(t=>t.joinedYear<=year);
+      stepRoom(r,year===1?'start':'next');
+      const past=old.history[year-1];
+      if(past){
+        check(past.year===year && past.settlements.length===r.teams.length);
+        const records=new Map(past.settlements.map(line=>[line.teamId,line]));
+        for(const t of r.teams){
+          const line=records.get(t.id);check(line);
+          Market.submitInvestment(r,t,year,line.allocations);
+        }
+        playTo(r,'reveal',null,false);
+        stepRoom(r,'settle');
+        for(const t of r.teams)check(t.balance===records.get(t.id).balance);
+      }else{
+        check(year===old.year&&!settled);
+        for(let i=0;i<all.length;i++){
+          const a=old.teams[i].allocations;
+          if(a!==null)Market.submitInvestment(r,all[i],year,a);
+        }
+        playTo(r,old.phase,old.companyIndex,old.usedDirection===true);
+        if(Number.isSafeInteger(old.phaseStartedAt)&&old.phaseStartedAt<=Date.now())r.phaseStartedAt=old.phaseStartedAt;
+      }
+    }
+  }
+  check(r.phase===old.phase && r.year===old.year);
+  for(const [i,t] of r.teams.entries()){
+    check(t.balance===old.teams[i].balance);
+    const d=raw.drafts?.[t.id];
+    if(d!==undefined){
+      check(r.phase==='investing'&&!t.allocations&&Array.isArray(d)&&d.length===6&&d.every(v=>typeof v==='string'&&v.length<=24));
+      s.drafts[t.id]=d.slice();
+    }
+  }
+  s.selected=r.teams.find(t=>t.id===raw.selected)?.id||r.teams[0]?.id||null;
+  s.net=structuredClone(raw.net);check(validNet(s));return s;
+}
+let state=null, storageOK=true, storageSnapshot=null, corrupt=false, stale=false;
+let D=null,busy=false,error='',serverClockOffset=0,presentationEnteredAt=null,editor=null,editorYear=0,originalConfig='';
+let rev=0, deskView='entry', activeDialog='', pickedYear=0, popup=null, showRanks=false;
+const room=()=>state.room;
+const currentTeam=()=>room().teams.find(t=>t.id===state.selected);
+const allReady=()=>room().teams.length>0&&room().teams.every(t=>!!t.allocations);
+function openStore(){
+  try{
+    storageSnapshot=localStorage.getItem(STORAGE_KEY);
+    if(storageSnapshot){
+      try {const record=JSON.parse(storageSnapshot);if(record.room.config===null)record.room.config=Market.defaultConfig();state=restore(record);}
+      catch {corrupt=true;storageOK=false;}
+    }else{
+      localStorage.setItem(STORAGE_KEY+'.probe','1');
+      localStorage.removeItem(STORAGE_KEY+'.probe');
+    }
+  }catch{storageOK=false;}
+}
+function assertCurrent(){
+  if(storageOK){
+    try{stale=localStorage.getItem(STORAGE_KEY)!==storageSnapshot;}
+    catch{storageOK=false;}
+  }
+  check(!stale,'다른 운영 창에서 게임이 변경되었습니다. 새로고침한 뒤 이어서 진행해 주세요.');
+}
+function persist(){
+  if(state.net)state.net.rev=Math.max(Date.now(),state.net.rev+1);
+  if(!corrupt&&!stale)try{
+    const cache=structuredClone(state);
+    if(JSON.stringify(cache.room.config)===JSON.stringify(scenarioData))cache.room.config=null;
+    cache.room.history=cache.room.history.map(({year,settlements})=>({year,settlements}));
+    const next=JSON.stringify(cache);
+    localStorage.setItem(STORAGE_KEY,next);
+    storageSnapshot=next;
+    storageOK=true;
+  }catch{storageOK=false;}
+  syncStorageLabel();
+}
+function commit(fn){
+  assertCurrent();
+  const draft=structuredClone(state);
+  fn(draft);
+  state=draft;
+  persist();
+}
+function onCommand(action,details={}){
+  commit(s=>{
+    stepRoom(s.room,action,details);
+    if(action==='start'||action==='next'){
+      s.drafts={};
+      s.selected=s.room.teams[0].id;
+    }
+  });
+  deskView='entry';
+  render();
+}
+
+
+// One persistent board. Only published outcomes are used for chart geometry.
+const directionLabel = value => ({up:'상승',down:'하락',flat:'보합'}[value]);
+const rateDirection = rate => rate > 0 ? 'up' : rate < 0 ? 'down' : 'flat';
+const directionSign = value => ({up:1,down:-1,flat:0}[value] || 0);
+const presentationAge = () => presentationEnteredAt !== null ? Math.max(0,Date.now()-presentationEnteredAt) : D?.phaseStartedAt ? Math.max(0,Date.now()+serverClockOffset-D.phaseStartedAt) : 60000;
+let revealFrame=0, chartObserver=null;
+// Give both live phases one timeline. Only the head changes course at disclosure.
+let leadInMs=0;
+function rememberRevealTransition(view){
+  if(!D||view.year!==D.year||view.phase==='suspense')leadInMs=0;
+  else if(view.phase==='direction'&&D.phase==='suspense')leadInMs=presentationAge();
+}
+const clampPlot=(n,min,max)=>Math.max(min,Math.min(n,max));
+const fixed=n=>n.toFixed(2);
+const chartView=(width,height)=>`0 0 ${width} ${height}`;
+function chartDimensions(svg){
+  const rect=svg.getBoundingClientRect?.();
+  return {width:Math.max(1,Math.round(rect?.width||480)),height:Math.max(1,Math.round(rect?.height||184))};
+}
+
+function annualSeries(company, revealed=D.revealed) {
+  const rounds=[...(D.results||[])];
+  if(revealed&&!rounds.some(r=>r.year===D.year))rounds.push({year:D.year,outcomes:revealed});
+  let value=100;
+  return [{year:0,value},...rounds.sort((a,b)=>a.year-b.year).map(r=>{
+    value*=1+(r.outcomes.find(o=>o.companyId===company.id)?.rate||0)/100;
+    return {year:r.year,value};
+  })];
+}
+function annualArtwork(company,width,height){
+  const points=annualSeries(company),values=points.map(p=>p.value);
+  const low=Math.min(...values),high=Math.max(...values);
+  const range=Math.max(high-low,Math.max(high,100)*.18),middle=(high+low)/2;
+  const font=clampPlot(Math.min(width/34,height/9),9,22);
+  const edge=clampPlot(width*.025,6,24),bottom=height-font-9;
+  const yCenter=(bottom+4)/2,gridHeight=Math.min(width*.46,Math.max(1,bottom-10))*.78;
+  // In year one, keep the short segment proportional to its horizontal span.
+  const visibleWidth=(width-2*edge)*Math.max(1,points.at(-1).year)/D.totalYears;
+  const travel=Math.min(gridHeight,Math.max(width*.1,visibleWidth*1.42));
+  const x=year=>edge+(width-2*edge)*year/D.totalYears;
+  const y=value=>yCenter-(value-middle)/range*travel;
+  const radius=clampPlot(width/130,2.6,6);
+  const available=Math.max(2,Math.floor((width-2*edge)/(font*2.35)));
+  const stride=Math.max(1,Math.ceil(D.totalYears/available));
+  const years=Array.from({length:D.totalYears+1},(_,i)=>i).filter(i=>i===0||i===D.totalYears||(i%stride===0&&D.totalYears-i>=stride*.7));
+  const grids=[-.5,0,.5].map(k=>`M${edge} ${fixed(yCenter+k*gridHeight)}H${width-edge}`).join(' ');
+  return `<path class="plot-grid" d="${grids}"/>
+    ${years.map(year=>`<line class="year-grid" x1="${x(year)}" x2="${x(year)}" y1="4" y2="${bottom}"/><text class="year-label" font-size="${font}" x="${x(year)}" y="${height-3}" text-anchor="${year===0?'start':year===D.totalYears?'end':'middle'}">${year===0?'시작':year+'년'}</text>`).join('')}
+    <polyline class="annual-line" points="${points.map(p=>`${x(p.year).toFixed(1)},${y(p.value).toFixed(1)}`).join(' ')}"/>
+    ${points.map((p,i)=>`<circle class="annual-point ${i===points.length-1?'latest':''}" cx="${x(p.year).toFixed(1)}" cy="${y(p.value).toFixed(1)}" r="${i===points.length-1?radius+1:radius*.72}"/>`).join('')}`;
+}
+function companyChart(company){
+  return `<svg class="annual-chart" data-annual-chart="${company.id}" data-years="${D.totalYears}" viewBox="0 0 480 184" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${esc(company.name)} 누적 흐름, 시작부터 ${D.totalYears}년차까지. 세로축 수치는 표시하지 않습니다.">${annualArtwork(company,480,184)}</svg>`;
+}
+function liveChart(company,teaser){
+  const id=`trail-${company.id}`;
+  return `<svg data-reveal-chart="${company.id}" viewBox="0 0 480 184" preserveAspectRatio="xMidYMid meet" role="img" aria-label="${esc(company.name)}, ${teaser?directionLabel(teaser)+' 방향 연출, 퍼센트 비공개':'결과 공개 대기 중'}">
+    <defs>
+      <linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="50%" y2="0">
+        <stop offset="0" stop-color="currentColor" stop-opacity="0"/>
+        <stop offset=".12" stop-color="currentColor" stop-opacity=".12"/>
+        <stop offset=".48" stop-color="currentColor" stop-opacity=".78"/>
+        <stop offset=".85" stop-color="currentColor"/>
+      </linearGradient>
+    </defs>
+    <path class="plot-grid"/><path class="plot-midline"/>
+    <path class="plot-fill" fill="url(#${id})"/>
+    <path class="plot-line" stroke="url(#${id})"/>
+    <path class="plot-guide"/>
+    <path class="plot-tip" d="M 2 0 L -12 -7 L -8 0 L -12 7 Z"/>
+  </svg>`;
+}
+
+function storyDuration(story){
+  return Math.max(4000,Math.min(30000,1000+Math.ceil((story||'').length/6)*500));
+}
+function storyElapsed(){
+  return Math.max(0,Date.now()+serverClockOffset-D.phaseStartedAt);
+}
+let storyTimer=null;
+function syncStoryTimer(isPresenter,publish){
+  clearTimeout(storyTimer);
+  storyTimer=null;
+  if(!isPresenter||busy||D?.phase!=='reason'||!D.spotlight)return;
+  const {companyId,story}=D.spotlight;
+  const year=D.year,started=D.phaseStartedAt;
+  const remaining=storyDuration(story)-storyElapsed();
+  storyTimer=setTimeout(()=>{
+    if(!busy&&D?.phase==='reason'&&D.year===year&&D.phaseStartedAt===started&&D.spotlight?.companyId===companyId){
+      publish(companyId);
+    }
+  },Math.max(error?2500:0,remaining));
+}
+function spotlightScreen(){
+  const {index,companyId,story,rate,reversed}=D.spotlight;
+  const company=D.companies.find(c=>c.id===companyId);
+  const reading=D.phase==='reason',duration=storyDuration(story);
+  const age=reading?storyElapsed():presentationAge();
+  const sign=reading?'pending':rateDirection(rate);
+  const position=String(index+1).padStart(2,'0'),total=String(D.companies.length).padStart(2,'0');
+  const stepper=D.companies.map((_,i)=>`<i class="${i===index?'current':i<index?'done':''}"></i>`).join('');
+  const color=company.color;
+  const reason=story||'올해의 등락률을 곧 공개합니다.';
+  const title=reading?'결과 스토리':'연간 등락률';
+  const effect=age<700&&!error;
+  return `<section class="reveal-stage company-spotlight ${sign} ${reading?'reading':'published'} ${effect?'entering':''}" data-focus="${companyId}" style="--company-color:${color};--elapsed:-${age}ms;--reading:${duration}ms" aria-live="polite" aria-atomic="true" aria-label="${D.year}년차 ${title}">
+    <div class="spot-progress"><span>${D.year}년차</span><div class="spot-steps" aria-hidden="true">${stepper}</div><span><b>${position}</b> / ${total}</span></div>
+    <div class="spot-center">
+      <div class="spot-name">${symbol(company,index)}<h2>${esc(company.name)}</h2></div>
+      <div class="spot-content">
+        ${reading?`<p class="spot-story${reason.length>100?' extended':''}" tabindex="0">${esc(reason)}</p>`:
+        `<div class="spot-result">
+          <strong class="spot-number">${icon(sign==='up'?'rise':sign==='down'?'fall':'flat')}${pct(rate)}</strong>
+          <div class="spot-direction">${reversed?'<span class="reversal-tag">반전</span>':''}${directionLabel(sign)}</div>
+        </div>`}
+      </div>
+    </div>
+    <div class="spot-track" aria-hidden="true">${reading?'<i></i>':''}</div>
+  </section>`;
+}
+
+function presentationScreen() {
+  if(D.spotlight)return spotlightScreen();
+  const phase=D.phase,live=['suspense','direction'].includes(phase),final=!!D.revealed;
+  const age=presentationAge(),impact=phase==='reveal'&&age<600;
+  return `<section class="reveal-stage stage-${phase}" aria-label="${D.year}년차 회사별 시장"><div class="result-matrix">${D.companies.map((c,i)=>{
+    const result=final?D.revealed.find(o=>o.companyId===c.id):null;
+    const teaser=D.directions?.find(o=>o.companyId===c.id)?.direction;
+    const direction=result?rateDirection(result.rate):teaser;
+    const reversed=result&&teaser&&teaser!==direction;
+    const info=D.current?.information?.find(o=>o.companyId===c.id)?.text;
+    return `<article class="reveal-company ${direction||'pending'} ${final?'is-final':''}" style="--company-color:${c.color}">
+      <div class="reveal-company-heading">${symbol(c,i)}<div><h2>${esc(c.name)}</h2><span>${esc(c.sector)}${reversed?' <span class="reversal-tag">반전</span>':''}</span></div>
+        ${result?`<strong class="rate-badge${impact?' number-enter':''}" style="animation-delay:-${age}ms">${pct(result.rate)}</strong>`:`<span class="market-status">${phase==='lobby'?'READY':live?'LIVE':'MARKET'}</span>`}</div>
+      <div class="reveal-plot">${live?liveChart(c,teaser):companyChart(c)}</div>
+      ${!result&&(live||info)?`<div class="reveal-company-footer">${live?teaser?`<strong class="direction-word">${directionLabel(teaser)}<span>최종 퍼센트는 아직 비공개</span></strong>`:'<span class="suspense-label">결과 공개 대기 중</span><b class="mystery-value">? %</b>':`<p class="reveal-story" tabindex="0">${esc(info)}</p>`}</div>`:''}
+    </article>`;
+  }).join('')}</div></section>`;
+}
+// Sample a stable, unbounded sequence. A point keeps the same price as it
+// travels left, even across a resize or a phase change.
+function marketNoise(seed,k){
+  let z=Math.imul(k,0x9e3779b1)^Math.imul(seed,0x85ebca6b);
+  z=Math.imul(z^(z>>>16),0x7feb352d);
+  z=Math.imul(z^(z>>>15),0x846ca68b);
+  return ((z^(z>>>16))>>>0)/2147483648-1;
+}
+function smoothMarket(seed,t,period){
+  const z=t/period+seed*.713,k=Math.floor(z),u=z-k;
+  // Mostly straight segments with a short rounded join at each turn.
+  const f=u<.16?u*u/.2688:u>.84?1-(1-u)*(1-u)/.2688:(u-.08)/.84;
+  return (1-f)*marketNoise(seed,k)+f*marketNoise(seed,k+1);
+}
+function marketHeight(index,year,t,signal,turnAt){
+  const seed=year*23+index+1;
+  const v=.52*smoothMarket(seed,t,1050)+.34*smoothMarket(seed+127,t,447)+.14*smoothMarket(seed+257,t,209);
+  if(!signal||t<=turnAt)return v;
+  const u=clampPlot((t-turnAt)/1150,0,1),blend=u*u*(3-2*u);
+  return v*(1-.64*blend)+directionSign(signal)*.66*blend;
+}
+function marketTrace(index,year,time,signal,turnAt,width,height){
+  const mid=width/2,center=height/2;
+  const amplitude=Math.min(height*.405,width*.17);
+  const y=t=>center-amplitude*marketHeight(index,year,t,signal,turnAt);
+  const history=5500,step=50,first=time-history,speed=mid/history;
+  const line=[`M0 ${fixed(y(first))}`];
+  // Keep all sample times on the same lattice, so even the bends drift as one.
+  for(let t=(Math.floor(first/step)+1)*step;t<time;t+=step){
+    line.push(`L${fixed((t-first)*speed)} ${fixed(y(t))}`);
+  }
+  const headY=y(time);
+  line.push(`L${fixed(mid)} ${fixed(headY)}`);
+  const angle=clampPlot(Math.atan2(headY-y(time-115),115*speed)*180/Math.PI,-57,57);
+  const scale=clampPlot(Math.min(width/395,height/115),.78,1.9);
+  return {path:line.join(' '),x:mid,y:headY,angle,scale};
+}
+function sizeLivePlot(plot,width,height){
+  plot.width=width;plot.height=height;
+  plot.svg.setAttribute?.('viewBox',chartView(width,height));
+  const mid=height/2,delta=Math.min(height*.33,width*.15);
+  plot.grid.setAttribute('d',`M0 ${mid-delta}H${width} M0 ${mid+delta}H${width} M${width*.25} 0V${height} M${width*.5} 0V${height} M${width*.75} 0V${height}`);
+  plot.baseline.setAttribute('d',`M0 ${mid}H${width}`);
+}
+function drawTrace(plot,time){
+  const {width,height,signal,index}=plot;
+  const trace=marketTrace(index,D.year,time,signal,leadInMs,width,height);
+  const {x,y,scale,angle,path}=trace;
+  plot.line.setAttribute('d',path);
+  plot.fill.setAttribute('d',`${path} V${height} H0Z`);
+  plot.guide.setAttribute('d',`M${x+10*scale} ${fixed(y)}H${width}`);
+  plot.tip.setAttribute('transform',`translate(${x} ${fixed(y)}) rotate(${fixed(angle)}) scale(${fixed(scale)})`);
+}
+function syncRevealAnimation(){
+  if(revealFrame)window.cancelAnimationFrame(revealFrame);
+  revealFrame=0;
+  chartObserver?.disconnect();chartObserver=null;
+  if(!D||document.hidden||!document.querySelectorAll)return;
+  const live=['suspense','direction'].includes(D.phase);
+  const svgs=[...document.querySelectorAll(live?'[data-reveal-chart]':'[data-annual-chart]')];
+  if(!svgs.length)return;
+  const reduced=!!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const plots=new Map(),boxes=new Map();
+  const liveTime=()=>leadInMs+(reduced?(D.phase==='direction'?2100:0):presentationAge());
+  const size=(svg,width,height)=>{
+    if(width<1||height<1)return;
+    const plot=plots.get(svg);
+    if(!plot||plot.width===width&&plot.height===height)return;
+    if(live){
+      sizeLivePlot(plot,width,height);
+      drawTrace(plot,liveTime());
+    }else{
+      plot.width=width;plot.height=height;
+      svg.setAttribute('viewBox',chartView(width,height));
+      svg.innerHTML=annualArtwork(plot.company,width,height);
+    }
+  };
+  if(window.ResizeObserver)chartObserver=new window.ResizeObserver(entries=>{
+    for(const {target,contentRect} of entries)size(boxes.get(target),Math.round(contentRect.width),Math.round(contentRect.height));
+  });
+  const dimensions=svgs.map(chartDimensions);
+  svgs.forEach((svg,index)=>{
+    const id=live?svg.dataset.revealChart:svg.dataset.annualChart;
+    const company=D.companies.find(c=>c.id===id);
+    if(!company)return;
+    const plot={svg,company,index,width:0,height:0};
+    if(live)Object.assign(plot,{
+      signal:D.phase==='direction'?D.directions?.find(o=>o.companyId===id)?.direction:null,
+      grid:svg.querySelector('.plot-grid'),baseline:svg.querySelector('.plot-midline'),
+      line:svg.querySelector('.plot-line'),fill:svg.querySelector('.plot-fill'),
+      guide:svg.querySelector('.plot-guide'),tip:svg.querySelector('.plot-tip'),
+    });
+    plots.set(svg,plot);
+    size(svg,dimensions[index].width,dimensions[index].height);
+    // Observe the CSS container so the animated SVG's own bounds never feed back into layout.
+    const container=svg.parentElement||svg;
+    boxes.set(container,svg);chartObserver?.observe(container);
+  });
+  if(!live||reduced||!window.requestAnimationFrame)return;
+  let prior=-Infinity;
+  const tick=timestamp=>{
+    if(document.hidden||!D||!['suspense','direction'].includes(D.phase)){revealFrame=0;return;}
+    // No duration cap. All companies share a single animation clock.
+    if(timestamp-prior>=15){
+      prior=timestamp;
+      const time=liveTime();
+      for(const plot of plots.values())drawTrace(plot,time);
+    }
+    revealFrame=window.requestAnimationFrame(tick);
+  };
+  revealFrame=window.requestAnimationFrame(tick);
+}
+document.addEventListener('visibilitychange',syncRevealAnimation);
+if(!window.ResizeObserver)window.addEventListener?.('resize',syncRevealAnimation);
+window.matchMedia?.('(prefers-reduced-motion: reduce)').addEventListener?.('change',syncRevealAnimation);
+
+
+function field(path,label,value,{type='text',max=2000,min,step,rows,placeholder=''}={}){return `<label>${label}${rows?`<textarea id="edit-${path}" data-path="${path}" rows="${rows}" maxlength="${max}" placeholder="${esc(placeholder)}">${esc(value)}</textarea>`:`<input id="edit-${path}" data-path="${path}" type="${type}" value="${esc(value)}" ${type==='number'?`min="${min??0}" max="${max}" step="${step??1}"`:`maxlength="${max}"`} ${path.endsWith('.sector')?'':'required'}>`}</label>`;}
+function editScreen(){if(!editor){editor=structuredClone(D.config);originalConfig=JSON.stringify(D.config);}const y=editor.years[editorYear];return `<form id="editor-form" class="editor"><div class="notice"><span>운영자 전용</span> 전광판에는 공개할 차례가 된 결과만 표시됩니다.</div><section class="panel"><div class="panel-heading"><h2>게임 기본 설정</h2><div class="button-row"><label class="button small ghost">불러오기<input id="import-file" type="file" accept=".json,application/json" hidden></label>${button('export-config','내보내기','small ghost','type="button"')}</div></div><div class="settings-grid">${field('title','게임 이름',editor.title,{max:50})}${field('initialCash','시작 자금 (원)',editor.initialCash,{type:'number',min:1,max:1e12})}<label>진행 연수<input id="year-count" type="number" min="1" max="30" value="${editor.years.length}" required><small>기본 8년 · 1~30년 설정 가능</small></label></div></section><section class="panel"><div class="panel-heading"><h2>6개의 회사</h2><span class="muted">회사 이름과 업종을 자유롭게 바꾸세요</span></div><div class="company-editor-grid">${editor.companies.map((c,i)=>`<div class="company-edit">${symbol(c,i)}${field(`companies.${i}.name`,'회사 이름',c.name,{max:24})}${field(`companies.${i}.sector`,'업종',c.sector,{max:24})}</div>`).join('')}</div></section><section class="panel"><div class="panel-heading"><h2>연차별 시나리오</h2><span class="muted">투자 전 정보 / 결과 공개 후 이야기</span></div><div class="year-tabs" role="tablist" aria-label="편집할 연차">${editor.years.map((_,i)=>button('edit-year',`${i+1}년차`,i===editorYear?'active':'',`type="button" role="tab" aria-selected="${i===editorYear}" data-index="${i}"`)).join('')}</div><div class="year-editor">${field(`years.${editorYear}.title`,'연차 제목',y.title,{max:60})}${field(`years.${editorYear}.briefing`,'시장 공통 이야기 <span class="label-tag">투자 전에 공개</span>',y.briefing,{max:3000,rows:3})}${editor.companies.map((c,i)=>`<div class="outcome-editor"><h3><i style="background:${c.color}"></i>${esc(c.name)}</h3><div class="outcome-grid">${field(`years.${editorYear}.outcomes.${i}.information`,'투자 전 정보',y.outcomes[i].information,{rows:3,placeholder:'참가자가 판단할 수 있는 뉴스나 힌트'})}${field(`years.${editorYear}.outcomes.${i}.story`,'결과 스토리 <span class="label-tag secret">공개 전 비밀</span>',y.outcomes[i].story,{rows:3,placeholder:'결과 공개 시 보여줄 이야기'})}<div>${field(`years.${editorYear}.outcomes.${i}.rate`,'연간 등락률 (%)',y.outcomes[i].rate,{type:'number',min:-100,max:10000,step:.01})}<small>30 = +30%<br>-20 = -20%</small>${teaseField(editorYear,i,y.outcomes[i])}</div></div></div>`).join('')}</div></section><div class="editor-save"><span>시나리오는 게임 시작 전까지 수정할 수 있습니다.</span><button class="button primary" ${busy?'disabled':''}>${busy?'저장 중…':'시나리오 저장'}</button></div></form>`;}
+function validImport(c){if(!c||typeof c.title!=='string'||!Number.isSafeInteger(c.initialCash)||!Array.isArray(c.companies)||c.companies.length!==6||!Array.isArray(c.years)||c.years.length<1||c.years.length>30)throw Error('파일 구조를 확인해주세요.');if(!c.companies.every((x,i)=>x&&x.id===`c${i+1}`&&typeof x.name==='string'&&typeof x.sector==='string'&&/^#[0-9a-f]{6}$/i.test(x.color)))throw Error('회사 정보를 확인해주세요.');if(!c.years.every(y=>y&&typeof y.title==='string'&&typeof y.briefing==='string'&&Array.isArray(y.outcomes)&&y.outcomes.length===6&&y.outcomes.every((o,i)=>o&&o.companyId===`c${i+1}`&&typeof o.information==='string'&&typeof o.story==='string'&&Number.isFinite(o.rate)&&(o.tease===undefined||['actual','reverse'].includes(o.tease)))))throw Error('연차별 정보를 확인해주세요.');return c;}
+function downloadJson(data,name){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
+
+function teaseField(year,index,outcome){return `<label class="tease-setting">방향 연출<select id="edit-years.${year}.outcomes.${index}.tease" data-path="years.${year}.outcomes.${index}.tease"><option value="actual" ${outcome.tease!=='reverse'?'selected':''}>실제 방향</option><option value="reverse" ${outcome.tease==='reverse'?'selected':''}>반대 방향 · 낚시</option></select><small>반대 방향을 먼저 보여주고 마지막에 실제 퍼센트를 공개합니다. 0%는 보합으로 표시합니다.</small></label>`;}
+
+
+Object.assign(iconPaths,{
+  arrow:'M4 12h16m-7-7 7 7-7 7',left:'M20 12H4m7-7-7 7 7 7',
+  download:'M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5',upload:'M12 15V3m-5 5 5-5 5 5M4 15v5h16v-5',
+  edit:'M14 5l5 5M4 20l5-1L21 7l-4-4L5 15z',trash:'M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15m-8 4v7m4-7v7',
+  checkCircle:'M22 12a10 10 0 1 1-3-7M8 11l4 4 9-11',file:'M5 3h10l4 4v14H5zM14 3v5h5M9 12h6M9 16h4',
+  teams:'M2 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 1 0 0 8M20 7v6m-3-3h6',
+  list:'M4 5h16v14H4zM4 10h16M4 14.5h16M10 5v14', reset:'M4 4v6h6M4 10a8.5 8.5 0 1 1 1 7',
+  minus:'M5 12h14', down:'M6 9l6 6 6-6', presentation:'M3 4h18v13H3zM7 21h10m-5-4v4M7 13l3-4 3 2 4-5',
+  folder:'M3 5h7l2 3h9v12H3zM7 13h10',cup:'M7 3v5c0 4 2 7 5 7s5-3 5-7V3zM7 5H3v2c0 3 2 5 5 5m9-7h4v2c0 3-2 5-5 5m-4 3v5m-5 1h10',
+  alert:'M12 2 1 21h22zM12 9v5m0 3v.1',search:'M17 17l5 5M10 18a8 8 0 1 0 0-16 8 8 0 1 0 0 16'
+});
+iconPaths.copy='M8 8h12v13H8zM5 16H3V3h12v2';
+const el=id=>document.getElementById(id);
+const btn=(a,label,cls='ghost',attrs='')=>button(a,label,cls,'type="button" '+attrs);
+const svgBtn=(a,key,title,attrs='')=>btn(a,icon(key),'only-icon',`title="${esc(title)}" aria-label="${esc(title)}" ${attrs}`);
+const idAttr=t=>`data-id="${t.id}"`;
+const n2=n=>String(n).padStart(2,'0');
+const tidyCash=n=>n>0&&n%100000000===0?won(n/100000000)+'억 원':cashText(n);
+const logo=()=>`<div class="mark"><svg viewBox="0 0 36 32" aria-hidden="true" fill="currentColor"><path d="M1 20 9 12v18H1zm12-4 8-8v22h-8zm12-8 8-8v30h-8z"/></svg><span>UNLOCK <b>MARKET</b></span></div>`;
+function toast(text,bad=false){
+  const t=el('toast');
+  t.className=bad?'bad':'';
+  t.innerHTML=icon(bad?'alert':'checkCircle')+esc(text);
+  t.hidden=false;
+  clearTimeout(toast.timeout);
+  toast.timeout=setTimeout(()=>t.hidden=true,bad?4800:2200);
+}
+function report(e){
+  const message=e?.message||'처리하지 못했습니다. 입력값을 다시 확인해 주세요.';
+  if(el('panel').open){
+    const p=el('panel-error');p.textContent=message;p.hidden=false;
+    p.scrollIntoView({block:'nearest'});
+  }else toast(message,true);
+}
+function promptChoice(title,note,label,fn,danger=false,options=''){
+  const dialog=el('confirm');
+  dialog.innerHTML=`<div class="confirm-body"><h2 id="confirm-title">${esc(title)}</h2>
+    <p>${esc(note)}</p>${options}
+    <div class="row end">${btn('cancel','취소')}${btn('accept',esc(label),danger?'danger':'primary')}</div></div>`;
+  dialog.oncancel=null;
+  dialog.querySelector('[data-action="cancel"]').onclick=()=>dialog.close();
+  dialog.querySelector('[data-action="accept"]').onclick=()=>{
+    dialog.close();
+    try{fn();}catch(e){report(e);}
+  };
+  dialog.showModal();
+  dialog.querySelector('[data-action="'+(danger?'cancel':'accept')+'"]').focus();
+}
+function panel(key,title,body,extra='',focus=''){
+  const p=el('panel');
+  const same=activeDialog===key && p.open;
+  const oldTop=same?p.querySelector('.panel-inner')?.scrollTop:0;
+  activeDialog=key;
+  p.className='layer '+extra;
+  p.innerHTML=`<header class="layer-title"><h2 id="dialog-title">${esc(title)}</h2>${svgBtn('dismiss','x','닫기')}</header>
+    <div class="panel-inner"><p class="warning" id="panel-error" role="alert" hidden></p>${body}</div>`;
+  if(!p.open)p.showModal();
+  if(focus&&el(focus)){el(focus).focus({preventScroll:true});el(focus).select?.();}
+  p.querySelector('.panel-inner').scrollTop=oldTop||0;
+}
+function closePanel(){
+  if(showRanks){showRanks=false;pushScreen();}
+  el('panel').close();
+  el('panel').innerHTML='';
+  activeDialog='';editor=null;
+}
+function dismiss(){
+  if(activeDialog==='settings'&&editor&&JSON.stringify(editor)!==originalConfig){
+    promptChoice('설정을 닫을까요?','저장하지 않은 변경 사항은 사라집니다.','저장하지 않고 닫기',closePanel,true);
+  }else closePanel();
+}
+function syncStorageLabel(){
+  const label=el('save-state');
+  if(label){
+    label.classList.toggle('unsaved',!storageOK||stale);
+    label.innerHTML=storageOK&&!stale?icon('checkCircle')+'자동 저장됨':icon('alert')+'저장 확인 필요';
+  }
+  const bar=el('storage-alert');
+  if(bar){
+    bar.hidden=storageOK&&!stale;
+    if(!bar.hidden)bar.textContent=stale?'다른 창에서 내용이 바뀌었습니다. 이 창을 새로고침해 주세요.':
+      corrupt?'기존 저장본을 읽을 수 없습니다. 백업 관리에서 파일을 복원하거나 새 게임을 시작해 주세요.':
+      '자동 저장을 사용할 수 없습니다. 창을 닫기 전에 백업 관리에서 진행 파일을 저장해 주세요.';
+  }
+}
+const hasScreen=()=>!!popup&&!popup.closed;
+function head(){
+  return `<header class="nav"><div class="nav-in"><div class="row">${logo()}<span class="mode">휴대폰 주문 관리</span></div>
+    <nav class="row">
+      <span id="save-state"></span>
+      ${btn('files',icon('folder')+'<span>백업 관리</span>','subtle','title="진행 백업 · 복원 · 새 게임" aria-label="백업 관리"')}
+      ${btn('screen',icon('monitor')+'<span>'+(hasScreen()?'전광판 보기':'전광판 열기')+'</span>','ghost','title="프로젝터용 별도 창 열기" aria-label="전광판 열기"')}
+      ${fullscreenButton()}
+    </nav></div></header><div id="storage-alert" role="alert" hidden></div>`;
+}
+function cover(){
+  const prices=[104,99,103,87,92,76,71,77,62,67,75,73,86,81,66,60,69,52,45,49,36,30,43,31,16,23];
+  const candles=prices.slice(1).map((p,i)=>{
+    const h=prices[i],x=10+14*i,up=h>=p;
+    return `<g stroke="${up?'#ff8a56':'#697992'}" fill="${up?'#fa7943':'#8192ae'}"><path d="M${x} ${Math.min(h,p)-6-i%5}V${Math.max(h,p)+7+i%3}"/><rect x="${x-3}" y="${Math.min(h,p)}" width="6" height="${Math.max(2,Math.abs(p-h))}" rx=".8"/></g>`;
+  }).join('');
+  const line='M0 121 26 116 51 104 66 106 90 84 115 79 142 87 163 106 182 94 192 97 212 75 234 81 259 57 278 64 299 42 316 47 349 13';
+  return `<svg class="cover" aria-hidden="true" viewBox="0 0 366 154" preserveAspectRatio="none">
+    <defs>
+     <pattern id="paper" x="0" y="0" width="28" height="26" patternUnits="userSpaceOnUse"><path d="M28 0H0V26" stroke="#a5abc6" stroke-opacity=".24" stroke-width=".75" fill="none"/></pattern>
+     <linearGradient id="candleFill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff7236" stop-opacity=".38"/><stop offset="1" stop-color="#ff7236" stop-opacity="0"/></linearGradient>
+    </defs><rect width="366" height="154" fill="url(#paper)"/>
+    <g opacity=".45" transform="translate(-7,10)">${candles}</g>
+    <path d="${line}V154H0Z" fill="url(#candleFill)"/>
+    <path d="${line}" stroke="#ff854f" stroke-linejoin="round" stroke-width="2.4" fill="none" vector-effect="non-scaling-stroke"/>
+    <circle cx="349" cy="13" r="11" fill="#ff773f" opacity=".2"/><circle cx="349" cy="13" r="4.5" fill="#ff935c" stroke="#ffdcc5" stroke-width="1.5"/>
+    </svg>`;
+}
+let qrMemo='',qrSource='';
+function qrPicture(address){
+  if(qrSource===address)return qrMemo;
+  const matrix=new window.RoomQR(0,0);matrix.addData(address);matrix.make();
+  const w=matrix.getModuleCount(),paths=[];
+  for(let y=0;y<w;y++)for(let x=0;x<w;x++)if(matrix.isDark(y,x))paths.push('M'+x+' '+y+'h1v1h-1z');
+  qrSource=address;
+  qrMemo=`<svg role="img" aria-label="참가용 QR 코드" class="room-qr" viewBox="-4 -4 ${w+8} ${w+8}" shape-rendering="crispEdges"><rect x="-4" y="-4" width="${w+8}" height="${w+8}" fill="white"/><path d="${paths.join('')}" fill="#0c1119"/></svg>`;
+  return qrMemo;
+}
+function openQR(){
+  panel('qr','휴대폰으로 참가하기',`<div class="big-code">${qrPicture(invite())}<p>팀당 휴대폰 한 대로 QR을 스캔하세요.</p>
+    <div class="join-field"><input id="link-field" aria-label="참가 링크" value="${esc(invite())}" readonly>${btn('invite',icon('copy')+'링크 복사','primary')}</div></div>`);
+  el('link-field').onclick=e=>e.target.select();
+}
+function conn(){return '<span class="link-status" data-realtime>연결 중</span>'}
+function presence(t){return '<small class="link-status" data-link-team="'+t.id+'">연결 대기</small>'}
+function participants(){
+  const players=room().teams;
+  return `<section class="setup card phone-setup"><div class="split"><h2>참가 팀 <span class="count">${players.length}</span></h2>${conn()}</div>
+    <div class="roster" id="roster">${players.length?players.map((t,i)=>`<div class="roster-line"><span class="num">${n2(i+1)}</span><b>${esc(t.name)}</b>${presence(t)}${svgBtn('rename','edit','팀 이름 수정',idAttr(t))}${svgBtn('remove','trash','참가 취소',idAttr(t))}</div>`).join(''):
+    `<div class="no-teams"><span class="waiting-icon">${icon('teams')}</span><strong>참가 팀을 기다리고 있습니다</strong><p>휴대폰에서 팀 이름을 입력하면 여기에 표시됩니다.</p></div>`}</div>
+    <div class="launch"><p>게임을 시작하면 새 팀의 입장이 마감됩니다.</p>${btn('start','게임 시작','primary full large','disabled')}</div></section>`;
+}
+function lobbyView(){
+  return `<main class="lobby-wrap"><div class="lobby live-lobby"><section class="game-details">
+    <div class="cover-card">${cover()}<div class="hero-text"><div class="phase"><i></i>휴대폰 주문</div><h1>${esc(D.title)}</h1></div>
+    <div class="metrics"><div><small>팀당 시작 자금</small><b>${tidyCash(D.initialCash)}</b></div><div><small>진행 기간</small><b>${D.totalYears}년</b></div><div><small>정산 방식</small><b>매년 현금 정산</b></div></div></div>
+    <div class="invite-card card"><button class="open-code" aria-label="QR 크게 보기" data-action="qr">${qrPicture(invite())}</button><div class="instructions"><h2>휴대폰으로 참가하기</h2>
+    <p>팀당 한 대로 QR을 스캔하거나<br>참가 링크를 열어 주세요.</p>
+    <div class="invite-tools">${btn('invite',icon('copy')+'참가 링크 복사','primary')}${btn('qr','QR 크게 보기','ghost')}</div></div></div>
+    <div class="split privacy-note"><p>${icon('checkCircle')} 각 팀은 자기 주문과 잔고만 확인합니다.</p>${btn('settings',icon('settings')+'게임 설정','subtle')}</div>
+  </section>${participants()}</div></main>`;
+}
+function lobbyScreen(){
+  return `<main class="qr-stage"><div class="split">${logo()}${fullscreenButton()}</div>
+    <section><div><div class="phase"><i></i>참가 접수 중</div><h1>${esc(D.title)}</h1><p>휴대폰으로 QR을 찍고<br>팀 이름을 입력해 주세요.</p>
+    <strong><b>${D.teams.length}</b>팀 입장 완료</strong></div>${qrPicture(D.phoneJoin)}</section></main>`;
+}
+function showOrders(id){
+  const t=room().teams.find(t=>t.id===id);
+  if(!t?.allocations)return;
+  panel('details',t.name+' · 주문 내역',`<div class="summary-orders">${D.companies.map((c,i)=>`<div class="split"><span>${esc(c.name)}</span><strong>${cashText(t.allocations[i])}</strong></div>`).join('')}
+    <div class="split"><span>남은 현금</span><strong>${cashText(t.balance-draftTotal(t.allocations))}</strong></div></div>`);
+}
+function orderScreen(){
+  const teams=room().teams, count=D.submittedCount;
+  return `<main class="lobby-wrap live-desk">
+    <div class="split desk-line"><div><span class="phase"><i></i>${D.year}년차 · 휴대폰 주문</span><h1>주문 현황</h1></div>
+    <div class="row">${conn()}${btn('market',icon('activity')+'시장 보기','ghost')}</div></div>
+    <div class="card order-track"><div class="split"><div><b>${count}<span> / ${teams.length}팀</span></b><small>${allReady()?'모든 팀의 주문이 도착했습니다.':'주문을 기다리는 팀이 '+(teams.length-count)+'팀 있습니다.'}</small></div>
+    ${btn('review',D.year+'년차 결과 공개','primary large',allReady()?'':'disabled')}</div>
+    <progress value="${count}" max="${teams.length}"></progress></div>
+    <div class="card orders-in" id="live-list"><div class="split list-top"><h2>팀별 주문</h2><small>운영자 전용 · 참가자에게는 전광판만 보여 주세요.</small></div>
+    ${teams.map((t,i)=>`<div class="live-line"><span class="num">${n2(i+1)}</span><div class="identity"><strong>${esc(t.name)}</strong>${presence(t)}</div>
+    <b class="funds">${cashText(t.balance)}</b><span class="stamp ${t.allocations?'in':''}">${t.allocations?'주문 완료':'주문 대기'}</span>
+    <div class="row">${t.allocations?btn('show-orders','내역','subtle',idAttr(t))+btn('return-order','다시 받기','ghost',idAttr(t)):btn('cash','현금 보유','ghost',idAttr(t))}</div></div>`).join('')}</div></main>`;
+}
+let queueFilter='';
+function refreshRoster(){render()}
+function focusFirst(){}
+function refreshTrade(){}
+function filterQueue(){}
+
+function filesPanel(){
+  panel('files','백업 관리',`<div class="file-stack">
+    <p class="note">${storageOK?'게임은 이 브라우저에 자동 저장됩니다. 다른 기기에서 이어가려면 진행 백업을 저장한 후 새 기기에서 불러오세요.':'자동 저장을 사용할 수 없습니다. 진행 백업을 직접 저장해 주세요.'}</p>
+    ${btn('backup',icon('download')+'진행 백업 저장','ghost full')}
+    <label class="button ghost full" for="read-backup">${icon('upload')}진행 백업 불러오기<input id="read-backup" type="file" accept=".json,application/json" hidden></label>
+    <p class="note">백업에는 미공개 시나리오와 팀별 투자금이 들어 있습니다. 운영자만 보관하세요.</p>
+    ${D.results.length?btn('csv',icon('list')+'정산 내역 저장 (CSV)','ghost full'):''}
+    <hr>${btn('reset',icon('reset')+'새 게임 시작','quiet-danger full')}</div>`);
+}
+function installState(next){
+  assertCurrent();check(validNet(next),'휴대폰 주문용 백업을 확인해 주세요.');
+  closePanel();stopServer();
+  state=next;corrupt=false;deskView='entry';D=null;
+  persist();render();attachRoom().catch(liveError);
+}
+function exportCSV(){
+  const rows=[['연차','순위','팀','연초 현금(원)',...D.companies.map(c=>c.name+'(원)'),'미투자 현금(원)','연간 손익(원)','정산 후 현금(원)','누적 수익률(%)']];
+  for(const h of D.results){
+    const sorted=h.settlements.slice().sort((a,b)=>b.balance-a.balance);
+    sorted.forEach(t=>rows.push([h.year,sorted.findIndex(x=>x.balance===t.balance)+1,t.name,t.opening,...t.allocations,t.opening-draftTotal(t.allocations),t.profit,t.balance,Number(((t.balance/D.initialCash-1)*100).toFixed(2))]));
+  }
+  const fmt=value=>{
+    const protect=typeof value==='string'&&/^[\s]*[=+\-@]/.test(value)?"'":'';
+    return '"'+protect+String(value).replaceAll('"','""')+'"';
+  };
+  const url=URL.createObjectURL(new Blob(['\ufeff',rows.map(r=>r.map(fmt).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8;'}));
+  const a=document.createElement('a');a.href=url;a.download='Unlock_Results_Y'+D.results.length+'.csv';a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+}
+
+
+// Operator entry desk. Selecting another team never submits or discards an unfinished order.
+// The host owns the ledger. Only this deliberately small view is ever delivered to a phone.
+const Wire=LiveWire,clients=new Map(),keys=new Map();
+let roomKey,serverPair,pipe,channelName='',waking=false,launchNo=0,adminReady=false,connectError='',hostLock=null;
+const invite=()=>new URL('../join/',location.href).href+'#'+state.net.pub;
+const binding=(s,t)=>s.net.map[t.id];
+const isPresent=t=>{const peer=clients.get(binding(state,t)?.pub);return pipe?.connected&&peer&&Date.now()-peer.last<33000};
+function phoneView(pub){
+  const r=room(), n=state.net;
+  const t=r.teams.find(t=>binding(state,t)?.pub===pub);
+  const step=r.phase==='lobby'?'lobby':r.phase==='investing'?'investing':r.phase==='finished'?'finished':r.phase==='settled'?'settled':'revealing';
+  if(!t)return {phase:step==='lobby'?'join':'closed',years:r.config.years.length};
+  const entry=binding(state,t),past=r.history.at(-1)?.settlements.find(p=>p.teamId===t.id);
+  return {phase:step,year:r.year,years:r.config.years.length,name:t.name,balance:t.balance,
+    ref:entry.ref,amounts:t.allocations||null,
+    stocks:step==='investing'?r.config.companies.map(c=>c.name):undefined,
+    profit:(step==='finished'||step==='settled')?past?.profit:undefined};
+}
+function validNet(s){
+  const n=s?.net;if(!n||!Wire.valid(n.pub)||typeof n.wrapped!=='string'||!n.map||!Number.isSafeInteger(n.rev))return false;
+  const pub=new Set();
+  for(const t of s.room.teams){
+    const b=n.map[t.id];
+    if(!b||!Wire.valid(b.pub)||pub.has(b.pub)||typeof b.ref!=='string')return false;
+    pub.add(b.pub);
+  }
+  return true;
+}
+async function newRoomKey(){
+  const k=await Wire.create();
+  return {pub:k.pub,wrapped:await Wire.seal(roomKey,'um-room-v2:'+k.pub,k.jwk),rev:Date.now(),map:{}};
+}
+function markNet(){
+  const ok=!!pipe?.connected&&!stale;
+  for(const node of document.querySelectorAll('[data-realtime]')){
+    node.classList.toggle('is-up',ok);
+    node.textContent=stale?'다른 창에서 진행 중':ok?'실시간 연결됨':connectError||'연결 중';
+  }
+  const start=$('button[data-action="start"]');
+  if(start)start.disabled=!ok||!room().teams.length;
+  for(const node of document.querySelectorAll('[data-link-team]')){
+    const team=room().teams.find(t=>t.id===node.dataset.linkTeam);
+    if(!team)continue;
+    const on=!!isPresent(team);
+    node.classList.toggle('is-up',on);
+    node.textContent=on?'접속 중':'연결 대기';
+  }
+}
+function stopServer(){
+  launchNo++;const socket=pipe;pipe=null;socket?.close();clients.clear();keys.clear();serverPair=null;channelName='';
+}
+async function attachRoom(){
+  stopServer();
+  const generation=launchNo;
+  if(!validNet(state))throw Error('휴대폰 주문용 백업을 확인해 주세요.');
+  const {pub,wrapped}=state.net;
+  const pair=await Wire.load({pub,jwk:await Wire.open(roomKey,'um-room-v2:'+pub,wrapped)});
+  const name=await Wire.name(pub);
+  if(generation!==launchNo||stale)return;
+  serverPair=pair;channelName=name;
+  let serial=Promise.resolve();
+  pipe=Wire.connect(name,(p,uid)=>{
+    if(!p.from||p.b.length>2800||!Wire.valid(p.from)||stale||generation!==launchNo)return;
+    serial=serial.then(()=>incoming(p,uid,generation)).catch(()=>{});
+  },on=>{connectError=on?'':'다시 연결 중';markNet()});
+  connectError='';markNet();
+}
+async function serveOnline(){
+  if(!storageOK||corrupt)throw Error('공유 게임을 열려면 브라우저에서 사이트 저장을 허용한 뒤 새로고침해 주세요.');
+  if(navigator.locks?.request){
+    const got=await new Promise(resolve=>navigator.locks.request('market:'+STORAGE_KEY,{ifAvailable:true},lock=>{
+      resolve(!!lock);
+      if(lock)return new Promise(release=>hostLock=release)
+    }).catch(()=>resolve(true)));
+    if(!got)throw Error('같은 브라우저의 다른 창에서 운영 중입니다. 먼저 연 운영 창을 사용해 주세요.');
+  }
+  if(!state.net){const net=await newRoomKey();assertCurrent();state.net=net;persist()}
+  adminReady=true;render();await attachRoom();
+}
+function liveError(e){
+  stopServer();adminReady=false;
+  el('app').innerHTML='<main class="gate"><section class="card">'+logo()+'<h1>휴대폰 주문</h1><p>'+esc(e.message)+'</p><button type="button" id="again" class="button primary">새로고침</button></section></main>';
+  el('again').onclick=()=>location.reload();
+}
+async function incoming(p,uid,generation){
+  if(generation!==launchNo||!serverPair||stale)return;
+  const pub=p.from;
+  let k=keys.get(pub);
+  if(!k){k=await Wire.pair(serverPair,pub);if(keys.size>480)keys.delete(keys.keys().next().value);keys.set(pub,k)}
+  const req=await Wire.open(k,'up/'+channelName+'/'+pub,p.b);
+  if(generation!==launchNo||stale||!req||!['sync','join','buy'].includes(req.kind)||!/^[\w-]{22}$/.test(req.sid)||!/^[\w-]{22}$/.test(req.mid))return;
+  if(clients.size>480&&!clients.has(pub))clients.delete(clients.keys().next().value);
+  clients.set(pub,{uid,sid:req.sid,key:k,last:Date.now()});
+  let error='',changed=false;
+  try{
+    assertCurrent();
+    const team=room().teams.find(t=>binding(state,t)?.pub===pub);
+    if(req.kind==='join'&&!team){
+      check(room().phase==='lobby','이미 시작한 게임입니다.');
+      check(typeof req.name==='string'&&req.name.trim().length&&req.name.trim().length<=20&&!/[\x00-\x1f\x7f]/.test(req.name),'팀 이름은 1~20자로 입력해 주세요.');
+      commit(s=>{const t=registerTeam(s,req.name.trim());s.net.map[t.id]={pub,ref:Wire.id()}});
+      changed=true;
+    }
+    if(req.kind==='buy'){
+      check(team&&req.ref===binding(state,team).ref&&req.year===room().year,'주문 상태가 바뀌었습니다. 다시 확인해 주세요.');
+      check(room().phase==='investing','이번 연차의 주문이 마감됐습니다.');
+      check(Array.isArray(req.amounts)&&req.amounts.length===6&&req.amounts.every(x=>Number.isSafeInteger(x)&&x>=0),'주문 금액을 확인해 주세요.');
+      if(team.allocations){
+        check(JSON.stringify(req.amounts)===JSON.stringify(team.allocations),'이미 다른 금액으로 확정됐습니다.');
+      }else{
+        commit(s=>Market.submitInvestment(s.room,s.room.teams.find(t=>t.id===team.id),req.year,req.amounts));
+        changed=true;
+      }
+    }
+  }catch(e){error=e.message||'주문을 확인해 주세요.'}
+  if(changed)render();
+  markNet();await respond(pub,req.mid,error);
+}
+async function respond(pub,mid='',error=''){
+  const p=clients.get(pub),socket=pipe;
+  if(!p||!socket?.connected||stale||Date.now()-p.last>75000)return;
+  const v=phoneView(pub),rev=state.net.rev,tag=JSON.stringify(v);
+  if(!mid&&p.lastTag===tag)return;
+  const b=await Wire.seal(p.key,'down/'+channelName+'/'+pub,{sid:p.sid,mid,rev,error,view:v});
+  if(socket!==pipe||clients.get(pub)!==p||stale)return;
+  if(socket.send({u:2,to:pub,b},p.uid,mid?undefined:'v'+pub))p.lastTag=tag;
+}
+function pushPhones(){
+  if(!adminReady||!pipe?.connected||stale||SCREEN)return;
+  for(const pub of clients.keys())respond(pub).catch(()=>{});
+}
+setInterval(()=>{
+  if(SCREEN||!adminReady||stale)return;
+  for(const [pub,p] of clients)if(Date.now()-p.last>130000)clients.delete(pub);
+  markNet();
+},5000);
+window.addEventListener('storage',()=>{if(!SCREEN&&stale){stopServer();markNet()}});
+window.addEventListener('pageshow',e=>{if(e.persisted&&!SCREEN)location.reload()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&adminReady&&!SCREEN){pushPhones();stayAwake()}});
+async function stayAwake(){
+  if(document.hidden||SCREEN||waking||!navigator.wakeLock)return;
+  try{waking=await navigator.wakeLock.request('screen');waking.addEventListener('release',()=>{waking=false})}catch{}
+}
+function liveReset(){
+  promptChoice('새 게임을 시작할까요?','진행 내용이 지워지고 새 참가 링크와 QR이 만들어집니다. 현재 시나리오는 유지됩니다.','새 게임',async()=>{
+    try{const net=await newRoomKey();const s=fresh(room().config);s.net=net;installState(s)}catch(e){report(e)}
+  },true);
+}
+async function copyInvite(){
+  const link=invite();
+  try{await navigator.clipboard.writeText(link);toast('참가 링크를 복사했습니다.')}
+  catch{panel('link','참가 링크','<div class="file-stack"><p class="note">아래 주소를 복사해서 참가자에게 보내세요.</p><input aria-label="참가 링크" id="link-field" readonly value="'+esc(link)+'"></div>','','link-field')}
+}
+function phoneAction(a,t){
+  const id=t.dataset.id;
+  if(a==='invite'){void copyInvite();return true}
+  if(a==='qr'){openQR();return true}
+  if(a==='reset'){liveReset();return true}
+  if(a==='start'){
+    check(pipe?.connected&&!stale&&room().teams.length,'휴대폰 연결과 참가 팀을 확인해 주세요.');
+    void stayAwake();onCommand('start');return true;
+  }
+  if(a==='cash'||a==='return-order'){
+    const team=room().teams.find(t=>t.id===id);if(!team)return true;
+    const cash=a==='cash',year=room().year;
+    promptChoice(team.name+(cash?'의 주문을 현금 보유로 확정할까요?':'의 주문을 다시 받을까요?'),cash?'이번 연차에는 투자하지 않고 전액 현금으로 정산합니다.':'기존 주문을 취소하고 휴대폰에서 다시 주문할 수 있게 합니다.',cash?'현금 보유':'다시 받기',()=>{
+      commit(s=>{
+        check(year===s.room.year&&s.room.phase==='investing','진행 단계를 확인해 주세요.');
+        stepRoom(s.room,cash?'cash':'reopen',{teamId:id});s.net.map[id].ref=Wire.id();
+      });render();
+    });
+    return true;
+  }
+  if(a==='show-orders'){showOrders(id);return true}
+  if(a==='review'){
+    check(allReady(),'모든 팀의 주문을 먼저 확인해 주세요.');
+    promptChoice(D.year+'년차 결과를 공개할까요?',room().teams.length+'팀의 주문이 모두 확정됐습니다. 공개를 시작하면 주문을 수정할 수 없습니다.','결과 공개',()=>safeAction('animate',t,{detail:1}));return true;
+  }
+  return false;
+}
+
+const SCREEN_TYPE='um-mobile-projector-v2';
+let lastPush='',screenSecret=unique();
+if(!SCREEN)try{
+  screenSecret=sessionStorage.getItem(STORAGE_KEY+'-screen')||screenSecret;
+  sessionStorage.setItem(STORAGE_KEY+'-screen',screenSecret);
+}catch{}
+function pushScreen(force=false){
+  if(SCREEN||!hasScreen()||!D)return;
+  const view=Market.projectRoom(room(),rev,null);
+  view.teams=view.teams.map(()=>({}));
+  view.results=view.results.map(h=>({year:h.year,outcomes:h.outcomes}));
+  const ranks=null;if(view.phase==='lobby')view.phoneJoin=invite();
+  const tag=JSON.stringify({...view,serverNow:0,revision:0,ranks});
+  if(!force&&tag===lastPush)return;
+  lastPush=tag;
+  popup.postMessage({type:SCREEN_TYPE,secret:screenSecret,view,ranks},location.origin);
+}
+function launchScreen(){
+  if(hasScreen()){
+    popup.focus();pushScreen(true);return;
+  }
+  const url=new URL(location.href);
+  url.hash='screen';
+  popup=window.open(url.href,'UM'+screenSecret,'popup,width=1320,height=800,resizable=yes,scrollbars=yes');
+  if(!popup)throw Error('전광판을 열 수 없습니다. 브라우저에서 이 사이트의 팝업을 허용해 주세요.');
+  lastPush='';
+  const buttonLabel=$('[data-action="screen"] span');
+  if(buttonLabel)buttonLabel.textContent='전광판 보기';
+}
+function requestScreen(){
+  if(!window.opener||window.opener.closed)return;
+  window.opener.postMessage({type:SCREEN_TYPE+'-ready',name:window.name,initial:!D},location.origin);
+}
+window.addEventListener('message',e=>{
+  const localFile=location.protocol==='file:'&&e.origin==='null';
+  if((!localFile&&e.origin!==location.origin)||!e.data||!e.source)return;
+  if(SCREEN){
+    if(e.source!==window.opener||e.data.type!==SCREEN_TYPE||'UM'+e.data.secret!==window.name)return;
+    if(!D||D.phase!==e.data.view.phase||D.year!==e.data.view.year)rememberRevealTransition(e.data.view);
+    D=e.data.view;
+    el('app').innerHTML=board(true,e.data.ranks);
+    syncRevealAnimation();
+  }else if(e.data.type===SCREEN_TYPE+'-ready'&&e.data.name==='UM'+screenSecret&&(!hasScreen()||e.source===popup)){
+    popup=e.source;pushScreen(!!e.data.initial);
+  }
+});
+function rankData(year){
+  const record=D.results.find(h=>h.year===year);
+  if(!record)return null;
+  const sorted=[...record.settlements].sort((a,b)=>b.balance-a.balance||a.name.localeCompare(b.name,'ko'));
+  return {title:year===D.totalYears?'최종 순위':year+'년차 순위',year, rows:sorted.map(t=>({
+    rank:sorted.findIndex(x=>x.balance===t.balance)+1,name:t.name,balance:t.balance,profit:t.profit,
+    change:(t.balance/D.initialCash-1)*100
+  }))};
+}
+function rankTable(data){
+  return `<div class="table-scroll standings"><table><thead><tr><th>순위</th><th>팀</th><th>연간 수익금</th><th>보유 현금</th><th>누적 수익률</th></tr></thead><tbody>
+    ${data.rows.map(t=>`<tr><td><b class="place p-${t.rank}">${n2(t.rank)}</b></td><th>${esc(t.name)}</th>
+      <td class="${t.profit>0?'positive':t.profit<0?'negative':''}">${t.profit>0?'+':''}${won(t.profit)}원</td>
+      <td><b>${won(t.balance)}원</b></td><td>${pct(t.change)}</td></tr>`).join('')}
+    </tbody></table></div>`;
+}
+function ranking(year=D.results.at(-1)?.year){
+  if(!year)return;
+  pickedYear=year;
+  const data=rankData(year);
+  panel('rank',data.title,`<div class="split rank-head"><div class="row">
+    <select id="history-year" aria-label="정산 연차 선택">${D.results.map(h=>`<option value="${h.year}" ${h.year===year?'selected':''}>${h.year}년차</option>`).join('')}</select>
+    <span class="note">총자산 기준 · 동률은 공동 순위</span></div>
+    ${btn('csv',icon('download')+'정산 내역 저장','subtle')}</div>
+    ${rankTable(data)}
+    <div class="row end review-foot">${btn('dismiss','닫기','ghost')}</div>`,'rank-window');
+  if(showRanks)pushScreen();
+}
+function boardControls(){
+  const phase=D.phase,end=phase==='finished';
+  const labels={
+    investing:'주문 현황',suspense:'회사별 결과 공개',direction:'회사별 결과 공개',reason:'등락률 바로 공개',
+    companyRate:D.spotlight?.index===5?'전체 결과 보기':'다음 회사',reveal:'수익금 반영 · 현금 정산',
+    settled:(D.year+1)+'년차 투자 시작',finished:'최종 순위'
+  };
+  const hint={
+    investing:D.submittedCount+' / '+D.teams.length+'팀 주문 완료',suspense:'방향을 먼저 보여주거나 바로 결과를 공개할 수 있습니다.',
+    direction:'방향 연출 후 실제 등락률을 확인하세요.',reason:'이야기가 사라지면 등락률이 자동으로 공개됩니다.',
+    companyRate:D.spotlight?.index===5?'여섯 회사를 모두 공개했습니다.':'다음 회사를 누르면 이야기가 시작됩니다.',
+    reveal:'등락률을 확인한 뒤 수익금을 반영하세요.',settled:'수익금과 남은 현금을 합산했습니다.',finished:'모든 연차의 현금 정산을 마쳤습니다.'
+  };
+  const target=phase==='investing'?'entry':end?'ranking':'progress';
+  return `<div class="host-controls"><div><b>${phases[phase]}</b><small>${hint[phase]}</small></div><div class="button-row">
+    ${phase==='suspense'?btn('direction',icon('activity')+'방향 공개'):''}
+    ${phase==='settled'?btn('ranking',icon('cup')+'순위 보기'):''}
+    ${phase==='investing'&&allReady()?btn('review','결과 공개'):''}
+    ${end?btn('csv',icon('download')+'결과 저장')+btn('reset',icon('reset')+'새 게임'):''}
+    ${btn(target,icon(end?'cup':phase==='investing'?'edit':'play')+labels[phase],phase==='reason'?'ghost':'primary')}
+  </div></div>`;
+}
+function board(projector=false,ranks=null){
+  if(projector&&D.phase==='lobby'&&D.phoneJoin)return lobbyScreen();
+  const end=D.phase==='finished', lobby=D.phase==='lobby';
+  const description={lobby:`${D.teams.length}팀 · 팀당 ${cashText(D.initialCash)} · 매년 현금 정산`,investing:D.current?.briefing||'투자할 회사를 선택해 주세요.',
+    suspense:'여섯 회사의 주가가 움직이고 있습니다.',direction:'최종 결과는 달라질 수 있습니다.',
+    reason:'회사별 결과 · 잠시 후 등락률 공개',companyRate:'회사별 결과 · 올해의 등락률',
+    reveal:'올해 등락률과 누적 주가 · 현금 정산 전',settled:'모든 투자가 현금으로 정산되었습니다.',finished:'모든 연차의 정산을 마쳤습니다.'}[D.phase];
+  const toolbar=projector?'':(D.results.length&&!end&&D.phase!=='settled'?btn('ranking',icon('cup')+'순위'):'')+
+    btn('files',icon('folder'),'icon-button','aria-label="백업 관리" title="백업 관리"')+
+    btn('screen',icon('monitor'),'icon-button','aria-label="전광판 열기" title="전광판 열기"');
+  const stageTitle=ranks?ranks.title:lobby?'게임 준비':end?'최종 결과':D.year+'년차';
+  const caption=ranks?'총자산 기준 · 동률은 공동 순위':D.phase==='investing'?D.submittedCount+' / '+D.teams.length+'팀 주문 완료':lobby?'휴대폰에서 팀 이름을 입력하세요.':phases[D.phase];
+  return `<div class="market-app ${projector?'board-app':''}">
+    <header class="topbar">${logo()}<div class="topbar-right"><span class="session-title">${esc(D.title)}</span><span class="pill"><i class="live-dot"></i>${lobby?'게임 준비':D.phase==='investing'?'투자 중':phases[D.phase]}</span></div></header>
+    <main class="main-content"><div class="market-main">
+      <div class="market-toolbar"><div class="market-title"><h1>${stageTitle}<small>${ranks?'':lobby||end?'총 '+D.totalYears+'년':'/ '+D.totalYears+'년'}</small></h1>
+      <p>${esc(ranks?'보유 현금 기준 순위':description)}</p></div>
+      <div class="market-actions">${toolbar}${fullscreenButton()}</div></div>
+      ${ranks?rankTable(ranks):presentationScreen()}
+      ${projector?`<footer class="board-caption"><span>${caption}</span><span>${D.spotlight?(D.spotlight.index+1)+' / 6개 회사':D.teams.length+'팀 참여'}</span></footer>`:boardControls()}
+    </div></main>${projector?'':'<div id="storage-alert" role="alert" hidden></div>'}
+  </div>`;
+}
+function render(){
+  const oldScroll=el('roster')?.scrollTop||0;
+  const view=Market.projectRoom(room(),++rev,'operator');
+  if(!D||D.phase!==view.phase||D.year!==view.year)rememberRevealTransition(view);
+  D=view;
+  const isEntry=D.phase==='investing'&&deskView==='entry';
+  el('app').innerHTML=D.phase==='lobby'?head()+lobbyView():isEntry?head()+orderScreen():board();
+  document.title=`${D.title} · ${D.phase==='lobby'?'게임 준비':D.year+'년차'} | UNLOCK MARKET 운영자`;
+  syncStorageLabel();
+  if(el('roster'))el('roster').scrollTop=oldScroll;
+  markNet();pushPhones();
+  syncRevealAnimation();
+  syncStoryTimer(!stale,id=>{
+    try{onCommand('showRate',{companyId:id});}catch(e){report(e);}
+  });
+  pushScreen();
+}
+
+
+function settings(){
+  panel('settings','게임 설정',editScreen(),'editor-window');
+  const current=$('.year-tabs .active');
+  if(current)current.parentNode.scrollLeft=Math.max(0,current.offsetLeft-current.parentNode.offsetLeft-60);
+}
+function yearCount(t){
+  const n=t.valueAsNumber;
+  if(!Number.isInteger(n)||n<1||n>30)return;
+  const resize=()=>{
+    while(editor.years.length<n)editor.years.push({title:(editor.years.length+1)+'년차 이야기',briefing:'',outcomes:editor.companies.map(c=>({companyId:c.id,information:'',story:'',rate:0,tease:'actual'}))});
+    editor.years=editor.years.slice(0,n);
+    editorYear=Math.min(editorYear,n-1);
+    settings();
+  };
+  if(n<editor.years.length){
+    t.value=editor.years.length;
+    promptChoice('진행 연수를 줄일까요?',(n+1)+'년차 이후의 내용이 편집본에서 삭제됩니다.','연수 변경',resize,true);
+  }else if(n>editor.years.length)resize();
+}
+function saveEdits(t){
+  if(!editor||!t.dataset.path)return;
+  const path=t.dataset.path.split('.'),key=path.pop();
+  let obj=editor;
+  for(const field of path)obj=obj[field];
+  obj[key]=t.type==='number'?t.value===''?null:Number(t.value):t.value;
+}
+function nextPhase(){
+  const action=progressAction();
+  if(!action||action==='animate'||action==='start')return;
+  onCommand(action,D.spotlight?{companyId:D.spotlight.companyId}:{});
+  if(action==='next'){queueFilter='';focusFirst();}
+  // Rankings stay in the host-only dialog, opened on demand.
+}
+function safeAction(a,t,e){
+  const {id,index,value}=t.dataset;
+  if(phoneAction(a,t))return;
+  if(a==='dismiss')return dismiss();
+  if(a==='screen')return launchScreen();
+  if(a==='files')return filesPanel();
+  if(a==='backup'){
+    const stamp=clock().replace(/[^0-9]/g,'').slice(0,14);
+    downloadJson(state,`Unlock_Backup_Y${D.year}_${stamp}.json`);return;
+  }
+  if(a==='csv')return exportCSV();
+
+  if(a==='settings'){editorYear=0;return settings();}
+  if(a==='edit-year'){editorYear=Number(index);return settings();}
+  if(a==='export-config')return downloadJson(editor,'Unlock_Scenario.json');
+  if(a==='rename'){
+    const team=room().teams.find(x=>x.id===id);
+    panel('rename','팀 이름 수정',`<form id="rename-form" data-id="${id}" class="form-stack">
+      <label for="rename-name">팀 이름</label><input id="rename-name" value="${esc(team.name)}" maxlength="20" autocomplete="off" required>
+      <button class="button primary" type="submit">이름 저장</button></form>`,'','rename-name');
+    return;
+  }
+  if(a==='remove'){
+    const team=room().teams.find(x=>x.id===id);
+    return promptChoice('‘'+team.name+'’ 등록을 취소할까요?','이 팀의 등록 정보와 이번 연차의 입력 내역이 삭제됩니다.','삭제',()=>{
+      commit(s=>dropTeam(s,id));refreshRoster();
+    },true);
+  }
+  if(a==='entry'||a==='market'){deskView=a;render();return;}
+  if(a==='animate'){
+    check(room().phase==='investing'&&allReady(),'모든 팀의 투자를 확정해 주세요.');
+    // Reject any out-of-range settlement before locking out corrections.
+    const rehearsal=structuredClone(room());
+    playTo(rehearsal,'reveal',null,true);
+    stepRoom(rehearsal,'settle');
+    closePanel();onCommand('animate');return;
+  }
+  if(a==='direction'&&D.phase==='suspense')return onCommand('direction');
+  if(a==='progress'){if(e.detail<=1)nextPhase();return;}
+  if(a==='ranking')return ranking();
+
+}
+document.addEventListener('click',e=>{
+  const target=e.target.closest('[data-action]');
+  if(!target||target.disabled||target.closest('#confirm'))return;
+  e.preventDefault();
+  const a=target.dataset.action;
+  if(a==='fullscreen'){void toggleFullscreen();return;}
+  if(SCREEN)return;
+  if(el('panel-error'))el('panel-error').hidden=true;
+  try{safeAction(a,target,e);}catch(err){report(err);}
+});
+document.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(SCREEN)return;
+  try{
+    const f=e.target;
+    if(f.id==='rename-form'){
+      const val=el('rename-name').value.trim();
+      commit(s=>renameTeam(s,f.dataset.id,val));
+      closePanel();refreshRoster();
+    }else if(f.id==='editor-form'){
+      check(Number(el('year-count').value)===editor.years.length,'진행 연수를 확인해 주세요.');
+      commit(s=>stepRoom(s.room,'configure',{config:editor}));
+      closePanel();render();toast('설정을 저장했습니다.');
+    }
+  }catch(err){report(err);}
+});
+document.addEventListener('input',e=>{
+  if(SCREEN)return;
+  const t=e.target;
+  try{
+        saveEdits(t);
+  }catch(err){report(err);}
+});
+document.addEventListener('change',async e=>{
+  if(SCREEN)return;
+  const t=e.target;
+  try{
+    if(t.id==='year-count')return yearCount(t);
+    if(t.id==='history-year')return ranking(Number(t.value));
+    if(t.id==='read-backup'||t.id==='import-file'){
+      const file=t.files?.[0];
+      t.value='';
+      if(!file)return;
+      check(file.size<=30*1024*1024,'선택한 백업이 너무 큽니다. 파일을 확인해 주세요.');
+      let data;
+      try{data=JSON.parse((await file.text()).replace(/^\uFEFF/,''));}
+      catch{throw Error('올바른 JSON 파일을 선택해 주세요.');}
+      if(!t.isConnected)return;
+      if(t.id==='import-file'){
+        editor=Market.validateConfig(validImport(data));editorYear=0;settings();
+        toast('설정을 확인한 뒤 시나리오 저장을 눌러 주세요.');
+      }else{
+        let restored;
+        try{restored=restore(data);}catch{throw Error('진행 백업의 형식이나 정산 내역을 확인해 주세요. 현재 게임은 그대로 유지됩니다.');}
+        const r=restored.room;
+        promptChoice('백업에서 이어서 진행할까요?',`${r.config.title} · ${r.teams.length}팀 · ${r.year}년차 ${phases[r.phase]}\n현재 게임이 선택한 백업으로 교체됩니다.`,'복원',()=>{
+          installState(restored);toast('백업을 복원했습니다.');
+        },true);
+      }
+    }
+  }catch(err){report(err);}
+});
+document.addEventListener('focusin',e=>{if(e.target.dataset?.invest!==undefined)e.target.select();});
+document.addEventListener('keydown',e=>{if(!SCREEN&&e.key==='Escape'&&deskView==='market'&&!el('panel').open&&!el('confirm').open&&D?.phase==='investing'){deskView='entry';render()}});
+el('panel').addEventListener('cancel',e=>{e.preventDefault();dismiss();});
+window.addEventListener('storage',e=>{
+  if(SCREEN||!adminReady||e.key!==STORAGE_KEY||e.newValue===storageSnapshot)return;
+  stale=true;clearTimeout(storyTimer);syncStorageLabel();
+});
+window.addEventListener('beforeunload',e=>{
+  if(SCREEN||!state)return;
+  if(!storageOK&&room().teams.length||editor&&JSON.stringify(editor)!==originalConfig){
+    e.preventDefault();e.returnValue='';
+  }
+});
+if(SCREEN){
+  document.title='UNLOCK MARKET · 전광판';
+  el('app').innerHTML='<div class="waiting">운영자 화면에서 전광판을 열어 주세요.</div>';
+  requestScreen();
+  setInterval(()=>{
+    if(!window.opener||window.opener.closed){
+      if(D){D=null;syncRevealAnimation();el('app').innerHTML='<div class="waiting">운영자 창이 닫혔습니다.</div>';}
+    }else requestScreen();
+  },2500);
+}else{
+
+function gate(message='운영자 전용 링크를 열어 주세요.'){
+  el('app').innerHTML='<div class="gate"><div class="card">'+logo()+'<h1>주식게임 운영자</h1><p id="gate-info"></p><p class="note">주소 끝의 # 뒤에 있는 문자까지 모두 포함해야 합니다.</p><form id="gate-entry"><label for="gate-key">운영자 링크 또는 접속 키</label><input id="gate-key" type="password" autocomplete="off" spellcheck="false" required><button type="submit" class="button primary full">게임 열기</button></form></div></div>';
+  el('gate-info').textContent=message;
+  el('gate-entry').onsubmit=e=>{
+    e.preventDefault();
+    const token=el('gate-key').value.trim().split('#').at(-1).replace(/^key=/,'');
+    if(!/^[\w-]{43}$/.test(token)){gate('접속 키를 확인해 주세요.');return;}
+    history.replaceState(null,'',location.pathname+location.search+'#key='+token);
+    launchOperator();
+  };
+}
+async function launchOperator(){
+  if(!crypto.subtle){gate('HTTPS를 지원하는 브라우저에서 열어 주세요.');return;}
+  const raw=location.hash.slice(1).replace(/^key=/,'');
+  if(!/^[\w-]{43}$/.test(raw)){gate();return;}
+  el('app').innerHTML='<div class="waiting" role="status">게임을 준비하고 있습니다.</div>';
+  try{
+    const bytes=value=>Uint8Array.from(atob(value),ch=>ch.charCodeAt(0));
+    const key=await crypto.subtle.importKey('raw',bytes(raw.replaceAll('-','+').replaceAll('_','/')+'='),'AES-GCM',false,['decrypt','encrypt']);roomKey=key;
+    const sealed=bytes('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');
+    const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:sealed.slice(0,12)},key,sealed.slice(12));
+    Object.assign(scenarioData,Market.validateConfig(JSON.parse(new TextDecoder().decode(plain))));
+  }catch{gate('운영자 링크가 올바르지 않습니다.');return;}
+  state=fresh();
+  openStore();
+  try{await serveOnline()}catch(e){liveError(e)}
+}
+window.addEventListener('hashchange',()=>location.reload());
+void launchOperator();
+
+}
+</script>
+</body></html>
